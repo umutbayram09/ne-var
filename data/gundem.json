@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-11-28T14:37:32.795Z",
+  "guncelleme": "2026-11-28T15:34:30.431Z",
   "olaylar": [
+    {
+      "id": "plan-dSDyTGAAhp0",
+      "tur": "plan",
+      "metin": "Bora Kontaş, Cumartesi 19:00 için canlı yayın planladı: “ANNEMİ GTA 6 OYNADIĞI İÇİN EVDEN KOVDUK ?! (ağladı)”",
+      "tarih": "2026-11-28T15:34:30.431Z",
+      "videoId": "dSDyTGAAhp0",
+      "baslik": "ANNEMİ GTA 6 OYNADIĞI İÇİN EVDEN KOVDUK ?! (ağladı)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/dSDyTGAAhp0/mqdefault.jpg"
+    },
+    {
+      "id": "canli-W0PAM8v5ZSw",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Bolu'da 10 Çocuk, 3 Görevli Personel Nasıl Kayboldu? | Gece Ajansı”",
+      "tarih": "2026-11-28T15:34:30.431Z",
+      "videoId": "W0PAM8v5ZSw",
+      "baslik": "Bolu'da 10 Çocuk, 3 Görevli Personel Nasıl Kayboldu? | Gece Ajansı",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/W0PAM8v5ZSw/mqdefault.jpg"
+    },
+    {
+      "id": "canli-DvLadDJuP04",
+      "tur": "canli",
+      "metin": "Socrates Dergi canlı yayına başladı: “🔴 CANLI | ManU Galibiyet Arıyor, Avrupa'da 4'te 4, Forma Numaralarının En İyileri | Gol Yağmuru #11”",
+      "tarih": "2026-11-28T15:34:30.431Z",
+      "videoId": "DvLadDJuP04",
+      "baslik": "🔴 CANLI | ManU Galibiyet Arıyor, Avrupa'da 4'te 4, Forma Numaralarının En İyileri | Gol Yağmuru #11",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/DvLadDJuP04/mqdefault.jpg?v=6b0aaf01"
+    },
+    {
+      "id": "esik-500000-UskXWbfolrI",
+      "tur": "esik",
+      "metin": "Ferited kanalının “NEHİRDE HAYATTA KALMAK - Minecraft” videosu 1 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-11-28T15:34:30.431Z",
+      "videoId": "UskXWbfolrI",
+      "baslik": "NEHİRDE HAYATTA KALMAK - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/UskXWbfolrI/mqdefault.jpg"
+    },
     {
       "id": "canli-JLw1o71mk9Y",
       "tur": "canli",
@@ -2233,28 +2277,6 @@
       "kanal": "Hirai Zerdüş - Topic",
       "kanalId": "UClXDnFkShjIDpBbX6d4xp3g",
       "resim": "https://i.ytimg.com/vi/1vFLw914aD8/mqdefault.jpg"
-    },
-    {
-      "id": "canli-X7Vb_qfDJbM",
-      "tur": "canli",
-      "metin": "Bora Kontaş canlı yayına başladı: “GECE 3'te GİZEMLİ YAŞLI TEYZE EVİMİZE GELDİ ?! (uyuyamıyoruz)”",
-      "tarih": "2026-11-26T15:27:50.822Z",
-      "videoId": "X7Vb_qfDJbM",
-      "baslik": "GECE 3'te GİZEMLİ YAŞLI TEYZE EVİMİZE GELDİ ?! (uyuyamıyoruz)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/X7Vb_qfDJbM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-fx_Kfbn-WY8",
-      "tur": "esik",
-      "metin": "Eypio - Topic kanalının “Yalan” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-26T15:27:50.822Z",
-      "videoId": "fx_Kfbn-WY8",
-      "baslik": "Yalan",
-      "kanal": "Eypio - Topic",
-      "kanalId": "UC7xB-aD79YD7hHKs34knVLQ",
-      "resim": "https://i.ytimg.com/vi/fx_Kfbn-WY8/mqdefault.jpg"
     }
   ]
 }
