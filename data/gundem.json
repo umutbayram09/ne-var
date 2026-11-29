@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-11-29T14:36:06.538Z",
+  "guncelleme": "2026-11-29T15:33:16.407Z",
   "olaylar": [
+    {
+      "id": "canli-tUj2D0cnBRA",
+      "tur": "canli",
+      "metin": "TRT SPOR canlı yayına başladı: “🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"”",
+      "tarih": "2026-11-29T15:33:16.407Z",
+      "videoId": "tUj2D0cnBRA",
+      "baslik": "🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/tUj2D0cnBRA/mqdefault.jpg?v=6b0c1a5a"
+    },
+    {
+      "id": "esik-100000-kq4AHvOeTAQ",
+      "tur": "esik",
+      "metin": "TAMER kanalının “YENİ HAYAT! GTA 6 TÜRKÇE DUBLAJ 10. Bölüm” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-29T15:33:16.407Z",
+      "videoId": "kq4AHvOeTAQ",
+      "baslik": "YENİ HAYAT! GTA 6 TÜRKÇE DUBLAJ 10. Bölüm",
+      "kanal": "TAMER",
+      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
+      "resim": "https://i.ytimg.com/vi/kq4AHvOeTAQ/mqdefault.jpg"
+    },
     {
       "id": "canli-_OWEsaPv7JI",
       "tur": "canli",
@@ -2178,28 +2200,6 @@
       "kanal": "Galatasaray",
       "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
       "resim": "https://i.ytimg.com/vi/XQRuUuQAMXg/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-OYEnYKLhgv0",
-      "tur": "esik",
-      "metin": "Orkun Işıtmak kanalının “HİNDİSTAN’IN EN DÜŞÜK PUANLI RESTORANTLARI!” videosu 1 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-27T15:24:22.456Z",
-      "videoId": "OYEnYKLhgv0",
-      "baslik": "HİNDİSTAN’IN EN DÜŞÜK PUANLI RESTORANTLARI!",
-      "kanal": "Orkun Işıtmak",
-      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
-      "resim": "https://i.ytimg.com/vi/OYEnYKLhgv0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-1SBPsctRqmI",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Almanya'da yeni yasak, gerekçesi mimikler!” videosu 23 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-27T15:24:22.456Z",
-      "videoId": "1SBPsctRqmI",
-      "baslik": "Almanya'da yeni yasak, gerekçesi mimikler!",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/1SBPsctRqmI/mqdefault.jpg"
     }
   ]
 }
