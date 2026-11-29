@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-11-28T23:29:28.941Z",
+  "guncelleme": "2026-11-29T00:13:10.589Z",
   "olaylar": [
+    {
+      "id": "canli-f_6q7cbEMXE",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “Parti Değişimleri Siyaseti Nasıl Etkiler? | Habertürk Gündem - 28 Kasım 2026”",
+      "tarih": "2026-11-29T00:13:10.589Z",
+      "videoId": "f_6q7cbEMXE",
+      "baslik": "Parti Değişimleri Siyaseti Nasıl Etkiler? | Habertürk Gündem - 28 Kasım 2026",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/f_6q7cbEMXE/mqdefault.jpg"
+    },
     {
       "id": "canli-5b6f3vrLoCU",
       "tur": "canli",
@@ -2288,28 +2299,6 @@
       "kanal": "YED SHOW",
       "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
       "resim": "https://i.ytimg.com/vi/Y6PQteiamd8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-X7Vb_qfDJbM",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “GECE 3'te GİZEMLİ YAŞLI TEYZE EVİMİZE GELDİ ?! (çok korktuk)” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-26T23:43:20.855Z",
-      "videoId": "X7Vb_qfDJbM",
-      "baslik": "GECE 3'te GİZEMLİ YAŞLI TEYZE EVİMİZE GELDİ ?! (çok korktuk)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/X7Vb_qfDJbM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-oWU8BZL_4fM",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “KAYIP İKİZ KARDEŞİM ORTAYA ÇIKTI ?! ANNEM ONU SEVİYOR..” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-26T23:43:20.855Z",
-      "videoId": "oWU8BZL_4fM",
-      "baslik": "KAYIP İKİZ KARDEŞİM ORTAYA ÇIKTI ?! ANNEM ONU SEVİYOR..",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/oWU8BZL_4fM/mqdefault.jpg"
     }
   ]
 }
