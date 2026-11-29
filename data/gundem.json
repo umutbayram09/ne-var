@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-11-29T05:48:09.801Z",
+  "guncelleme": "2026-11-29T06:48:14.167Z",
   "olaylar": [
+    {
+      "id": "esik-100000-l-BuOSNR3KM",
+      "tur": "esik",
+      "metin": "DW Türkçe kanalının “Almanya'da skandal! “Siz Türkler...\" dedi, ortalık ayağa kalktı!” videosu 17 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-29T06:48:14.167Z",
+      "videoId": "l-BuOSNR3KM",
+      "baslik": "Almanya'da skandal! “Siz Türkler...\" dedi, ortalık ayağa kalktı!",
+      "kanal": "DW Türkçe",
+      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
+      "resim": "https://i.ytimg.com/vi/l-BuOSNR3KM/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-cxetzljYDPg",
       "tur": "esik",
@@ -2255,39 +2266,6 @@
       "kanal": "MasterChef Türkiye",
       "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
       "resim": "https://i.ytimg.com/vi/aG_-gKK2qOg/mqdefault.jpg"
-    },
-    {
-      "id": "canli-PlTlEn8iqD4",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Fon soruşturmasında yeni tutuklama talebi! Son durum ne?”",
-      "tarih": "2026-11-27T05:52:38.960Z",
-      "videoId": "PlTlEn8iqD4",
-      "baslik": "#CANLI - Fon soruşturmasında yeni tutuklama talebi! Son durum ne?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/PlTlEn8iqD4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Mt-W-duj3E8",
-      "tur": "esik",
-      "metin": "Socrates Dergi kanalının “Chelsea Krizde, Musiala Tartışması, Doue & Kvara Sezonu Kapattı, Guardiola | Atıf Bey Sokak #13” videosu 15 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-27T05:52:38.960Z",
-      "videoId": "Mt-W-duj3E8",
-      "baslik": "Chelsea Krizde, Musiala Tartışması, Doue & Kvara Sezonu Kapattı, Guardiola | Atıf Bey Sokak #13",
-      "kanal": "Socrates Dergi",
-      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "resim": "https://i.ytimg.com/vi/Mt-W-duj3E8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-8a1T-2hD3jo",
-      "tur": "esik",
-      "metin": "Mahsun Kırmızıgül - Topic kanalının “Sarı Sarı” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-27T05:52:38.960Z",
-      "videoId": "8a1T-2hD3jo",
-      "baslik": "Sarı Sarı",
-      "kanal": "Mahsun Kırmızıgül - Topic",
-      "kanalId": "UCsviScn0QA8wyV1fc9DFytg",
-      "resim": "https://i.ytimg.com/vi/8a1T-2hD3jo/mqdefault.jpg"
     }
   ]
 }
