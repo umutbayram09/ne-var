@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-11-29T12:13:45.308Z",
+  "guncelleme": "2026-11-29T13:32:36.711Z",
   "olaylar": [
+    {
+      "id": "plan-VDN3Wdy-rfs",
+      "tur": "plan",
+      "metin": "Rabona, Pazar 21:30 için canlı yayın planladı: “BEŞİKTAŞ-GALATASARAY DERBİSİ! ZORLU BATUM DÖNÜŞÜ, MUHTEMEL 11 VE SON DURUM!”",
+      "tarih": "2026-11-29T13:32:36.711Z",
+      "videoId": "VDN3Wdy-rfs",
+      "baslik": "BEŞİKTAŞ-GALATASARAY DERBİSİ! ZORLU BATUM DÖNÜŞÜ, MUHTEMEL 11 VE SON DURUM!",
+      "kanal": "Rabona",
+      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
+      "resim": "https://i.ytimg.com/vi/VDN3Wdy-rfs/mqdefault.jpg?v=6b0c1c4d"
+    },
+    {
+      "id": "plan-tUj2D0cnBRA",
+      "tur": "plan",
+      "metin": "TRT SPOR, Pazar 17:55 için canlı yayın planladı: “🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"”",
+      "tarih": "2026-11-29T13:32:36.711Z",
+      "videoId": "tUj2D0cnBRA",
+      "baslik": "🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/tUj2D0cnBRA/mqdefault.jpg?v=6b0c1a5a"
+    },
+    {
+      "id": "esik-100000-uJe2SmXeBMI",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “BİZ GERÇEK BİR TAKIMIZ! @PUBGMOBILETürkiye” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-29T13:32:36.711Z",
+      "videoId": "uJe2SmXeBMI",
+      "baslik": "BİZ GERÇEK BİR TAKIMIZ! @PUBGMOBILETürkiye",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/uJe2SmXeBMI/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Bu3ISJWY8gg",
+      "tur": "esik",
+      "metin": "Onedio kanalının “Pınar Altuğ Atacan ve Yağmur Atacan Sırt Sırta’da! Atacanlar Ailesi!” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-29T13:32:36.711Z",
+      "videoId": "Bu3ISJWY8gg",
+      "baslik": "Pınar Altuğ Atacan ve Yağmur Atacan Sırt Sırta’da! Atacanlar Ailesi!",
+      "kanal": "Onedio",
+      "kanalId": "UCRr2Ib2uv9JSr77h6dY1d3A",
+      "resim": "https://i.ytimg.com/vi/Bu3ISJWY8gg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-CTbpPlVSBtY",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Davul Zurna Amca 🥁” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-29T13:32:36.711Z",
+      "videoId": "CTbpPlVSBtY",
+      "baslik": "Davul Zurna Amca 🥁",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/CTbpPlVSBtY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-gQZm2uQLnGY",
+      "tur": "esik",
+      "metin": "Ümidi kanalının “ROBERTO CARLOS İMKANSIZ 36 METRE FRİKİK GOL 😱 LİDERLİK MAÇI ! ÜMİDİ VS SESEGEL KAPIŞMA LİGİ 2027 !” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-29T13:32:36.711Z",
+      "videoId": "gQZm2uQLnGY",
+      "baslik": "ROBERTO CARLOS İMKANSIZ 36 METRE FRİKİK GOL 😱 LİDERLİK MAÇI ! ÜMİDİ VS SESEGEL KAPIŞMA LİGİ 2027 !",
+      "kanal": "Ümidi",
+      "kanalId": "UCHA_Ac7zHPCxQi3ZBbkBLvA",
+      "resim": "https://i.ytimg.com/vi/gQZm2uQLnGY/mqdefault.jpg"
+    },
     {
       "id": "canli-bdCM214kM4c",
       "tur": "canli",
@@ -2167,72 +2233,6 @@
       "kanal": "Allame Official",
       "kanalId": "UCjIg0KHC-pKA2aKzDHjYLmA",
       "resim": "https://i.ytimg.com/vi/f5fpr3_oGzk/mqdefault.jpg"
-    },
-    {
-      "id": "canli-4Ya58fjwATE",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Yeni Asgari Ücret Ne Kadar Olacak? | CANLI HABER”",
-      "tarih": "2026-11-27T12:54:14.777Z",
-      "videoId": "4Ya58fjwATE",
-      "baslik": "Yeni Asgari Ücret Ne Kadar Olacak? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/4Ya58fjwATE/mqdefault.jpg?v=6b096eb2"
-    },
-    {
-      "id": "canli-KEbzR4gESWs",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “Ece Üner Deniz Bayramoğlu Kürşad Oğuz Neyle Suçlanıyor? | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-11-27T12:54:14.777Z",
-      "videoId": "KEbzR4gESWs",
-      "baslik": "Ece Üner Deniz Bayramoğlu Kürşad Oğuz Neyle Suçlanıyor? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/KEbzR4gESWs/mqdefault.jpg?v=6b09745f"
-    },
-    {
-      "id": "plan-3kgWKpRvc6U",
-      "tur": "plan",
-      "metin": "Medyascope TV, Cuma 16:00 için canlı yayın planladı: “Fon dosyası kapatılıyor mu? | İmamoğlu’nun diploması ve Halk TV operasyonu | Mütalaa”",
-      "tarih": "2026-11-27T12:54:14.777Z",
-      "videoId": "3kgWKpRvc6U",
-      "baslik": "Fon dosyası kapatılıyor mu? | İmamoğlu’nun diploması ve Halk TV operasyonu | Mütalaa",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/3kgWKpRvc6U/mqdefault.jpg"
-    },
-    {
-      "id": "canli-ONBCh02GvqI",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “Fon bitti yapı paydos...mu? | Hayri Kozanoğlu anlatıyor | Rivayet Muhtelif #CANLI”",
-      "tarih": "2026-11-27T12:54:14.777Z",
-      "videoId": "ONBCh02GvqI",
-      "baslik": "Fon bitti yapı paydos...mu? | Hayri Kozanoğlu anlatıyor | Rivayet Muhtelif #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/ONBCh02GvqI/mqdefault.jpg?v=6b093ef9"
-    },
-    {
-      "id": "esik-100000-dmU11_qtZ1Y",
-      "tur": "esik",
-      "metin": "LVBELC5 kanalının “Lvbel C5, AKDO, İsmail YK - SALDIR SALDIR” videosu 16 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-27T12:54:14.777Z",
-      "videoId": "dmU11_qtZ1Y",
-      "baslik": "Lvbel C5, AKDO, İsmail YK - SALDIR SALDIR",
-      "kanal": "LVBELC5",
-      "kanalId": "UC4KXKrDVE-WlIcBO0w0LQtg",
-      "resim": "https://i.ytimg.com/vi/dmU11_qtZ1Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-OhcwK5I_wBU",
-      "tur": "esik",
-      "metin": "Yuukrp kanalının “Hızlı Fredbear Olarak Oynamak! - Hello Neighbor” videosu 22 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-27T12:54:14.777Z",
-      "videoId": "OhcwK5I_wBU",
-      "baslik": "Hızlı Fredbear Olarak Oynamak! - Hello Neighbor",
-      "kanal": "Yuukrp",
-      "kanalId": "UCuR4wow42dg65u3Ba090KWw",
-      "resim": "https://i.ytimg.com/vi/OhcwK5I_wBU/mqdefault.jpg"
     }
   ]
 }
