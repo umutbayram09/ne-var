@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-11-30T07:36:18.395Z",
+  "guncelleme": "2026-11-30T09:08:03.647Z",
   "haberler": [
+    {
+      "baslik": "YouTube fenomeni Türkiye'yi tanıttı",
+      "link": "https://www.haberturk.com/magazin/foto/youtube-fenomeni-mr-beast-son-videosunda-turkiye-yi-tanitti-3931177",
+      "kaynak": "Habertürk",
+      "konu": "Gündem",
+      "tarih": "2026-11-30T08:55:35.000Z",
+      "resim": "https://im.haberturk.com/l/2026/11/30/ver1796028779/3931177/jpg/1920x1080",
+      "ozet": "Dünyanın en ünlü Youtuber'ı Mr. Beast, son videosuna Türkiye'yi dahil etti. İtalya'dan başlayan ve lüks bir araçla dünya turunu konu alan çekimde, ödülün sahibi olacak çiftin Türkiye'ye geldikten sonra yaşadığı hayranlık",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Build a Rocket Boy, Bir Yayıncının Evine Göz Dikti",
       "link": "https://www.merlininkazani.com/build-a-rocket-boy-bir-yayincinin-evine-goz-dikti-haber-264652",
@@ -10,16 +20,6 @@
       "resim": "",
       "ozet": "MindsEye'ın geliştiricisi Build a Rocket Boy tarafından dava edilen YouTuber CYBERBOI, davayı kazansa bile evini kaybedebileceğini açıkladı. İşte yaşananlar.",
       "eslesen": "youtuber"
-    },
-    {
-      "baslik": "YouTube Premium Aboneleri Artık Uygulama Simgesini Değiştirebilecek: İşte Yeni Tasarımlar",
-      "link": "https://www.webtekno.com/youtube-premium-uygulama-simgesi-degistirme-h229537.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-11-27T08:51:13.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/695644/695644-640xauto.jpg",
-      "ozet": "YouTube, yıllardır gördüğümüz klasik kırmızı oynatma butonuna seçenek sunan yeni bir kişiselleştirme özelliğini kullanıma açmaya başladı. Android ve iOS'ta etkinleşen bu yenilik yalnızca YouTube Premium abonelerine özel.",
-      "eslesen": "youtube"
     }
   ],
   "kaynaklar": [
@@ -60,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 62,
       "adet": 0
     },
     {
@@ -69,7 +69,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sözcü",
@@ -123,9 +123,9 @@
       "kaynak": "Webtekno",
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
-      "durum": "OK",
-      "okunan": 18,
-      "adet": 1
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "The operation was aborted due to timeout"
     },
     {
       "kaynak": "ShiftDelete.Net",
