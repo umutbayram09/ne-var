@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-11-30T17:07:11.814Z",
+  "guncelleme": "2026-11-30T18:08:14.040Z",
   "haberler": [
+    {
+      "baslik": "Ece Üner'in savcılık ifadesi ortaya çıktı: 'Halk TV'nin Youtube yayını için Mahiroğlu bana ulaştı, reddettim'",
+      "link": "https://www.cumhuriyet.com.tr/siyaset/ece-uner-in-savcilik-ifadesi-ortaya-cikti-halk-tv-nin-youtube-yayini-icin-mahiroglu-bana-ulasti-reddettim-2560835",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-11-30T17:58:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/4c12cb6c-1747-43d9-b842-6ee1d36753be.jpg",
+      "ozet": "Halk TV soruşturmasında gözaltına alınan Ece Üner'in savcılık ifadesi ortaya çıktı. Üner ifadesinde \"Bana bu süreçte yeni yapılan Halk TV Youtube yayınına destek vermem için Cafer MAHİROĞLU bana ulaştı ben böyle bir tekl",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube fenomeni Türkiye'yi tanıttı",
       "link": "https://www.haberturk.com/magazin/foto/youtube-fenomeni-mr-beast-son-videosunda-turkiye-yi-tanitti-3931177",
@@ -105,7 +115,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "BBC Türkçe",
