@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-11-30T04:14:32.324Z",
+  "guncelleme": "2026-11-30T05:49:56.324Z",
   "haberler": [
-    {
-      "baslik": "Ünlü fenomen Türkiye’de çekim yaptı",
-      "link": "https://www.sabah.com.tr/magazin/unlu-fenomen-turkiyede-cekim-yapti-7711977",
-      "kaynak": "Sabah",
-      "konu": "Gündem",
-      "tarih": "2026-11-29T15:51:43.000Z",
-      "resim": "https://iasbh.tmgrup.com.tr/a74852/1200/675/0/0/699/393?u=https://isbh.tmgrup.com.tr/sbh/2026/11/30/unlu-fenomen-turkiyede-cekim-yapti-1795992701563.jpeg",
-      "ozet": "Dünyanın en ünlü Youtube fenomenlerinden biri olan, 300 milyon dolarlık yıllık kazancıyla en çok kazanan içerik üreticisi Mr Beast (Jimmy Donaldson), son videosunu Türkiye'de çekti. Bir çift,... Devamı için tıklayınız",
-      "eslesen": "youtube"
-    },
     {
       "baslik": "Build a Rocket Boy, Bir Yayıncının Evine Göz Dikti",
       "link": "https://www.merlininkazani.com/build-a-rocket-boy-bir-yayincinin-evine-goz-dikti-haber-264652",
@@ -55,7 +45,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "NTV",
@@ -70,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 52,
+      "okunan": 64,
       "adet": 0
     },
     {
