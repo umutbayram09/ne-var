@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-11-30T08:30:09.018Z",
+  "guncelleme": "2026-11-30T09:54:00.752Z",
   "olaylar": [
+    {
+      "id": "plan-Q13-r-3ifHc",
+      "tur": "plan",
+      "metin": "Medyascope TV, Pazartesi 14:00 için canlı yayın planladı: “İmamoğlu'nun yeni diploması | Fon krizi bitti mi? | Süreç tıkandı mı? | Hafta Başı #CANLI”",
+      "tarih": "2026-11-30T09:54:00.752Z",
+      "videoId": "Q13-r-3ifHc",
+      "baslik": "İmamoğlu'nun yeni diploması | Fon krizi bitti mi? | Süreç tıkandı mı? | Hafta Başı #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/Q13-r-3ifHc/mqdefault.jpg?v=6b0d41cd"
+    },
+    {
+      "id": "canli-QCJyfiGRYEU",
+      "tur": "canli",
+      "metin": "beIN SPORTS Türkiye canlı yayına başladı: “Beşiktaş vs Galatasaray | 90 Dakika Full Maç | Trendyol Süper Lig”",
+      "tarih": "2026-11-30T09:54:00.752Z",
+      "videoId": "QCJyfiGRYEU",
+      "baslik": "Beşiktaş vs Galatasaray | 90 Dakika Full Maç | Trendyol Süper Lig",
+      "kanal": "beIN SPORTS Türkiye",
+      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "resim": "https://i.ytimg.com/vi/QCJyfiGRYEU/mqdefault.jpg"
+    },
+    {
+      "id": "canli-P4N_OzpEYzA",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - AKOM uyardı! Sibirya'dan geldi! Soğuk ve yağışlı hava ne zaman bitecek?”",
+      "tarih": "2026-11-30T09:54:00.752Z",
+      "videoId": "P4N_OzpEYzA",
+      "baslik": "#CANLI - AKOM uyardı! Sibirya'dan geldi! Soğuk ve yağışlı hava ne zaman bitecek?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/P4N_OzpEYzA/mqdefault.jpg?v=b"
+    },
+    {
+      "id": "esik-100000-z2N3aE9Fx34",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “Evdeki Havuz KIRMIZI OLDU...” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-30T09:54:00.752Z",
+      "videoId": "z2N3aE9Fx34",
+      "baslik": "Evdeki Havuz KIRMIZI OLDU...",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/z2N3aE9Fx34/mqdefault.jpg"
+    },
     {
       "id": "trend-laz90GfIQWM",
       "tur": "trend",
@@ -1936,61 +1980,6 @@
       "kanal": "Bora Kontaş",
       "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
       "resim": "https://i.ytimg.com/vi/l63QGVzbbLI/mqdefault.jpg"
-    },
-    {
-      "id": "canli-5hhjLNXlHDA",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Trump'ın Ekibinin Hesapları Hedefteydi! | CANLI HABER”",
-      "tarih": "2026-11-28T09:17:04.228Z",
-      "videoId": "5hhjLNXlHDA",
-      "baslik": "Trump'ın Ekibinin Hesapları Hedefteydi! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/5hhjLNXlHDA/mqdefault.jpg?v=6b0a9653"
-    },
-    {
-      "id": "esik-100000-uTJG-5PoLQ0",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 27.11.2026 @masterchefturkiye​” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T09:17:04.228Z",
-      "videoId": "uTJG-5PoLQ0",
-      "baslik": "MasterChef Türkiye | 27.11.2026 @masterchefturkiye​",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/uTJG-5PoLQ0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-WnXdYs0Lxgk",
-      "tur": "esik",
-      "metin": "Danla Bilic kanalının “DanlaCast - Ceren Ayruk” videosu 18 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T09:17:04.228Z",
-      "videoId": "WnXdYs0Lxgk",
-      "baslik": "DanlaCast - Ceren Ayruk",
-      "kanal": "Danla Bilic",
-      "kanalId": "UCJXKKGzjjqnHAEkJsdC7ZKw",
-      "resim": "https://i.ytimg.com/vi/WnXdYs0Lxgk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-B07dI3wvvFE",
-      "tur": "esik",
-      "metin": "Sakiler - Topic kanalının “Canıma Minnet” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T09:17:04.228Z",
-      "videoId": "B07dI3wvvFE",
-      "baslik": "Canıma Minnet",
-      "kanal": "Sakiler - Topic",
-      "kanalId": "UCXyvp65qBKW58GL5lnybXGw",
-      "resim": "https://i.ytimg.com/vi/B07dI3wvvFE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-bzxKlCYaozA",
-      "tur": "esik",
-      "metin": "Samet Parlak 2 kanalının “ARKADAŞIMI YAPI KAPIŞMASINDA SQUISHY BUTTER ile TROLLEDİM !! - Minecraft” videosu 20 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T09:17:04.228Z",
-      "videoId": "bzxKlCYaozA",
-      "baslik": "ARKADAŞIMI YAPI KAPIŞMASINDA SQUISHY BUTTER ile TROLLEDİM !! - Minecraft",
-      "kanal": "Samet Parlak 2",
-      "kanalId": "UCTGYEvyTOgQ07enm19mqUew",
-      "resim": "https://i.ytimg.com/vi/bzxKlCYaozA/mqdefault.jpg"
     }
   ]
 }
