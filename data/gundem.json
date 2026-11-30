@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-11-30T16:51:51.505Z",
+  "guncelleme": "2026-11-30T17:54:21.023Z",
   "olaylar": [
+    {
+      "id": "trend-ROnyRvEhPvk",
+      "tur": "trend",
+      "metin": "Lia kanalının “PINKIE PIE GERİ DÖNDÜ...” videosu trendlere 19. sıradan girdi.",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "ROnyRvEhPvk",
+      "baslik": "PINKIE PIE GERİ DÖNDÜ...",
+      "kanal": "Lia",
+      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
+      "resim": "https://i.ytimg.com/vi/ROnyRvEhPvk/mqdefault.jpg"
+    },
+    {
+      "id": "canli-RlOiIfGDOQk",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Ekrem İmamoğlu 1 Yılda Nasıl Diploma Aldı?  | CANLI HABER”",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "RlOiIfGDOQk",
+      "baslik": "Ekrem İmamoğlu 1 Yılda Nasıl Diploma Aldı?  | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/RlOiIfGDOQk/mqdefault.jpg?v=6b0db12e"
+    },
+    {
+      "id": "canli-ckfLscv0xBQ",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Melih Altınok İle Sebep Sonuç - #Canlı Yayın ᴴᴰ”",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "ckfLscv0xBQ",
+      "baslik": "Melih Altınok İle Sebep Sonuç - #Canlı Yayın ᴴᴰ",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/ckfLscv0xBQ/mqdefault.jpg?v=d"
+    },
+    {
+      "id": "canli-YtSSVGPCCUM",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Ahmet Hakan ile Tarafsız Bölge | CANLI HABER”",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "YtSSVGPCCUM",
+      "baslik": "Ahmet Hakan ile Tarafsız Bölge | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/YtSSVGPCCUM/mqdefault.jpg?v=6b0db072"
+    },
+    {
+      "id": "canli-F77nif6Dn3o",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Belçika'dan Diploma: Adaylık Mümkün Mü?”",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "F77nif6Dn3o",
+      "baslik": "#CANLI - Belçika'dan Diploma: Adaylık Mümkün Mü?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/F77nif6Dn3o/mqdefault.jpg?v=6b0db80d"
+    },
+    {
+      "id": "esik-100000-ROnyRvEhPvk",
+      "tur": "esik",
+      "metin": "Lia kanalının “PINKIE PIE GERİ DÖNDÜ...” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "ROnyRvEhPvk",
+      "baslik": "PINKIE PIE GERİ DÖNDÜ...",
+      "kanal": "Lia",
+      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
+      "resim": "https://i.ytimg.com/vi/ROnyRvEhPvk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-EsPXB6awW6U",
+      "tur": "esik",
+      "metin": "iplusd VR kanalının “SAMANLIKTA İĞNE ARAMAK... - iplusd VR” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-11-30T17:54:21.023Z",
+      "videoId": "EsPXB6awW6U",
+      "baslik": "SAMANLIKTA İĞNE ARAMAK... - iplusd VR",
+      "kanal": "iplusd VR",
+      "kanalId": "UCNdtVmqxTbuxDCcc_KPKYjQ",
+      "resim": "https://i.ytimg.com/vi/EsPXB6awW6U/mqdefault.jpg"
+    },
     {
       "id": "plan-qal07L-piAM",
       "tur": "plan",
@@ -1936,105 +2013,6 @@
       "kanal": "Refika'nın Mutfağı",
       "kanalId": "UCO3MaQR-Vh6cgBZRlD44jWg",
       "resim": "https://i.ytimg.com/vi/USDXYle0R0o/mqdefault.jpg"
-    },
-    {
-      "id": "trend-d4SmWz3YhLs",
-      "tur": "trend",
-      "metin": "LVBELC5 kanalının “Lvbel C5, AKDO, Batuflex - OHAOHAOHA” videosu trendlere 18. sıradan girdi.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "d4SmWz3YhLs",
-      "baslik": "Lvbel C5, AKDO, Batuflex - OHAOHAOHA",
-      "kanal": "LVBELC5",
-      "kanalId": "UC4KXKrDVE-WlIcBO0w0LQtg",
-      "resim": "https://i.ytimg.com/vi/d4SmWz3YhLs/mqdefault.jpg"
-    },
-    {
-      "id": "plan-smENsWl95QI",
-      "tur": "plan",
-      "metin": "TeknoSeyir, Cumartesi 22:00 için canlı yayın planladı: “GTA 6 PC Projeleri Tam Gaz, RDR Filmi İçin Ortak Arayışı, Game Awards Adayları/ Oyun Gündemi #46”",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "smENsWl95QI",
-      "baslik": "GTA 6 PC Projeleri Tam Gaz, RDR Filmi İçin Ortak Arayışı, Game Awards Adayları/ Oyun Gündemi #46",
-      "kanal": "TeknoSeyir",
-      "kanalId": "UCFIHrIGT0MBMRHzQtmzOWlQ",
-      "resim": "https://i.ytimg.com/vi/smENsWl95QI/mqdefault.jpg?v=6b0b0440"
-    },
-    {
-      "id": "esik-100000-CcPwb8Rau7A",
-      "tur": "esik",
-      "metin": "Ferited kanalının “ZENGİN vs FAKİR: Araba Yarışı Kapışması (Minecraft)” videosu 3 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "CcPwb8Rau7A",
-      "baslik": "ZENGİN vs FAKİR: Araba Yarışı Kapışması (Minecraft)",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/CcPwb8Rau7A/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-7pjlZQcXj_A",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Bu nedir loo 😊 #hayrettin #kaos #kaosshow” videosu 7 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "7pjlZQcXj_A",
-      "baslik": "Bu nedir loo 😊 #hayrettin #kaos #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/7pjlZQcXj_A/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-pqM1e_e_FXw",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA EN BÜYÜK ARABAYI BULDUM - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "pqM1e_e_FXw",
-      "baslik": "GTA 6 DA EN BÜYÜK ARABAYI BULDUM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/pqM1e_e_FXw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-d4SmWz3YhLs",
-      "tur": "esik",
-      "metin": "LVBELC5 kanalının “Lvbel C5, AKDO, Batuflex - OHAOHAOHA” videosu 19 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "d4SmWz3YhLs",
-      "baslik": "Lvbel C5, AKDO, Batuflex - OHAOHAOHA",
-      "kanal": "LVBELC5",
-      "kanalId": "UC4KXKrDVE-WlIcBO0w0LQtg",
-      "resim": "https://i.ytimg.com/vi/d4SmWz3YhLs/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-ii9MMqKScZM",
-      "tur": "esik",
-      "metin": "YED SHOW kanalının “SÜPER AYI KONUŞAN TOM KEDİ OLDU! 😱🐱” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "ii9MMqKScZM",
-      "baslik": "SÜPER AYI KONUŞAN TOM KEDİ OLDU! 😱🐱",
-      "kanal": "YED SHOW",
-      "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
-      "resim": "https://i.ytimg.com/vi/ii9MMqKScZM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-nEYcL1ikQtE",
-      "tur": "esik",
-      "metin": "SeseGel kanalının “TAMER NERDE? EMRECANLA İPTE DANS! AMONG US EKİBİ 2026 SAKLAMBAÇ!” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "nEYcL1ikQtE",
-      "baslik": "TAMER NERDE? EMRECANLA İPTE DANS! AMONG US EKİBİ 2026 SAKLAMBAÇ!",
-      "kanal": "SeseGel",
-      "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
-      "resim": "https://i.ytimg.com/vi/nEYcL1ikQtE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-kGlr2sd0ip8",
-      "tur": "esik",
-      "metin": "BoraLo kanalının “GTA 6'da HER ŞEY BİTTİ.. MİNECRAFT'a GERİ DÖNÜYORUM (final)” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-28T17:34:28.010Z",
-      "videoId": "kGlr2sd0ip8",
-      "baslik": "GTA 6'da HER ŞEY BİTTİ.. MİNECRAFT'a GERİ DÖNÜYORUM (final)",
-      "kanal": "BoraLo",
-      "kanalId": "UClSRQHOTv8551MUhNrtah2A",
-      "resim": "https://i.ytimg.com/vi/kGlr2sd0ip8/mqdefault.jpg"
     }
   ]
 }
