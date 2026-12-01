@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-01T19:59:18.565Z",
+  "guncelleme": "2026-12-01T21:56:56.582Z",
   "haberler": [
+    {
+      "baslik": "YouTube Recap 2026 altı yıl geriye gidiyor",
+      "link": "https://shiftdelete.net/youtube-recap-2026-nasil-bakilir",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-01T20:02:17.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/01/youtube-recap-2026-kapak-0112.jpg",
+      "ozet": "Yıllık izleme özetini sunan YouTube Recap 2026 dünya genelinde erişime açıldı. Yeni çok yıllık albüm, altı yıla kadar geriye giderek izleme alışkanlıklarınızın nasıl değiştiğini gösteriyor.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "13. hafta VAR kayıtları açıklandı",
       "link": "https://www.haberturk.com/spor/tff-super-lig-in-13-hafta-var-kayitlarini-aciklandi-3931616",
@@ -70,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 73,
       "adet": 0
     },
     {
@@ -143,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
