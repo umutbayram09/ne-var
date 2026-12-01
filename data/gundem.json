@@ -1,6 +1,105 @@
 {
-  "guncelleme": "2026-12-01T19:42:35.071Z",
+  "guncelleme": "2026-12-01T21:48:11.905Z",
   "olaylar": [
+    {
+      "id": "trend-ppBHuJilZe8",
+      "tur": "trend",
+      "metin": "Netflix Türkiye kanalının “Ganimet | Resmi Tanıtım Fragmanı | Netflix” videosu trendlere 14. sıradan girdi.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "ppBHuJilZe8",
+      "baslik": "Ganimet | Resmi Tanıtım Fragmanı | Netflix",
+      "kanal": "Netflix Türkiye",
+      "kanalId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "resim": "https://i.ytimg.com/vi/ppBHuJilZe8/mqdefault.jpg"
+    },
+    {
+      "id": "canli-pZOmQyL3p3s",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “\"Talepsiz\" Hediye Diploma! \"Belçika Üniversitesi Kendini Yalanlıyor\" - Memleket Meselesi | A Haber”",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "pZOmQyL3p3s",
+      "baslik": "\"Talepsiz\" Hediye Diploma! \"Belçika Üniversitesi Kendini Yalanlıyor\" - Memleket Meselesi | A Haber",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/pZOmQyL3p3s/mqdefault.jpg"
+    },
+    {
+      "id": "canli-5u2UFCY0mYg",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV”",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "5u2UFCY0mYg",
+      "baslik": "#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/5u2UFCY0mYg/mqdefault.jpg?v=6b0f045b"
+    },
+    {
+      "id": "esik-100000-8y52WXbkQLM",
+      "tur": "esik",
+      "metin": "Nevşin Mengü kanalının “Piyasada Para Yok İnşaat Sektörü Günü Kurtarıyor” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "8y52WXbkQLM",
+      "baslik": "Piyasada Para Yok İnşaat Sektörü Günü Kurtarıyor",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/8y52WXbkQLM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-rB2-4FRLSns",
+      "tur": "esik",
+      "metin": "Enes Batur S kanalının “GTA 6 Tek Seferde Bitirmek...” videosu 2 günde 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "rB2-4FRLSns",
+      "baslik": "GTA 6 Tek Seferde Bitirmek...",
+      "kanal": "Enes Batur S",
+      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
+      "resim": "https://i.ytimg.com/vi/rB2-4FRLSns/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-PL7V8NIfq-g",
+      "tur": "esik",
+      "metin": "Zeynep Bastık kanalının “İstesen de Sevemezsin (Akustik) | Zeynep Bastık & ​Nova Norda” videosu 7 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "PL7V8NIfq-g",
+      "baslik": "İstesen de Sevemezsin (Akustik) | Zeynep Bastık & ​Nova Norda",
+      "kanal": "Zeynep Bastık",
+      "kanalId": "UCJWZnZvzKKZAxzS3ENuqbsg",
+      "resim": "https://i.ytimg.com/vi/PL7V8NIfq-g/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-to3hou6yiko",
+      "tur": "esik",
+      "metin": "Remzi Kamalak kanalının “YIKILIŞ RK #9! 3 Maçtan 1'ini Bile KAZANAMAZSAM İlk 11'den Biri SİLİNİYOR!” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "to3hou6yiko",
+      "baslik": "YIKILIŞ RK #9! 3 Maçtan 1'ini Bile KAZANAMAZSAM İlk 11'den Biri SİLİNİYOR!",
+      "kanal": "Remzi Kamalak",
+      "kanalId": "UCbaLwi1xl2wUNNZycbfQdIg",
+      "resim": "https://i.ytimg.com/vi/to3hou6yiko/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Emix4G95eLE",
+      "tur": "esik",
+      "metin": "SeseGel kanalının “AMONGUS EKİBİ 2026! MODLU OYUNDA HAYALET İMPOSTOR OLDUM TEK KALDIM!” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "Emix4G95eLE",
+      "baslik": "AMONGUS EKİBİ 2026! MODLU OYUNDA HAYALET İMPOSTOR OLDUM TEK KALDIM!",
+      "kanal": "SeseGel",
+      "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
+      "resim": "https://i.ytimg.com/vi/Emix4G95eLE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-RFJ23tTfTdw",
+      "tur": "esik",
+      "metin": "Oyun Rotası kanalının “PİTBULL TERMİNATÖR EVE KAMERA TAKIP HERKESİ İZLEDİ! - GTA 5” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-01T21:48:11.905Z",
+      "videoId": "RFJ23tTfTdw",
+      "baslik": "PİTBULL TERMİNATÖR EVE KAMERA TAKIP HERKESİ İZLEDİ! - GTA 5",
+      "kanal": "Oyun Rotası",
+      "kanalId": "UClP3FueJeQ9wrMqiEDxJkDg",
+      "resim": "https://i.ytimg.com/vi/RFJ23tTfTdw/mqdefault.jpg"
+    },
     {
       "id": "trend-iCX82VhraEc",
       "tur": "trend",
@@ -1980,171 +2079,6 @@
       "kanal": "Kozmik Karınca",
       "kanalId": "UCkFVj7d9rRFuGANSNCaTsfg",
       "resim": "https://i.ytimg.com/vi/5ebNqXSqawE/mqdefault.jpg"
-    },
-    {
-      "id": "trend-tjz9UwC8Nvc",
-      "tur": "trend",
-      "metin": "EmirhanCTN Roblox kanalının “2400 ROBUX HARCAYIP CYBRIX MOTOR ALDIM! (420 KM HIZ) 😱 | Roblox” videosu trendlere 20. sıradan girdi.",
-      "tarih": "2026-11-29T21:36:15.784Z",
-      "videoId": "tjz9UwC8Nvc",
-      "baslik": "2400 ROBUX HARCAYIP CYBRIX MOTOR ALDIM! (420 KM HIZ) 😱 | Roblox",
-      "kanal": "EmirhanCTN Roblox",
-      "kanalId": "UCKyasU_ct-abyrElyMt09tg",
-      "resim": "https://i.ytimg.com/vi/tjz9UwC8Nvc/mqdefault.jpg"
-    },
-    {
-      "id": "plan-pwRYFhB_hpA",
-      "tur": "plan",
-      "metin": "Habertürk TV, Pazartesi 01:00 için canlı yayın planladı: “Özel Yeni Bir 6'lı Masa Mı Açıklayacak? | Karşıt Görüş - 29 Kasım 2026”",
-      "tarih": "2026-11-29T21:36:15.784Z",
-      "videoId": "pwRYFhB_hpA",
-      "baslik": "Özel Yeni Bir 6'lı Masa Mı Açıklayacak? | Karşıt Görüş - 29 Kasım 2026",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/pwRYFhB_hpA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-mL1qyQlHsC0",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “Çarkı Çevir, ÇIKAN CEZAYI YAP 😜” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T21:36:15.784Z",
-      "videoId": "mL1qyQlHsC0",
-      "baslik": "Çarkı Çevir, ÇIKAN CEZAYI YAP 😜",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/mL1qyQlHsC0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-OKxr23x4kVw",
-      "tur": "esik",
-      "metin": "Barış Özcan kanalının “Kimsenin Okuyamadığı İspat” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T21:36:15.784Z",
-      "videoId": "OKxr23x4kVw",
-      "baslik": "Kimsenin Okuyamadığı İspat",
-      "kanal": "Barış Özcan",
-      "kanalId": "UCv6jcPwFujuTIwFQ11jt1Yw",
-      "resim": "https://i.ytimg.com/vi/OKxr23x4kVw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-tjz9UwC8Nvc",
-      "tur": "esik",
-      "metin": "EmirhanCTN Roblox kanalının “2400 ROBUX HARCAYIP CYBRIX MOTOR ALDIM! (420 KM HIZ) 😱 | Roblox” videosu 7 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T21:36:15.784Z",
-      "videoId": "tjz9UwC8Nvc",
-      "baslik": "2400 ROBUX HARCAYIP CYBRIX MOTOR ALDIM! (420 KM HIZ) 😱 | Roblox",
-      "kanal": "EmirhanCTN Roblox",
-      "kanalId": "UCKyasU_ct-abyrElyMt09tg",
-      "resim": "https://i.ytimg.com/vi/tjz9UwC8Nvc/mqdefault.jpg"
-    },
-    {
-      "id": "canli-i9oC4rHqZXU",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “HÜRMÜZ'DE ABLUKA SAVAŞI BAŞLADI! | CANLI HABER”",
-      "tarih": "2026-11-29T20:38:21.583Z",
-      "videoId": "i9oC4rHqZXU",
-      "baslik": "HÜRMÜZ'DE ABLUKA SAVAŞI BAŞLADI! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/i9oC4rHqZXU/mqdefault.jpg?v=6b0c80b6"
-    },
-    {
-      "id": "esik-100000-vkIe93fX65w",
-      "tur": "esik",
-      "metin": "Beyaz Kurt kanalının “GTA 6 BU KEZ FENA S*ÇTI (çalındı)” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T20:38:21.583Z",
-      "videoId": "vkIe93fX65w",
-      "baslik": "GTA 6 BU KEZ FENA S*ÇTI (çalındı)",
-      "kanal": "Beyaz Kurt",
-      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
-      "resim": "https://i.ytimg.com/vi/vkIe93fX65w/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-FPwWmoOkDUA",
-      "tur": "esik",
-      "metin": "Noluyo Ya ¿ kanalının “Arka arkaya yalanlar sıkan ufaklık” videosu 13 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T20:38:21.583Z",
-      "videoId": "FPwWmoOkDUA",
-      "baslik": "Arka arkaya yalanlar sıkan ufaklık",
-      "kanal": "Noluyo Ya ¿",
-      "kanalId": "UC4-bGrwiQOCVpvQwEGWaqGA",
-      "resim": "https://i.ytimg.com/vi/FPwWmoOkDUA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-anqYLtopN6Y",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “GECE 3'te HAVUZ NEDEN KIRMIZI OLDU ?! (büyük gizem)” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T20:38:21.583Z",
-      "videoId": "anqYLtopN6Y",
-      "baslik": "GECE 3'te HAVUZ NEDEN KIRMIZI OLDU ?! (büyük gizem)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/anqYLtopN6Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-OYEnYKLhgv0",
-      "tur": "esik",
-      "metin": "Orkun Işıtmak kanalının “HİNDİSTAN’IN EN DÜŞÜK PUANLI RESTORANTLARI!” videosu 2 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-11-29T20:38:21.583Z",
-      "videoId": "OYEnYKLhgv0",
-      "baslik": "HİNDİSTAN’IN EN DÜŞÜK PUANLI RESTORANTLARI!",
-      "kanal": "Orkun Işıtmak",
-      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
-      "resim": "https://i.ytimg.com/vi/OYEnYKLhgv0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-s4sTmNWz-ac",
-      "tur": "esik",
-      "metin": "Remzi Kamalak kanalının “Beşiktaş - Galatasaray Derbisi ÖZEL MAÇ! +9 GOL! GOL YAĞMURU 🔥  eFootball Mobile 2027” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T20:38:21.583Z",
-      "videoId": "s4sTmNWz-ac",
-      "baslik": "Beşiktaş - Galatasaray Derbisi ÖZEL MAÇ! +9 GOL! GOL YAĞMURU 🔥  eFootball Mobile 2027",
-      "kanal": "Remzi Kamalak",
-      "kanalId": "UCbaLwi1xl2wUNNZycbfQdIg",
-      "resim": "https://i.ytimg.com/vi/s4sTmNWz-ac/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-_OWEsaPv7JI",
-      "tur": "esik",
-      "metin": "Fenerbahçe SK kanalının “🔵 Fenerbahçe 3-0 Erzurumspor FK | Trendyol Süper Lig 13. Hafta” videosu 1 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T19:43:17.253Z",
-      "videoId": "_OWEsaPv7JI",
-      "baslik": "🔵 Fenerbahçe 3-0 Erzurumspor FK | Trendyol Süper Lig 13. Hafta",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/_OWEsaPv7JI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-1vrWzOyT0x8",
-      "tur": "esik",
-      "metin": "Mantra  kanalının “Eto'o'nun gözü Adebayor’un tahtında👑  Otobid | #Reklam” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T19:43:17.253Z",
-      "videoId": "1vrWzOyT0x8",
-      "baslik": "Eto'o'nun gözü Adebayor’un tahtında👑  Otobid | #Reklam",
-      "kanal": "Mantra ",
-      "kanalId": "UC28kupTc-n580PhgT1KT2uw",
-      "resim": "https://i.ytimg.com/vi/1vrWzOyT0x8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-GxXAqePZHBw",
-      "tur": "esik",
-      "metin": "Beşiktaş JK kanalının “Oyuncularımız Orkun Kökçü ve Salih Özcan'ın Hapoel Beer-Sheva Galibiyeti Sonrası Açıklamaları” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T19:43:17.253Z",
-      "videoId": "GxXAqePZHBw",
-      "baslik": "Oyuncularımız Orkun Kökçü ve Salih Özcan'ın Hapoel Beer-Sheva Galibiyeti Sonrası Açıklamaları",
-      "kanal": "Beşiktaş JK",
-      "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
-      "resim": "https://i.ytimg.com/vi/GxXAqePZHBw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-_N9KB5Z8iTA",
-      "tur": "esik",
-      "metin": "Lia kanalının “DEDEM NEDEN BU KADAR SUSADI?! - Roblox” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T19:43:17.253Z",
-      "videoId": "_N9KB5Z8iTA",
-      "baslik": "DEDEM NEDEN BU KADAR SUSADI?! - Roblox",
-      "kanal": "Lia",
-      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
-      "resim": "https://i.ytimg.com/vi/_N9KB5Z8iTA/mqdefault.jpg"
     }
   ]
 }
