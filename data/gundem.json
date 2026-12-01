@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-01T13:05:38.179Z",
+  "guncelleme": "2026-12-01T15:38:08.064Z",
   "olaylar": [
+    {
+      "id": "trend--XL40cO7jUM",
+      "tur": "trend",
+      "metin": "Minecraft Parodileri kanalının “GERÇEK HAYATTA POLİS OLMAK!” videosu trendlere 14. sıradan girdi.",
+      "tarih": "2026-12-01T15:38:08.064Z",
+      "videoId": "-XL40cO7jUM",
+      "baslik": "GERÇEK HAYATTA POLİS OLMAK!",
+      "kanal": "Minecraft Parodileri",
+      "kanalId": "UC2XbMXD6jSrixkpgs7vHFUA",
+      "resim": "https://i.ytimg.com/vi/-XL40cO7jUM/mqdefault.jpg"
+    },
+    {
+      "id": "plan-k3z7tVLzc2g",
+      "tur": "plan",
+      "metin": "Habertürk TV, Salı 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-01T15:38:08.064Z",
+      "videoId": "k3z7tVLzc2g",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/k3z7tVLzc2g/mqdefault.jpg?v=6b0ee168"
+    },
+    {
+      "id": "canli-cXT1cDWD9hs",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Semiha Şahin ile Akşam Haberleri - #HabertürkTV”",
+      "tarih": "2026-12-01T15:38:08.064Z",
+      "videoId": "cXT1cDWD9hs",
+      "baslik": "#CANLI - Semiha Şahin ile Akşam Haberleri - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/cXT1cDWD9hs/mqdefault.jpg?v=6b0ee0d2"
+    },
+    {
+      "id": "plan-9GS5lfVwJ60",
+      "tur": "plan",
+      "metin": "Rabona, Salı 21:00 için canlı yayın planladı: “4 YABANCI YERİNE 1 SÜPER STAR! ELDEN KAÇAN MAÇ! BEŞİKTAŞ 1 GALATASARAY 1”",
+      "tarih": "2026-12-01T15:38:08.064Z",
+      "videoId": "9GS5lfVwJ60",
+      "baslik": "4 YABANCI YERİNE 1 SÜPER STAR! ELDEN KAÇAN MAÇ! BEŞİKTAŞ 1 GALATASARAY 1",
+      "kanal": "Rabona",
+      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
+      "resim": "https://i.ytimg.com/vi/9GS5lfVwJ60/mqdefault.jpg?v=6b0ed412"
+    },
+    {
+      "id": "plan-xeupKmNNy4E",
+      "tur": "plan",
+      "metin": "Saba Tümer, Salı 19:00 için canlı yayın planladı: “Gülse Birsel: \"Hayatımdan Film Olmaz\" | Saba Tümer ile Kafayı Değiştir”",
+      "tarih": "2026-12-01T15:38:08.064Z",
+      "videoId": "xeupKmNNy4E",
+      "baslik": "Gülse Birsel: \"Hayatımdan Film Olmaz\" | Saba Tümer ile Kafayı Değiştir",
+      "kanal": "Saba Tümer",
+      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
+      "resim": "https://i.ytimg.com/vi/xeupKmNNy4E/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-BJ38L5_sh5k",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “DÖNDÜK DOLAŞTIK YİNE İMAMOĞLU'NUN DİPLOMA TARTIŞMASINA GELDİK MUHALEFET BÜYÜK FIRSATI GERİ ÇEKTİ!!” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-01T15:38:08.064Z",
+      "videoId": "BJ38L5_sh5k",
+      "baslik": "DÖNDÜK DOLAŞTIK YİNE İMAMOĞLU'NUN DİPLOMA TARTIŞMASINA GELDİK MUHALEFET BÜYÜK FIRSATI GERİ ÇEKTİ!!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/BJ38L5_sh5k/mqdefault.jpg"
+    },
     {
       "id": "trend-qtlcTiypPRI",
       "tur": "trend",
@@ -1903,138 +1969,6 @@
       "kanal": "SeseGel",
       "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
       "resim": "https://i.ytimg.com/vi/FcYkCDVJjI0/mqdefault.jpg"
-    },
-    {
-      "id": "canli-tUj2D0cnBRA",
-      "tur": "canli",
-      "metin": "TRT SPOR canlı yayına başladı: “🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"”",
-      "tarih": "2026-11-29T15:33:16.407Z",
-      "videoId": "tUj2D0cnBRA",
-      "baslik": "🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/tUj2D0cnBRA/mqdefault.jpg?v=6b0c1a5a"
-    },
-    {
-      "id": "esik-100000-kq4AHvOeTAQ",
-      "tur": "esik",
-      "metin": "TAMER kanalının “YENİ HAYAT! GTA 6 TÜRKÇE DUBLAJ 10. Bölüm” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T15:33:16.407Z",
-      "videoId": "kq4AHvOeTAQ",
-      "baslik": "YENİ HAYAT! GTA 6 TÜRKÇE DUBLAJ 10. Bölüm",
-      "kanal": "TAMER",
-      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
-      "resim": "https://i.ytimg.com/vi/kq4AHvOeTAQ/mqdefault.jpg"
-    },
-    {
-      "id": "canli-_OWEsaPv7JI",
-      "tur": "canli",
-      "metin": "Fenerbahçe SK canlı yayına başladı: “🔵 CANLI | Fenerbahçe - Erzurumspor FK | Trendyol Süper Lig 13. Hafta”",
-      "tarih": "2026-11-29T14:36:06.538Z",
-      "videoId": "_OWEsaPv7JI",
-      "baslik": "🔵 CANLI | Fenerbahçe - Erzurumspor FK | Trendyol Süper Lig 13. Hafta",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/_OWEsaPv7JI/mqdefault.jpg?v=6b0c37be"
-    },
-    {
-      "id": "esik-100000--XL40cO7jUM",
-      "tur": "esik",
-      "metin": "Minecraft Parodileri kanalının “GERÇEK HAYATTA POLİS OLMAK!” videosu 3 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T14:36:06.538Z",
-      "videoId": "-XL40cO7jUM",
-      "baslik": "GERÇEK HAYATTA POLİS OLMAK!",
-      "kanal": "Minecraft Parodileri",
-      "kanalId": "UC2XbMXD6jSrixkpgs7vHFUA",
-      "resim": "https://i.ytimg.com/vi/-XL40cO7jUM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-rB2-4FRLSns",
-      "tur": "esik",
-      "metin": "Enes Batur S kanalının “GTA 6 Tek Seferde Bitirmek...” videosu 5 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T14:36:06.538Z",
-      "videoId": "rB2-4FRLSns",
-      "baslik": "GTA 6 Tek Seferde Bitirmek...",
-      "kanal": "Enes Batur S",
-      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
-      "resim": "https://i.ytimg.com/vi/rB2-4FRLSns/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-I5fn-2VJ064",
-      "tur": "esik",
-      "metin": "Batuflex kanalının “BATUFLEX X UZI - HAALAND & CHERKI ⚔️ [OFFICIAL VIDEO]” videosu 3 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T14:36:06.538Z",
-      "videoId": "I5fn-2VJ064",
-      "baslik": "BATUFLEX X UZI - HAALAND & CHERKI ⚔️ [OFFICIAL VIDEO]",
-      "kanal": "Batuflex",
-      "kanalId": "UC1hoezfTCfK2SqH4KyNdGPA",
-      "resim": "https://i.ytimg.com/vi/I5fn-2VJ064/mqdefault.jpg"
-    },
-    {
-      "id": "plan-VDN3Wdy-rfs",
-      "tur": "plan",
-      "metin": "Rabona, Pazar 21:30 için canlı yayın planladı: “BEŞİKTAŞ-GALATASARAY DERBİSİ! ZORLU BATUM DÖNÜŞÜ, MUHTEMEL 11 VE SON DURUM!”",
-      "tarih": "2026-11-29T13:32:36.711Z",
-      "videoId": "VDN3Wdy-rfs",
-      "baslik": "BEŞİKTAŞ-GALATASARAY DERBİSİ! ZORLU BATUM DÖNÜŞÜ, MUHTEMEL 11 VE SON DURUM!",
-      "kanal": "Rabona",
-      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
-      "resim": "https://i.ytimg.com/vi/VDN3Wdy-rfs/mqdefault.jpg?v=6b0c1c4d"
-    },
-    {
-      "id": "plan-tUj2D0cnBRA",
-      "tur": "plan",
-      "metin": "TRT SPOR, Pazar 17:55 için canlı yayın planladı: “🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"”",
-      "tarih": "2026-11-29T13:32:36.711Z",
-      "videoId": "tUj2D0cnBRA",
-      "baslik": "🔴 CANLI | Eczacıbaşı Peron İstanbul - Galatasaray Daikin \"Vodafone Sultanlar Ligi\"",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/tUj2D0cnBRA/mqdefault.jpg?v=6b0c1a5a"
-    },
-    {
-      "id": "esik-100000-uJe2SmXeBMI",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “BİZ GERÇEK BİR TAKIMIZ! @PUBGMOBILETürkiye” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T13:32:36.711Z",
-      "videoId": "uJe2SmXeBMI",
-      "baslik": "BİZ GERÇEK BİR TAKIMIZ! @PUBGMOBILETürkiye",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/uJe2SmXeBMI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Bu3ISJWY8gg",
-      "tur": "esik",
-      "metin": "Onedio kanalının “Pınar Altuğ Atacan ve Yağmur Atacan Sırt Sırta’da! Atacanlar Ailesi!” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T13:32:36.711Z",
-      "videoId": "Bu3ISJWY8gg",
-      "baslik": "Pınar Altuğ Atacan ve Yağmur Atacan Sırt Sırta’da! Atacanlar Ailesi!",
-      "kanal": "Onedio",
-      "kanalId": "UCRr2Ib2uv9JSr77h6dY1d3A",
-      "resim": "https://i.ytimg.com/vi/Bu3ISJWY8gg/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-CTbpPlVSBtY",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Davul Zurna Amca 🥁” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T13:32:36.711Z",
-      "videoId": "CTbpPlVSBtY",
-      "baslik": "Davul Zurna Amca 🥁",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/CTbpPlVSBtY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-gQZm2uQLnGY",
-      "tur": "esik",
-      "metin": "Ümidi kanalının “ROBERTO CARLOS İMKANSIZ 36 METRE FRİKİK GOL 😱 LİDERLİK MAÇI ! ÜMİDİ VS SESEGEL KAPIŞMA LİGİ 2027 !” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-29T13:32:36.711Z",
-      "videoId": "gQZm2uQLnGY",
-      "baslik": "ROBERTO CARLOS İMKANSIZ 36 METRE FRİKİK GOL 😱 LİDERLİK MAÇI ! ÜMİDİ VS SESEGEL KAPIŞMA LİGİ 2027 !",
-      "kanal": "Ümidi",
-      "kanalId": "UCHA_Ac7zHPCxQi3ZBbkBLvA",
-      "resim": "https://i.ytimg.com/vi/gQZm2uQLnGY/mqdefault.jpg"
     }
   ]
 }
