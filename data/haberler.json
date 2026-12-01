@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-01T17:57:36.515Z",
+  "guncelleme": "2026-12-01T19:59:18.565Z",
   "haberler": [
+    {
+      "baslik": "13. hafta VAR kayıtları açıklandı",
+      "link": "https://www.haberturk.com/spor/tff-super-lig-in-13-hafta-var-kayitlarini-aciklandi-3931616",
+      "kaynak": "Habertürk",
+      "konu": "Gündem",
+      "tarih": "2026-12-01T19:15:56.000Z",
+      "resim": "https://im.haberturk.com/l/2026/12/01/ver1796152538/3931616/jpg/1920x1080",
+      "ozet": "TFF, Süper Lig'in 13. haftasında oynanan karşılaşmaların Video Yardımcı Hakem (VAR) kayıtlarını YouTube hesabından ses ve görüntülü olarak paylaştı. İşte merakla beklenen VAR konuşmaları...",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Monster Abra AD2 V1.4.3 Oyuncu Kasası İncelemesi",
       "link": "https://www.webtekno.com/monster-abra-ad2-v1-4-3-oyuncu-kasasi-inceleme-h229750.html",
@@ -69,7 +79,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sözcü",
