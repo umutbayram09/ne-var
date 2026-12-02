@@ -1,6 +1,138 @@
 {
-  "guncelleme": "2026-12-02T05:57:11.424Z",
+  "guncelleme": "2026-12-02T08:04:00.344Z",
   "olaylar": [
+    {
+      "id": "trend-HDNkz2OC8l8",
+      "tur": "trend",
+      "metin": "SlisTeaser kanalının “Avengers: Doomsday | “Consequences” Trailer | Marvel Studios” videosu trendlere 17. sıradan girdi.",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "HDNkz2OC8l8",
+      "baslik": "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+      "kanal": "SlisTeaser",
+      "kanalId": "UCDDi11mkTjjmn4QoQkeKYaQ",
+      "resim": "https://i.ytimg.com/vi/HDNkz2OC8l8/mqdefault.jpg"
+    },
+    {
+      "id": "canli-pdCgjw5F3Eo",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari ücrette ilk toplantı tarihi belli oldu! Asgari ücret ne kadar olacak?”",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "pdCgjw5F3Eo",
+      "baslik": "#CANLI - Asgari ücrette ilk toplantı tarihi belli oldu! Asgari ücret ne kadar olacak?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/pdCgjw5F3Eo/mqdefault.jpg"
+    },
+    {
+      "id": "plan-QccGnOS4eOs",
+      "tur": "plan",
+      "metin": "Medyascope TV, Çarşamba 11:45 için canlı yayın planladı: “Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI”",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "QccGnOS4eOs",
+      "baslik": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/QccGnOS4eOs/mqdefault.jpg?v=6b0fcb38"
+    },
+    {
+      "id": "canli-GOy9W-cGKgM",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI”",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "GOy9W-cGKgM",
+      "baslik": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/GOy9W-cGKgM/mqdefault.jpg?v=6b0fca6d"
+    },
+    {
+      "id": "plan-MCo-p7GcIEU",
+      "tur": "plan",
+      "metin": "Medyascope TV, Çarşamba 14:00 için canlı yayın planladı: “Meclis Genel Kurulu görüşmeleri devam ediyor #CANLI”",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "MCo-p7GcIEU",
+      "baslik": "Meclis Genel Kurulu görüşmeleri devam ediyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/MCo-p7GcIEU/mqdefault.jpg?v=6b0fc5b7"
+    },
+    {
+      "id": "canli-xE35nGj_BLM",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “\"Evde Nakit Bulundurun\" Çağrısı! Belçika'da Ne Oluyor? I CANLI HABER”",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "xE35nGj_BLM",
+      "baslik": "\"Evde Nakit Bulundurun\" Çağrısı! Belçika'da Ne Oluyor? I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/xE35nGj_BLM/mqdefault.jpg?v=6b0fb33f"
+    },
+    {
+      "id": "canli-waFUdJ1KgTc",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “İstanbul'a Kar Geldi! I CANLI HABER”",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "waFUdJ1KgTc",
+      "baslik": "İstanbul'a Kar Geldi! I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/waFUdJ1KgTc/mqdefault.jpg?v=6b0fb2e6"
+    },
+    {
+      "id": "esik-100000-uRNHlEi0DW8",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 01.12.2026 @masterchefturkiye​” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "uRNHlEi0DW8",
+      "baslik": "MasterChef Türkiye | 01.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/uRNHlEi0DW8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-ConNSWISyXc",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 02.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "ConNSWISyXc",
+      "baslik": "MasterChef Türkiye 02.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/ConNSWISyXc/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-nxkZnsGU3bw",
+      "tur": "esik",
+      "metin": "Socrates Dergi kanalının “Houston-Lakers, Alperen & Amen, Washington Wizards I Amerikan Mutfak #19” videosu 16 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "nxkZnsGU3bw",
+      "baslik": "Houston-Lakers, Alperen & Amen, Washington Wizards I Amerikan Mutfak #19",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/nxkZnsGU3bw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-_yW53Ny8EVM",
+      "tur": "esik",
+      "metin": "Evrim Ağacı kanalının “Yılanların Dili Neden Çatallı?” videosu 17 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "_yW53Ny8EVM",
+      "baslik": "Yılanların Dili Neden Çatallı?",
+      "kanal": "Evrim Ağacı",
+      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
+      "resim": "https://i.ytimg.com/vi/_yW53Ny8EVM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-HDNkz2OC8l8",
+      "tur": "esik",
+      "metin": "SlisTeaser kanalının “Avengers: Doomsday | “Consequences” Trailer | Marvel Studios” videosu 19 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-02T08:04:00.344Z",
+      "videoId": "HDNkz2OC8l8",
+      "baslik": "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+      "kanal": "SlisTeaser",
+      "kanalId": "UCDDi11mkTjjmn4QoQkeKYaQ",
+      "resim": "https://i.ytimg.com/vi/HDNkz2OC8l8/mqdefault.jpg"
+    },
     {
       "id": "canli-61WuLEd0r1A",
       "tur": "canli",
@@ -2112,61 +2244,6 @@
       "kanal": "VURAL",
       "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
       "resim": "https://i.ytimg.com/vi/0iTRFMLWZEA/mqdefault.jpg"
-    },
-    {
-      "id": "canli-jVrCwfEUDYo",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “İran-ABD Gerilimi Tırmandı, Hürmüz'de Abluka! | CANLI HABER”",
-      "tarih": "2026-11-30T06:44:02.927Z",
-      "videoId": "jVrCwfEUDYo",
-      "baslik": "İran-ABD Gerilimi Tırmandı, Hürmüz'de Abluka! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/jVrCwfEUDYo/mqdefault.jpg?v=6b0d13fe"
-    },
-    {
-      "id": "canli--yB07cWQU44",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Çatalca'da Selde Mahsur Kalan 66 Kişi Kurtarıldı | CANLI HABER”",
-      "tarih": "2026-11-30T06:44:02.927Z",
-      "videoId": "-yB07cWQU44",
-      "baslik": "Çatalca'da Selde Mahsur Kalan 66 Kişi Kurtarıldı | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/-yB07cWQU44/mqdefault.jpg?v=6b0d1387"
-    },
-    {
-      "id": "canli--rwQcJZpNQQ",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - 14 İle Sarı Kod: Sağanak, Fırtına ve Kar Geliyor! İstanbul'a Kar Ne Zaman Yağacak?”",
-      "tarih": "2026-11-30T06:44:02.927Z",
-      "videoId": "-rwQcJZpNQQ",
-      "baslik": "#CANLI - 14 İle Sarı Kod: Sağanak, Fırtına ve Kar Geliyor! İstanbul'a Kar Ne Zaman Yağacak?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/-rwQcJZpNQQ/mqdefault.jpg?v=6b0d13ed"
-    },
-    {
-      "id": "esik-100000-BYPfglxJV1c",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 29.11.2026 @masterchefturkiye​” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T06:44:02.927Z",
-      "videoId": "BYPfglxJV1c",
-      "baslik": "MasterChef Türkiye | 29.11.2026 @masterchefturkiye​",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/BYPfglxJV1c/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-rrNadKyT24I",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “Kuğulu Park’tan İyi Haber Geldi😂 | Can Yılmaz İle Geri Vites” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T06:44:02.927Z",
-      "videoId": "rrNadKyT24I",
-      "baslik": "Kuğulu Park’tan İyi Haber Geldi😂 | Can Yılmaz İle Geri Vites",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/rrNadKyT24I/mqdefault.jpg"
     }
   ]
 }
