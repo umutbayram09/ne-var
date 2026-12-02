@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-02T06:44:12.170Z",
+  "guncelleme": "2026-12-02T09:36:55.426Z",
   "haberler": [
+    {
+      "baslik": "YouTube 2026 Özetini Yayınladı: Bu Yıl Neler İzlediğinizi ve Dinlediğinizi Görebilirsiniz!",
+      "link": "https://www.webtekno.com/youtube-2026-ozetini-yayinladi-h229768.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-02T08:04:09.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/699493/699493-640xauto.jpg",
+      "ozet": "YouTube ve YouTube Music 2026 yıl sonu özetleri yayınlandı.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Google Arama profili geldi! Profilinizi nasıl oluşturacaksınız?",
       "link": "https://shiftdelete.net/google-arama-profili-nasil-alinir",
@@ -19,16 +29,6 @@
       "tarih": "2026-12-01T20:02:17.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/01/youtube-recap-2026-kapak-0112.jpg",
       "ozet": "Yıllık izleme özetini sunan YouTube Recap 2026 dünya genelinde erişime açıldı. Yeni çok yıllık albüm, altı yıla kadar geriye giderek izleme alışkanlıklarınızın nasıl değiştiğini gösteriyor.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "13. hafta VAR kayıtları açıklandı",
-      "link": "https://www.haberturk.com/spor/tff-super-lig-in-13-hafta-var-kayitlarini-aciklandi-3931616",
-      "kaynak": "Habertürk",
-      "konu": "Gündem",
-      "tarih": "2026-12-01T19:15:56.000Z",
-      "resim": "https://im.haberturk.com/l/2026/12/01/ver1796152538/3931616/jpg/1920x1080",
-      "ozet": "TFF, Süper Lig'in 13. haftasında oynanan karşılaşmaların Video Yardımcı Hakem (VAR) kayıtlarını YouTube hesabından ses ve görüntülü olarak paylaştı. İşte merakla beklenen VAR konuşmaları...",
       "eslesen": "youtube"
     },
     {
@@ -90,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 68,
+      "okunan": 66,
       "adet": 0
     },
     {
@@ -99,7 +99,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sözcü",
@@ -154,8 +154,8 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 44,
-      "adet": 2
+      "okunan": 50,
+      "adet": 3
     },
     {
       "kaynak": "ShiftDelete.Net",
