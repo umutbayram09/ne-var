@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-02T04:20:12.555Z",
+  "guncelleme": "2026-12-02T06:44:12.170Z",
   "haberler": [
+    {
+      "baslik": "Google Arama profili geldi! Profilinizi nasıl oluşturacaksınız?",
+      "link": "https://shiftdelete.net/google-arama-profili-nasil-alinir",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-02T06:39:57.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/02/google-arama-profili-kapak-0212.jpg",
+      "ozet": "Google, içerik üreticileri ve yayıncılar için sunduğu Arama profili özelliğini 1 Aralık 2026 itibarıyla dünya geneline açtı. YouTube, Instagram, X ya da TikTok'ta en az 10 bin takipçiye ulaşan hesaplar, Türkçe arayüzle a",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube Recap 2026 altı yıl geriye gidiyor",
       "link": "https://shiftdelete.net/youtube-recap-2026-nasil-bakilir",
@@ -80,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 62,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -144,7 +154,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 43,
+      "okunan": 44,
       "adet": 2
     },
     {
@@ -153,7 +163,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
