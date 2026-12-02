@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-02T03:49:10.029Z",
+  "guncelleme": "2026-12-02T05:57:11.424Z",
   "olaylar": [
+    {
+      "id": "canli-61WuLEd0r1A",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Meteoroloji'den 19 il için sarı kod! Sağanak yağmur, kar ve fırtına var”",
+      "tarih": "2026-12-02T05:57:11.424Z",
+      "videoId": "61WuLEd0r1A",
+      "baslik": "#CANLI - Meteoroloji'den 19 il için sarı kod! Sağanak yağmur, kar ve fırtına var",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/61WuLEd0r1A/mqdefault.jpg?v=3"
+    },
+    {
+      "id": "esik-100000-xeupKmNNy4E",
+      "tur": "esik",
+      "metin": "Saba Tümer kanalının “Gülse Birsel: \"Hayatımdan Film Olmaz\" | Saba Tümer ile Kafayı Değiştir” videosu 14 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T05:57:11.424Z",
+      "videoId": "xeupKmNNy4E",
+      "baslik": "Gülse Birsel: \"Hayatımdan Film Olmaz\" | Saba Tümer ile Kafayı Değiştir",
+      "kanal": "Saba Tümer",
+      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
+      "resim": "https://i.ytimg.com/vi/xeupKmNNy4E/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-w3wQBQfnuVs",
       "tur": "esik",
