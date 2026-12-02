@@ -1,6 +1,116 @@
 {
-  "guncelleme": "2026-12-02T08:04:00.344Z",
+  "guncelleme": "2026-12-02T10:53:50.096Z",
   "olaylar": [
+    {
+      "id": "plan-6xwiolbXkzE",
+      "tur": "plan",
+      "metin": "Nevşin Mengü, Çarşamba 15:00 için canlı yayın planladı: “ODTÜ ile Başladı. Bakanlar ile Devam Etti. Kim Neye İtiraz Ediyor? | Bugün Ne Oldu? Nevşin Mengü”",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "6xwiolbXkzE",
+      "baslik": "ODTÜ ile Başladı. Bakanlar ile Devam Etti. Kim Neye İtiraz Ediyor? | Bugün Ne Oldu? Nevşin Mengü",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/6xwiolbXkzE/mqdefault.jpg?v=6b0ff552"
+    },
+    {
+      "id": "canli-FWN377c6dmg",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Sarıyer'de Kargo Gemisi Karaya Oturdu! 10 Personel İçin Kurtarma Operasyonu A Haber'de! | A Haber”",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "FWN377c6dmg",
+      "baslik": "Sarıyer'de Kargo Gemisi Karaya Oturdu! 10 Personel İçin Kurtarma Operasyonu A Haber'de! | A Haber",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/FWN377c6dmg/mqdefault.jpg"
+    },
+    {
+      "id": "canli-ziZ6iv9-8s8",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Sarıyer'de Gemi Karaya Oturdu: Kurtarma Çalışması Sürüyor1 I CANLI HABER”",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "ziZ6iv9-8s8",
+      "baslik": "Sarıyer'de Gemi Karaya Oturdu: Kurtarma Çalışması Sürüyor1 I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/ziZ6iv9-8s8/mqdefault.jpg?v=6b0fde9b"
+    },
+    {
+      "id": "canli-LKrcsLN1-n0",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - İstanbul ve Ankara'da kar yağışı”",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "LKrcsLN1-n0",
+      "baslik": "#CANLI - İstanbul ve Ankara'da kar yağışı",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/LKrcsLN1-n0/mqdefault.jpg?v=6b0fd2f5"
+    },
+    {
+      "id": "esik-100000-PPo2NUtBu6U",
+      "tur": "esik",
+      "metin": "Fenerbahçe SK kanalının “Eldivenler Archie Brown’da, Şutlar Ederson’dan! 🧤⚽” videosu 17 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "PPo2NUtBu6U",
+      "baslik": "Eldivenler Archie Brown’da, Şutlar Ederson’dan! 🧤⚽",
+      "kanal": "Fenerbahçe SK",
+      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
+      "resim": "https://i.ytimg.com/vi/PPo2NUtBu6U/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-iCX82VhraEc",
+      "tur": "esik",
+      "metin": "Ferited kanalının “Gizlice Saklandım - Minecraft” videosu 20 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "iCX82VhraEc",
+      "baslik": "Gizlice Saklandım - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/iCX82VhraEc/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-eWwXXrrN-co",
+      "tur": "esik",
+      "metin": "Amazon Prime Video Türkiye kanalının “Voltron - Resmi Fragman | Prime Video Türkiye” videosu 20 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "eWwXXrrN-co",
+      "baslik": "Voltron - Resmi Fragman | Prime Video Türkiye",
+      "kanal": "Amazon Prime Video Türkiye",
+      "kanalId": "UCC2WX81SKnhj7utVypKTzyQ",
+      "resim": "https://i.ytimg.com/vi/eWwXXrrN-co/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-ppBHuJilZe8",
+      "tur": "esik",
+      "metin": "Netflix Türkiye kanalının “Ganimet | Resmi Tanıtım Fragmanı | Netflix” videosu 21 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "ppBHuJilZe8",
+      "baslik": "Ganimet | Resmi Tanıtım Fragmanı | Netflix",
+      "kanal": "Netflix Türkiye",
+      "kanalId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "resim": "https://i.ytimg.com/vi/ppBHuJilZe8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-pVqE_a_jh_8",
+      "tur": "esik",
+      "metin": "HYPNOS CR kanalının “50°Hamamda Clash Royale Oynamak(Dünyada İlk)” videosu 20 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "pVqE_a_jh_8",
+      "baslik": "50°Hamamda Clash Royale Oynamak(Dünyada İlk)",
+      "kanal": "HYPNOS CR",
+      "kanalId": "UC5pUCwGNR9rnoWLfweHcnRw",
+      "resim": "https://i.ytimg.com/vi/pVqE_a_jh_8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-3nKPfiEaJrM",
+      "tur": "esik",
+      "metin": "YED SHOW kanalının “SÜPER AYI GIT GIT OLDU ROBLOX DÜNYASINA GİTTİ! 😱🐔” videosu 21 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-02T10:53:50.096Z",
+      "videoId": "3nKPfiEaJrM",
+      "baslik": "SÜPER AYI GIT GIT OLDU ROBLOX DÜNYASINA GİTTİ! 😱🐔",
+      "kanal": "YED SHOW",
+      "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
+      "resim": "https://i.ytimg.com/vi/3nKPfiEaJrM/mqdefault.jpg"
+    },
     {
       "id": "trend-HDNkz2OC8l8",
       "tur": "trend",
@@ -2090,160 +2200,6 @@
       "kanal": "Samet Parlak 2",
       "kanalId": "UCTGYEvyTOgQ07enm19mqUew",
       "resim": "https://i.ytimg.com/vi/bzxKlCYaozA/mqdefault.jpg"
-    },
-    {
-      "id": "plan-Q13-r-3ifHc",
-      "tur": "plan",
-      "metin": "Medyascope TV, Pazartesi 14:00 için canlı yayın planladı: “İmamoğlu'nun yeni diploması | Fon krizi bitti mi? | Süreç tıkandı mı? | Hafta Başı #CANLI”",
-      "tarih": "2026-11-30T09:54:00.752Z",
-      "videoId": "Q13-r-3ifHc",
-      "baslik": "İmamoğlu'nun yeni diploması | Fon krizi bitti mi? | Süreç tıkandı mı? | Hafta Başı #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/Q13-r-3ifHc/mqdefault.jpg?v=6b0d41cd"
-    },
-    {
-      "id": "canli-QCJyfiGRYEU",
-      "tur": "canli",
-      "metin": "beIN SPORTS Türkiye canlı yayına başladı: “Beşiktaş vs Galatasaray | 90 Dakika Full Maç | Trendyol Süper Lig”",
-      "tarih": "2026-11-30T09:54:00.752Z",
-      "videoId": "QCJyfiGRYEU",
-      "baslik": "Beşiktaş vs Galatasaray | 90 Dakika Full Maç | Trendyol Süper Lig",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/QCJyfiGRYEU/mqdefault.jpg"
-    },
-    {
-      "id": "canli-P4N_OzpEYzA",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - AKOM uyardı! Sibirya'dan geldi! Soğuk ve yağışlı hava ne zaman bitecek?”",
-      "tarih": "2026-11-30T09:54:00.752Z",
-      "videoId": "P4N_OzpEYzA",
-      "baslik": "#CANLI - AKOM uyardı! Sibirya'dan geldi! Soğuk ve yağışlı hava ne zaman bitecek?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/P4N_OzpEYzA/mqdefault.jpg?v=b"
-    },
-    {
-      "id": "esik-100000-z2N3aE9Fx34",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “Evdeki Havuz KIRMIZI OLDU...” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T09:54:00.752Z",
-      "videoId": "z2N3aE9Fx34",
-      "baslik": "Evdeki Havuz KIRMIZI OLDU...",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/z2N3aE9Fx34/mqdefault.jpg"
-    },
-    {
-      "id": "trend-laz90GfIQWM",
-      "tur": "trend",
-      "metin": "Ferited kanalının “Transformers” videosu trendlere 6. sıradan girdi.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "laz90GfIQWM",
-      "baslik": "Transformers",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/laz90GfIQWM/mqdefault.jpg"
-    },
-    {
-      "id": "plan-NM7bLhyQCa8",
-      "tur": "plan",
-      "metin": "Cüneyt Özdemir, Pazartesi 11:58 için canlı yayın planladı: “YENİ PARTİYE KÜLLİYE’DEN NEDEN MADALYA VERİLECEK? ÖZGÜR ÖZEL’DEN KENDİ KALESİNE GOL!”",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "NM7bLhyQCa8",
-      "baslik": "YENİ PARTİYE KÜLLİYE’DEN NEDEN MADALYA VERİLECEK? ÖZGÜR ÖZEL’DEN KENDİ KALESİNE GOL!",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/NM7bLhyQCa8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-W_TFLY58QXc",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 30.11.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "W_TFLY58QXc",
-      "baslik": "MasterChef Türkiye 30.11.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/W_TFLY58QXc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-KR707JZtjjc",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef'e Veda Eden İsim Belli Oldu! | MasterChef Türkiye 29.11.2026” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "KR707JZtjjc",
-      "baslik": "MasterChef'e Veda Eden İsim Belli Oldu! | MasterChef Türkiye 29.11.2026",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/KR707JZtjjc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-ivl5O5Q-jcg",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “Greenwood: \"Stadımızda oynamaktan büyük keyif alıyorum\" #shorts #fenerbahçe” videosu 12 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "ivl5O5Q-jcg",
-      "baslik": "Greenwood: \"Stadımızda oynamaktan büyük keyif alıyorum\" #shorts #fenerbahçe",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/ivl5O5Q-jcg/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-1Zd29w0jAcY",
-      "tur": "esik",
-      "metin": "Fenerbahçe SK kanalının “Teknik Direktörümüz Emre Belözoğlu'nun maç sonu basın toplantısı | Fenerbahçe 3-0 Erzurumspor FK” videosu 13 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "1Zd29w0jAcY",
-      "baslik": "Teknik Direktörümüz Emre Belözoğlu'nun maç sonu basın toplantısı | Fenerbahçe 3-0 Erzurumspor FK",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/1Zd29w0jAcY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-qJa5z4NbsO4",
-      "tur": "esik",
-      "metin": "TAMER kanalının “SERBEST TAKILMA! GTA 6 TÜRKÇE DUBLAJ 12. Bölüm” videosu 16 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "qJa5z4NbsO4",
-      "baslik": "SERBEST TAKILMA! GTA 6 TÜRKÇE DUBLAJ 12. Bölüm",
-      "kanal": "TAMER",
-      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
-      "resim": "https://i.ytimg.com/vi/qJa5z4NbsO4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-anqYLtopN6Y",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “GECE 3'te HAVUZ NEDEN KIRMIZI OLDU ?! (büyük gizem)” videosu 3 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "anqYLtopN6Y",
-      "baslik": "GECE 3'te HAVUZ NEDEN KIRMIZI OLDU ?! (büyük gizem)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/anqYLtopN6Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-4hsDPqUGvb8",
-      "tur": "esik",
-      "metin": "Enes Arslan kanalının “GİZLİ KAMERAYLA KORKUNÇ COCOMELON’I YAKALADIK 😱 Minecraft” videosu 23 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "4hsDPqUGvb8",
-      "baslik": "GİZLİ KAMERAYLA KORKUNÇ COCOMELON’I YAKALADIK 😱 Minecraft",
-      "kanal": "Enes Arslan",
-      "kanalId": "UCOsvKKA3QwPV2Wo05q2m8tg",
-      "resim": "https://i.ytimg.com/vi/4hsDPqUGvb8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-0iTRFMLWZEA",
-      "tur": "esik",
-      "metin": "VURAL kanalının “DONDURUCU YOLLARDA ESKİ ARABAYI TAMİR EDİYORUZ! Arctic Drive #1” videosu 17 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-11-30T08:30:09.018Z",
-      "videoId": "0iTRFMLWZEA",
-      "baslik": "DONDURUCU YOLLARDA ESKİ ARABAYI TAMİR EDİYORUZ! Arctic Drive #1",
-      "kanal": "VURAL",
-      "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
-      "resim": "https://i.ytimg.com/vi/0iTRFMLWZEA/mqdefault.jpg"
     }
   ]
 }
