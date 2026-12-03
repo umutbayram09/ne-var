@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-03T04:00:50.172Z",
+  "guncelleme": "2026-12-03T06:15:29.587Z",
   "olaylar": [
+    {
+      "id": "canli-H1BZ44lOCOU",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Altın alacaklar dikkat! Gram ve çeyrek altın ne kadar?”",
+      "tarih": "2026-12-03T06:15:29.587Z",
+      "videoId": "H1BZ44lOCOU",
+      "baslik": "#CANLI - Altın alacaklar dikkat! Gram ve çeyrek altın ne kadar?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/H1BZ44lOCOU/mqdefault.jpg?v=7"
+    },
+    {
+      "id": "canli-EvAoikO77-o",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “10 Mürettebat Mahsur! Sarıyer'de Gemi Karaya Oturdu | CANLI HABER”",
+      "tarih": "2026-12-03T06:15:29.587Z",
+      "videoId": "EvAoikO77-o",
+      "baslik": "10 Mürettebat Mahsur! Sarıyer'de Gemi Karaya Oturdu | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/EvAoikO77-o/mqdefault.jpg?v=6b10fcd4"
+    },
     {
       "id": "esik-100000-4iToQlBROXk",
       "tur": "esik",
@@ -2068,28 +2090,6 @@
       "kanal": "BoraLo",
       "kanalId": "UClSRQHOTv8551MUhNrtah2A",
       "resim": "https://i.ytimg.com/vi/436MkXCMBMc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-WD8c-AZ9lFM",
-      "tur": "esik",
-      "metin": "Lia Minecraft kanalının “Minecraft'ta ARKADAŞIMIN CESEDİNİ Sakladım!” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-01T05:37:40.141Z",
-      "videoId": "WD8c-AZ9lFM",
-      "baslik": "Minecraft'ta ARKADAŞIMIN CESEDİNİ Sakladım!",
-      "kanal": "Lia Minecraft",
-      "kanalId": "UCdZLjkrowEWbUQQycBxr1SQ",
-      "resim": "https://i.ytimg.com/vi/WD8c-AZ9lFM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-CG6fy9hU-R8",
-      "tur": "esik",
-      "metin": "TAMER kanalının “BÜYÜK SOYGUN! GTA 6 TÜRKÇE DUBLAJ 11. Bölüm” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-01T05:37:40.141Z",
-      "videoId": "CG6fy9hU-R8",
-      "baslik": "BÜYÜK SOYGUN! GTA 6 TÜRKÇE DUBLAJ 11. Bölüm",
-      "kanal": "TAMER",
-      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
-      "resim": "https://i.ytimg.com/vi/CG6fy9hU-R8/mqdefault.jpg"
     }
   ]
 }
