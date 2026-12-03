@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-03T10:45:05.056Z",
+  "guncelleme": "2026-12-03T13:21:08.480Z",
   "haberler": [
     {
-      "baslik": "YouTube 2026 Özetini Yayınladı: Bu Yıl Neler İzlediğinizi ve Dinlediğinizi Görebilirsiniz!",
-      "link": "https://www.webtekno.com/youtube-2026-ozetini-yayinladi-h229768.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-02T08:04:09.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/699493/699493-640xauto.jpg",
-      "ozet": "YouTube ve YouTube Music 2026 yıl sonu özetleri yayınlandı.",
-      "eslesen": "youtube"
+      "baslik": "Twitch CEO'su Dan Clancy Görevinden Ayrılıyor",
+      "link": "https://www.merlininkazani.com/twitch-ceo-su-dan-clancy-gorevinden-ayriliyor-haber-264803",
+      "kaynak": "Merlin'in Kazanı",
+      "konu": "Oyun",
+      "tarih": "2026-12-03T11:49:00.000Z",
+      "resim": "",
+      "ozet": "Twitch CEO'su Dan Clancy, üç yıllık görevinden ayrılacağını duyurdu. Yayıncılığa daha fazla zaman ayırmak isteyen Clancy, kararının nedenlerini açıkladı.",
+      "eslesen": "twitch"
     }
   ],
   "kaynaklar": [
@@ -18,7 +18,7 @@
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
-      "okunan": 30,
+      "okunan": 19,
       "adet": 0
     },
     {
@@ -50,7 +50,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 70,
       "adet": 0
     },
     {
@@ -115,7 +115,7 @@
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "ShiftDelete.Net",
@@ -139,14 +139,14 @@
       "url": "https://www.merlininkazani.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Hürriyet Kelebek",
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
-      "okunan": 100,
+      "okunan": 99,
       "adet": 0
     },
     {
