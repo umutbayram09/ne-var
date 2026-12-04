@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-04T06:34:55.124Z",
+  "guncelleme": "2026-12-04T08:00:15.881Z",
   "haberler": [
+    {
+      "baslik": "Oscar YouTube'a geçiyor!",
+      "link": "https://www.haberturk.com/kultur-sanat/oscar-toreni-youtube-a-geciyor-3932279",
+      "kaynak": "Habertürk",
+      "konu": "Gündem",
+      "tarih": "2026-12-04T07:30:20.000Z",
+      "resim": "https://im.haberturk.com/l/2026/12/04/ver1796369319/3932279/jpg/1920x1080",
+      "ozet": "Dünyanın en prestijli sinema ödülleri arasında gösterilen Oscar Ödül Töreni 2029 yılından itibaren YouTube'dan izlenebilecek. YouTube, Oscar töreninin küresel yayın hakları için 5 yılda 415 milyon dolar ödeyecek",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Oscar törenleri Disney'den YouTube'a geçiyor",
       "link": "https://www.trthaber.com/haber/dunya/oscar-torenleri-disneyden-youtubea-geciyor-965398.html",
@@ -60,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 63,
+      "okunan": 66,
       "adet": 0
     },
     {
@@ -69,7 +79,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sözcü",
