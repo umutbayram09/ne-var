@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T11:33:11.925Z",
+  "guncelleme": "2026-12-04T12:40:21.116Z",
   "haberler": [
     {
       "baslik": "Oscar YouTube'a geçiyor!",
@@ -9,16 +9,6 @@
       "tarih": "2026-12-04T07:30:20.000Z",
       "resim": "https://im.haberturk.com/l/2026/12/04/ver1796369319/3932279/jpg/1920x1080",
       "ozet": "Dünyanın en prestijli sinema ödülleri arasında gösterilen Oscar Ödül Töreni 2029 yılından itibaren YouTube'dan izlenebilecek. YouTube, Oscar töreninin küresel yayın hakları için 5 yılda 415 milyon dolar ödeyecek",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Oscar törenleri Disney'den YouTube'a geçiyor",
-      "link": "https://www.trthaber.com/haber/dunya/oscar-torenleri-disneyden-youtubea-geciyor-965398.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-04T04:10:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/oscar-reu-1799398.jpg",
-      "ozet": "Sinema Sanatları ve Bilimleri Akademisinin perşembe günü yayımladığı mali rapora göre Akademi, Oscar törenlerinin yayını için Google'a ait YouTube'dan, halihazırda Disney'den aldığı yıllık yayın hakkı ücretinden daha az ",
       "eslesen": "youtube"
     },
     {
@@ -47,7 +37,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -70,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 65,
+      "okunan": 63,
       "adet": 0
     },
     {
