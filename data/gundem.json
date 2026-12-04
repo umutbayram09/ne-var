@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-04T13:00:39.380Z",
+  "guncelleme": "2026-12-04T14:13:22.686Z",
   "olaylar": [
+    {
+      "id": "canli-PvaUYbnLWXM",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "PvaUYbnLWXM",
+      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/PvaUYbnLWXM/mqdefault.jpg?v=6b12c582"
+    },
+    {
+      "id": "plan-B8pjnuMeZLk",
+      "tur": "plan",
+      "metin": "Bora Kontaş, Cuma 18:00 için canlı yayın planladı: “GECE 3'te ANNEM UYURGEZER OLDU ?! (evden kaçtı)”",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "B8pjnuMeZLk",
+      "baslik": "GECE 3'te ANNEM UYURGEZER OLDU ?! (evden kaçtı)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/B8pjnuMeZLk/mqdefault.jpg"
+    },
+    {
+      "id": "canli-9BjCkp8xMO8",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “Diploma ortalığı karıştırmaya devam ediyor | Meclis'te izleme komisyonu toplantısı | Hafyaya Bakış”",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "9BjCkp8xMO8",
+      "baslik": "Diploma ortalığı karıştırmaya devam ediyor | Meclis'te izleme komisyonu toplantısı | Hafyaya Bakış",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/9BjCkp8xMO8/mqdefault.jpg?v=6b12716e"
+    },
+    {
+      "id": "esik-500000-seQ9E_IZSYg",
+      "tur": "esik",
+      "metin": "Ferited kanalının “KIZLAR VS ERKEKLER: Uçan Ada (Minecraft)” videosu 23 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "seQ9E_IZSYg",
+      "baslik": "KIZLAR VS ERKEKLER: Uçan Ada (Minecraft)",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/seQ9E_IZSYg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-gkdxTSPiQ9s",
+      "tur": "esik",
+      "metin": "Noluyo Ya ¿ kanalının “Cancık Ceyda okulun ilk günü” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "gkdxTSPiQ9s",
+      "baslik": "Cancık Ceyda okulun ilk günü",
+      "kanal": "Noluyo Ya ¿",
+      "kanalId": "UC4-bGrwiQOCVpvQwEGWaqGA",
+      "resim": "https://i.ytimg.com/vi/gkdxTSPiQ9s/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Xqg_Q2UbFo4",
+      "tur": "esik",
+      "metin": "Ceren Sagu - Topic kanalının “NASIL” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "Xqg_Q2UbFo4",
+      "baslik": "NASIL",
+      "kanal": "Ceren Sagu - Topic",
+      "kanalId": "UCShMr23I0f1CsCjIg4FLESQ",
+      "resim": "https://i.ytimg.com/vi/Xqg_Q2UbFo4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-3L3VFDBR4Es",
+      "tur": "esik",
+      "metin": "Gürol Çalışkan kanalının “Bir şey BİZİ YEDİ…” videosu 23 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T14:13:22.686Z",
+      "videoId": "3L3VFDBR4Es",
+      "baslik": "Bir şey BİZİ YEDİ…",
+      "kanal": "Gürol Çalışkan",
+      "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
+      "resim": "https://i.ytimg.com/vi/3L3VFDBR4Es/mqdefault.jpg"
+    },
     {
       "id": "canli-5BAIkuTjRYE",
       "tur": "canli",
