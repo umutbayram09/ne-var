@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-04T11:52:16.665Z",
+  "guncelleme": "2026-12-04T13:00:39.380Z",
   "olaylar": [
+    {
+      "id": "canli-5BAIkuTjRYE",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “F-35 İçin ABD'deki Yunan Lobisi Devrede! | CANLI HABER”",
+      "tarih": "2026-12-04T13:00:39.380Z",
+      "videoId": "5BAIkuTjRYE",
+      "baslik": "F-35 İçin ABD'deki Yunan Lobisi Devrede! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/5BAIkuTjRYE/mqdefault.jpg?v=6b12b6f4"
+    },
+    {
+      "id": "esik-500000-iCX82VhraEc",
+      "tur": "esik",
+      "metin": "Ferited kanalının “Gizlice Saklandım - Minecraft” videosu 3 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T13:00:39.380Z",
+      "videoId": "iCX82VhraEc",
+      "baslik": "Gizlice Saklandım - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/iCX82VhraEc/mqdefault.jpg"
+    },
     {
       "id": "plan-D9laIrZRyV0",
       "tur": "plan",
@@ -1903,83 +1925,6 @@
       "kanal": "Amazon Prime Video Türkiye",
       "kanalId": "UCC2WX81SKnhj7utVypKTzyQ",
       "resim": "https://i.ytimg.com/vi/McbQb0OTFLI/mqdefault.jpg"
-    },
-    {
-      "id": "trend-McbQb0OTFLI",
-      "tur": "trend",
-      "metin": "Amazon Prime Video Türkiye kanalının “Resmi Fragman | Eşref Tek | Prime Video Türkiye” videosu trendlere 2. sıradan girdi.",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "McbQb0OTFLI",
-      "baslik": "Resmi Fragman | Eşref Tek | Prime Video Türkiye",
-      "kanal": "Amazon Prime Video Türkiye",
-      "kanalId": "UCC2WX81SKnhj7utVypKTzyQ",
-      "resim": "https://i.ytimg.com/vi/McbQb0OTFLI/mqdefault.jpg"
-    },
-    {
-      "id": "canli-7DFk8Cb2DfE",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - İmamoğlu'nun Belçika Diplomasına İki Bakandan Açıklama! \"Geçerliliği Yok\"”",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "7DFk8Cb2DfE",
-      "baslik": "#CANLI - İmamoğlu'nun Belçika Diplomasına İki Bakandan Açıklama! \"Geçerliliği Yok\"",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/7DFk8Cb2DfE/mqdefault.jpg?v=d"
-    },
-    {
-      "id": "canli-6xwiolbXkzE",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “ODTÜ ile Başladı. Bakanlar ile Devam Etti. Kim Neye İtiraz Ediyor? | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "6xwiolbXkzE",
-      "baslik": "ODTÜ ile Başladı. Bakanlar ile Devam Etti. Kim Neye İtiraz Ediyor? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/6xwiolbXkzE/mqdefault.jpg?v=6b1001a6"
-    },
-    {
-      "id": "canli-MCo-p7GcIEU",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “Meclis Genel Kurulu görüşmeleri devam ediyor #CANLI”",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "MCo-p7GcIEU",
-      "baslik": "Meclis Genel Kurulu görüşmeleri devam ediyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/MCo-p7GcIEU/mqdefault.jpg?v=6b0fc5b7"
-    },
-    {
-      "id": "esik-100000-gkdxTSPiQ9s",
-      "tur": "esik",
-      "metin": "Noluyo Ya ¿ kanalının “Cancık Ceyda okulun ilk günü” videosu 22 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "gkdxTSPiQ9s",
-      "baslik": "Cancık Ceyda okulun ilk günü",
-      "kanal": "Noluyo Ya ¿",
-      "kanalId": "UC4-bGrwiQOCVpvQwEGWaqGA",
-      "resim": "https://i.ytimg.com/vi/gkdxTSPiQ9s/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-qtlcTiypPRI",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA KANLI EVİ BULDUM İÇERİ GİRDİM - GTA 6” videosu 2 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "qtlcTiypPRI",
-      "baslik": "GTA 6 DA KANLI EVİ BULDUM İÇERİ GİRDİM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/qtlcTiypPRI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-qJa5z4NbsO4",
-      "tur": "esik",
-      "metin": "TAMER kanalının “SERBEST TAKILMA! GTA 6 TÜRKÇE DUBLAJ 12. Bölüm” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-02T12:54:25.322Z",
-      "videoId": "qJa5z4NbsO4",
-      "baslik": "SERBEST TAKILMA! GTA 6 TÜRKÇE DUBLAJ 12. Bölüm",
-      "kanal": "TAMER",
-      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
-      "resim": "https://i.ytimg.com/vi/qJa5z4NbsO4/mqdefault.jpg"
     }
   ]
 }
