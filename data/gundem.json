@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-04T15:31:57.100Z",
+  "guncelleme": "2026-12-04T16:49:35.525Z",
   "olaylar": [
+    {
+      "id": "plan-FWdy5hvo_Hw",
+      "tur": "plan",
+      "metin": "Habertürk TV, Cuma 20:30 için canlı yayın planladı: “#CANLI - Hülya Hökenek ile Enine Boyuna - #HabertürkTV”",
+      "tarih": "2026-12-04T16:49:35.525Z",
+      "videoId": "FWdy5hvo_Hw",
+      "baslik": "#CANLI - Hülya Hökenek ile Enine Boyuna - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/FWdy5hvo_Hw/mqdefault.jpg?v=6b12e3ae"
+    },
+    {
+      "id": "canli-3ham9nTwh58",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “CANLI HABER - AKOM'dan İstanbul İçin Kritik Kar Yağışı Açıklaması! Saat Verildi!”",
+      "tarih": "2026-12-04T16:49:35.525Z",
+      "videoId": "3ham9nTwh58",
+      "baslik": "CANLI HABER - AKOM'dan İstanbul İçin Kritik Kar Yağışı Açıklaması! Saat Verildi!",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/3ham9nTwh58/mqdefault.jpg?v=6b12e368"
+    },
+    {
+      "id": "plan-e3C1D4yPfo4",
+      "tur": "plan",
+      "metin": "Nevşin Mengü, Cumartesi 10:00 için canlı yayın planladı: “Spotify Çağında Plak Neden Değerleniyor? Bir Plakçının 15 Yıllık İnadı | Cansu Şimşek”",
+      "tarih": "2026-12-04T16:49:35.525Z",
+      "videoId": "e3C1D4yPfo4",
+      "baslik": "Spotify Çağında Plak Neden Değerleniyor? Bir Plakçının 15 Yıllık İnadı | Cansu Şimşek",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/e3C1D4yPfo4/mqdefault.jpg"
+    },
+    {
+      "id": "canli-S73VJ-t9V8g",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI -  Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-04T16:49:35.525Z",
+      "videoId": "S73VJ-t9V8g",
+      "baslik": "#CANLI -  Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/S73VJ-t9V8g/mqdefault.jpg?v=6b12cb1c"
+    },
+    {
+      "id": "esik-100000-unsVKmfjXic",
+      "tur": "esik",
+      "metin": "Orkun Işıtmak kanalının “DÜNYANIN EN KÖTÜ TRENİ! (HİNDİSTAN)” videosu 1 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T16:49:35.525Z",
+      "videoId": "unsVKmfjXic",
+      "baslik": "DÜNYANIN EN KÖTÜ TRENİ! (HİNDİSTAN)",
+      "kanal": "Orkun Işıtmak",
+      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
+      "resim": "https://i.ytimg.com/vi/unsVKmfjXic/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-E2gMjiqTjoc",
+      "tur": "esik",
+      "metin": "Galatasaray kanalının “🔴 Galatasaray U19 - Ç. Rizespor U19 (U19 PAF Ligi 14. Hafta)” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-04T16:49:35.525Z",
+      "videoId": "E2gMjiqTjoc",
+      "baslik": "🔴 Galatasaray U19 - Ç. Rizespor U19 (U19 PAF Ligi 14. Hafta)",
+      "kanal": "Galatasaray",
+      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
+      "resim": "https://i.ytimg.com/vi/E2gMjiqTjoc/mqdefault.jpg"
+    },
     {
       "id": "canli-ZgWoeHXPQRI",
       "tur": "canli",
