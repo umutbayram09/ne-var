@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-04T03:57:12.972Z",
+  "guncelleme": "2026-12-04T05:13:59.078Z",
   "haberler": [
+    {
+      "baslik": "Oscar törenleri Disney'den YouTube'a geçiyor",
+      "link": "https://www.trthaber.com/haber/dunya/oscar-torenleri-disneyden-youtubea-geciyor-965398.html",
+      "kaynak": "TRT Haber",
+      "konu": "Gündem",
+      "tarih": "2026-12-04T04:10:00.000Z",
+      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/oscar-reu-1799398.jpg",
+      "ozet": "Sinema Sanatları ve Bilimleri Akademisinin perşembe günü yayımladığı mali rapora göre Akademi, Oscar törenlerinin yayını için Google'a ait YouTube'dan, halihazırda Disney'den aldığı yıllık yayın hakkı ücretinden daha az ",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Twitch CEO'su Dan Clancy Görevinden Ayrılıyor",
       "link": "https://www.merlininkazani.com/twitch-ceo-su-dan-clancy-gorevinden-ayriliyor-haber-264803",
@@ -27,7 +37,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sabah",
@@ -50,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 66,
       "adet": 0
     },
     {
