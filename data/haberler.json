@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-04T18:06:10.515Z",
+  "guncelleme": "2026-12-04T19:08:58.019Z",
   "haberler": [
+    {
+      "baslik": "Cüneyt Özdemir'in kadın spikerlere yönelik aşağılayıcı ifadelerine tepki: ‘Sana ne! Hadsiz’",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/cuneyt-ozdemir-in-kadin-spikerlere-yonelik-asagilayici-ifadelerine-tepki-sana-ne-hadsiz-2562070",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-04T18:33:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/269354e0-2c35-4f4d-9e3a-7624fe2a3a87.jpg",
+      "ozet": "Youtube kanalından yayın yapan Cüneyt Özdemir, kadın spikerlere yönelik aşağılayıcı ifadelerde bulundu. Özdemir, Türkiye’deki kadın spikerlerin etek boyuna karışırken bunun dünyanın hiçbir yerinde olmadığını iddia etti. ",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Apple ile Jon Prosser davasında gerilim arttı",
       "link": "https://shiftdelete.net/apple-jon-prosser-davasi-ios-26-sizinti",
@@ -70,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -95,7 +105,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "BBC Türkçe",
