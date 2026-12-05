@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-05T04:03:48.001Z",
+  "guncelleme": "2026-12-05T05:04:01.775Z",
   "haberler": [
+    {
+      "baslik": "YouTube Android Auto'ya geldi",
+      "link": "https://shiftdelete.net/youtube-android-auto-geldi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-05T04:33:47.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/05/youtube-android-auto-kapak-0512.jpg",
+      "ozet": "Android Auto kullanıcılarının yıllardır beklediği resmi YouTube uygulaması araç ekranlarına gelmeye başladı. Ancak videoları izleyebilmeniz için aracınızın park halinde olması gerekiyor.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Türkü düeti",
+      "link": "https://www.hurriyet.com.tr/kelebek/stil/turku-dueti-43402111",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-05T04:00:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b132cde0b0ee21195c67c8f.jpg",
+      "ozet": "Kubat’ın YouTube’da yayınlanan “Kubat’la Studio14” programının yeni konuğu Olgun Şimşek oldu.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Cüneyt Özdemir'in kadın spikerlere yönelik aşağılayıcı ifadelerine tepki: ‘Sana ne! Hadsiz’",
       "link": "https://www.cumhuriyet.com.tr/turkiye/cuneyt-ozdemir-in-kadin-spikerlere-yonelik-asagilayici-ifadelerine-tepki-sana-ne-hadsiz-2562070",
@@ -80,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 72,
+      "okunan": 70,
       "adet": 0
     },
     {
@@ -153,7 +173,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
@@ -176,8 +196,8 @@
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
-      "okunan": 98,
-      "adet": 0
+      "okunan": 99,
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
