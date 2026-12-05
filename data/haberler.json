@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-05T06:00:32.105Z",
+  "guncelleme": "2026-12-05T07:12:07.231Z",
   "haberler": [
+    {
+      "baslik": "'Ajda’nın kendi hayatı yok'",
+      "link": "https://www.hurriyet.com.tr/kelebek/stil/ajdanin-kendi-hayati-yok-43402227",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-05T06:36:35.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b13b0f19a08a601f67cf7f8.jpg",
+      "ozet": "SEMİRAMİS Pekkan, YouTube kanalında söz yazarı ve besteci Tamer Gürsoy’u ağırladı.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "YouTube’da 10 yıllık dönem değişiyor",
+      "link": "https://www.sozcu.com.tr/youtube-da-10-yillik-donem-degisiyor-p386894",
+      "kaynak": "Sözcü",
+      "konu": "Gündem",
+      "tarih": "2026-12-05T06:10:43.000Z",
+      "resim": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/youtubekapak96jpg-48aNhwqsOUqTq8LH5o3k-w.jpg",
+      "ozet": "YouTube’da 10 yıllık dönem değişiyor",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube Android Auto'ya geldi",
       "link": "https://shiftdelete.net/youtube-android-auto-geldi",
@@ -117,7 +137,7 @@
       "url": "https://www.sozcu.com.tr/feeds-haberler",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Cumhuriyet",
@@ -197,7 +217,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 99,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
