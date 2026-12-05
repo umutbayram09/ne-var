@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-05T18:53:03.829Z",
+  "guncelleme": "2026-12-05T19:57:07.411Z",
   "haberler": [
+    {
+      "baslik": "YouTube yapay zeka şarkılarına telif ödemeyecek",
+      "link": "https://shiftdelete.net/youtube-yapay-zeka-sarkilari-abonelik-telifi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-05T19:12:57.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/05/youtube-yapay-zeka-etiketi-kapak-0512.jpg",
+      "ozet": "YouTube, tamamen yapay zeka ile üretilen şarkıları Premium ve Music aboneliklerinden dağıtılan telif havuzunun dışında bırakıyor. Sanatçılar için yapay zeka ile taklit edilen şarkı seslerini bulan yeni bir araç da kullan",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "'Ajda’nın kendi hayatı yok'",
       "link": "https://www.hurriyet.com.tr/kelebek/stil/ajdanin-kendi-hayati-yok-43402227",
@@ -163,7 +173,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
