@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-05T20:51:21.095Z",
+  "guncelleme": "2026-12-05T21:49:05.448Z",
   "haberler": [
+    {
+      "baslik": "Çılgın Sayısal Loto sonuçları açıklandı",
+      "link": "https://www.haberturk.com/bilgi/foto/cilgin-sayisal-loto-sonuclari-aciklandi-mi-5-aralik-milli-piyango-online-sayisal-loto-cekilis-sonuclari-bilet-sorgula-ekrani-3932633",
+      "kaynak": "Habertürk",
+      "konu": "Gündem",
+      "tarih": "2026-12-05T21:07:58.000Z",
+      "resim": "https://im.haberturk.com/l/2026/12/05/ver1796488460/3932633/jpg/1920x1080",
+      "ozet": "Haftanın altıncı gününde Çılgın Sayısal Loto sonuçları sorgulaması başladı. Milli Piyango TV YouTube kanalından naklen yayınlanan Çılgın Sayısal çekilişinde bu hafta 5+1 bilen, 5 bilen, 4 bilen, 3 bilen ve 2 bilenler ne ",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube yapay zeka şarkılarına telif ödemeyecek",
       "link": "https://shiftdelete.net/youtube-yapay-zeka-sarkilari-abonelik-telifi",
@@ -9,16 +19,6 @@
       "tarih": "2026-12-05T19:12:57.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/05/youtube-yapay-zeka-etiketi-kapak-0512.jpg",
       "ozet": "YouTube, tamamen yapay zeka ile üretilen şarkıları Premium ve Music aboneliklerinden dağıtılan telif havuzunun dışında bırakıyor. Sanatçılar için yapay zeka ile taklit edilen şarkı seslerini bulan yeni bir araç da kullan",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Çılgın Sayısal Loto sonuçları açıklandı",
-      "link": "https://www.haberturk.com/bilgi/foto/cilgin-sayisal-loto-sonuclari-aciklandi-mi-5-aralik-milli-piyango-online-sayisal-loto-cekilis-sonuclari-bilet-sorgula-ekrani-3932633",
-      "kaynak": "Habertürk",
-      "konu": "Gündem",
-      "tarih": "2026-12-05T18:52:05.000Z",
-      "resim": "https://im.haberturk.com/l/2026/12/05/ver1796488460/3932633/jpg/1920x1080",
-      "ozet": "Haftanın altıncı gününde Çılgın Sayısal Loto sonuçları sorgulaması başladı. Milli Piyango TV YouTube kanalından naklen yayınlanan Çılgın Sayısal çekilişinde bu hafta 5+1 bilen, 5 bilen, 4 bilen, 3 bilen ve 2 bilenler ne ",
       "eslesen": "youtube"
     },
     {
@@ -60,16 +60,6 @@
       "resim": "https://imgrosetta.webtekno.com/file/700003/700003-640xauto.jpg",
       "ozet": "Dan Clancy'nin sürpriz veda kararının ardından Twitch, yeni CEO'sunu açıkladı. Amazon çatısı altındaki canlı yayın platformu, yeni yılda dümeni teknoloji dünyasının tecrübeli isimlerinden Stephen Gillett'e bırakıyor.",
       "eslesen": "twitch"
-    },
-    {
-      "baslik": "Twitch CEO'su Dan Clancy Görevinden Ayrılıyor",
-      "link": "https://www.merlininkazani.com/twitch-ceo-su-dan-clancy-gorevinden-ayriliyor-haber-264803",
-      "kaynak": "Merlin'in Kazanı",
-      "konu": "Oyun",
-      "tarih": "2026-12-03T11:49:00.000Z",
-      "resim": "",
-      "ozet": "Twitch CEO'su Dan Clancy, üç yıllık görevinden ayrılacağını duyurdu. Yayıncılığa daha fazla zaman ayırmak isteyen Clancy, kararının nedenlerini açıkladı.",
-      "eslesen": "twitch"
     }
   ],
   "kaynaklar": [
@@ -110,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 74,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -199,7 +189,7 @@
       "url": "https://www.merlininkazani.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Hürriyet Kelebek",
