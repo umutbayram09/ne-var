@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T07:12:07.231Z",
+  "guncelleme": "2026-12-05T08:33:14.261Z",
   "haberler": [
     {
       "baslik": "'Ajda’nın kendi hayatı yok'",
@@ -9,16 +9,6 @@
       "tarih": "2026-12-05T06:36:35.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b13b0f19a08a601f67cf7f8.jpg",
       "ozet": "SEMİRAMİS Pekkan, YouTube kanalında söz yazarı ve besteci Tamer Gürsoy’u ağırladı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube’da 10 yıllık dönem değişiyor",
-      "link": "https://www.sozcu.com.tr/youtube-da-10-yillik-donem-degisiyor-p386894",
-      "kaynak": "Sözcü",
-      "konu": "Gündem",
-      "tarih": "2026-12-05T06:10:43.000Z",
-      "resim": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/youtubekapak96jpg-48aNhwqsOUqTq8LH5o3k-w.jpg",
-      "ozet": "YouTube’da 10 yıllık dönem değişiyor",
       "eslesen": "youtube"
     },
     {
@@ -39,16 +29,6 @@
       "tarih": "2026-12-05T04:00:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b132cde0b0ee21195c67c8f.jpg",
       "ozet": "Kubat’ın YouTube’da yayınlanan “Kubat’la Studio14” programının yeni konuğu Olgun Şimşek oldu.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Cüneyt Özdemir'in kadın spikerlere yönelik aşağılayıcı ifadelerine tepki: ‘Sana ne! Hadsiz’",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/cuneyt-ozdemir-in-kadin-spikerlere-yonelik-asagilayici-ifadelerine-tepki-sana-ne-hadsiz-2562070",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-04T18:33:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/269354e0-2c35-4f4d-9e3a-7624fe2a3a87.jpg",
-      "ozet": "Youtube kanalından yayın yapan Cüneyt Özdemir, kadın spikerlere yönelik aşağılayıcı ifadelerde bulundu. Özdemir, Türkiye’deki kadın spikerlerin etek boyuna karışırken bunun dünyanın hiçbir yerinde olmadığını iddia etti. ",
       "eslesen": "youtube"
     },
     {
@@ -120,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 71,
+      "okunan": 72,
       "adet": 0
     },
     {
@@ -137,7 +117,7 @@
       "url": "https://www.sozcu.com.tr/feeds-haberler",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Cumhuriyet",
@@ -145,7 +125,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "BBC Türkçe",
