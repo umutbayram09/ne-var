@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T19:57:07.411Z",
+  "guncelleme": "2026-12-05T20:51:21.095Z",
   "haberler": [
     {
       "baslik": "YouTube yapay zeka şarkılarına telif ödemeyecek",
@@ -9,6 +9,16 @@
       "tarih": "2026-12-05T19:12:57.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/05/youtube-yapay-zeka-etiketi-kapak-0512.jpg",
       "ozet": "YouTube, tamamen yapay zeka ile üretilen şarkıları Premium ve Music aboneliklerinden dağıtılan telif havuzunun dışında bırakıyor. Sanatçılar için yapay zeka ile taklit edilen şarkı seslerini bulan yeni bir araç da kullan",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Çılgın Sayısal Loto sonuçları açıklandı",
+      "link": "https://www.haberturk.com/bilgi/foto/cilgin-sayisal-loto-sonuclari-aciklandi-mi-5-aralik-milli-piyango-online-sayisal-loto-cekilis-sonuclari-bilet-sorgula-ekrani-3932633",
+      "kaynak": "Habertürk",
+      "konu": "Gündem",
+      "tarih": "2026-12-05T18:52:05.000Z",
+      "resim": "https://im.haberturk.com/l/2026/12/05/ver1796488460/3932633/jpg/1920x1080",
+      "ozet": "Haftanın altıncı gününde Çılgın Sayısal Loto sonuçları sorgulaması başladı. Milli Piyango TV YouTube kanalından naklen yayınlanan Çılgın Sayısal çekilişinde bu hafta 5+1 bilen, 5 bilen, 4 bilen, 3 bilen ve 2 bilenler ne ",
       "eslesen": "youtube"
     },
     {
@@ -100,7 +110,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 73,
+      "okunan": 74,
       "adet": 0
     },
     {
@@ -109,7 +119,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sözcü",
