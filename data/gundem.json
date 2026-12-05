@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-05T16:38:53.155Z",
+  "guncelleme": "2026-12-05T17:38:48.384Z",
   "olaylar": [
+    {
+      "id": "canli-M1UgFj3ZTQQ",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - #HabertürkGündem'de Semiha Şahin soruyor, konukları yanıtlıyor.”",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "M1UgFj3ZTQQ",
+      "baslik": "#CANLI - #HabertürkGündem'de Semiha Şahin soruyor, konukları yanıtlıyor.",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/M1UgFj3ZTQQ/mqdefault.jpg?v=2"
+    },
+    {
+      "id": "esik-100000-eF1fPNgt_W8",
+      "tur": "esik",
+      "metin": "Ferited kanalının “YENİ BİR ARKADAŞIM OLDU - Minecraft” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "eF1fPNgt_W8",
+      "baslik": "YENİ BİR ARKADAŞIM OLDU - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/eF1fPNgt_W8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-feWj735q9WQ",
+      "tur": "esik",
+      "metin": "Enes Batur S kanalının “GÜLERSEN KAYBEDERSİN (500 TL)” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "feWj735q9WQ",
+      "baslik": "GÜLERSEN KAYBEDERSİN (500 TL)",
+      "kanal": "Enes Batur S",
+      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
+      "resim": "https://i.ytimg.com/vi/feWj735q9WQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-CJqWtMSA0Ok",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “Fenerbahçe VS Galatasaray ŞUT CHALLENGE 🟡🔵 VS 🟡🔴” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "CJqWtMSA0Ok",
+      "baslik": "Fenerbahçe VS Galatasaray ŞUT CHALLENGE 🟡🔵 VS 🟡🔴",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/CJqWtMSA0Ok/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-Xqg_Q2UbFo4",
+      "tur": "esik",
+      "metin": "Ceren Sagu - Topic kanalının “NASIL” videosu 2 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "Xqg_Q2UbFo4",
+      "baslik": "NASIL",
+      "kanal": "Ceren Sagu - Topic",
+      "kanalId": "UCShMr23I0f1CsCjIg4FLESQ",
+      "resim": "https://i.ytimg.com/vi/Xqg_Q2UbFo4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-bA3yOWvDZFw",
+      "tur": "esik",
+      "metin": "KAVAK - Topic kanalının “estiriyo” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "bA3yOWvDZFw",
+      "baslik": "estiriyo",
+      "kanal": "KAVAK - Topic",
+      "kanalId": "UCHbqxwhmDWZdKA8SqkJcyUA",
+      "resim": "https://i.ytimg.com/vi/bA3yOWvDZFw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-2-q3g7F2c-o",
+      "tur": "esik",
+      "metin": "Oyuncu Aile kanalının “SÜPER AYI AMA HER ŞEY MİNECRAFT! 😱⛏️” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T17:38:48.384Z",
+      "videoId": "2-q3g7F2c-o",
+      "baslik": "SÜPER AYI AMA HER ŞEY MİNECRAFT! 😱⛏️",
+      "kanal": "Oyuncu Aile",
+      "kanalId": "UCpfvI5KMrwcNm0hmvdvWEmA",
+      "resim": "https://i.ytimg.com/vi/2-q3g7F2c-o/mqdefault.jpg"
+    },
     {
       "id": "plan--ALC1snT_RA",
       "tur": "plan",
