@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-05T05:49:58.330Z",
+  "guncelleme": "2026-12-05T06:52:35.520Z",
   "olaylar": [
+    {
+      "id": "canli-zmm7tS_aRe0",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Hürmüz'de ABD'ye Ait F-16 Düştü! | CANLI HABER”",
+      "tarih": "2026-12-05T06:52:35.520Z",
+      "videoId": "zmm7tS_aRe0",
+      "baslik": "Hürmüz'de ABD'ye Ait F-16 Düştü! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/zmm7tS_aRe0/mqdefault.jpg?v=6b13a8df"
+    },
+    {
+      "id": "esik-100000-TDBs1FTdQDQ",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 05.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T06:52:35.520Z",
+      "videoId": "TDBs1FTdQDQ",
+      "baslik": "MasterChef Türkiye 05.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/TDBs1FTdQDQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-DDOHmszMP9Q",
+      "tur": "esik",
+      "metin": "DW Türkçe kanalının “Hollanda bu Türk çifti konuşuyor, sosyal konutta yaşarken 22 ev almışlar” videosu 14 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-05T06:52:35.520Z",
+      "videoId": "DDOHmszMP9Q",
+      "baslik": "Hollanda bu Türk çifti konuşuyor, sosyal konutta yaşarken 22 ev almışlar",
+      "kanal": "DW Türkçe",
+      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
+      "resim": "https://i.ytimg.com/vi/DDOHmszMP9Q/mqdefault.jpg"
+    },
     {
       "id": "canli-3eFaVl32ie8",
       "tur": "canli",
@@ -2134,28 +2167,6 @@
       "kanal": "Hayrettin",
       "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
       "resim": "https://i.ytimg.com/vi/FSohgLWSLrs/mqdefault.jpg"
-    },
-    {
-      "id": "canli-H1BZ44lOCOU",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Altın alacaklar dikkat! Gram ve çeyrek altın ne kadar?”",
-      "tarih": "2026-12-03T06:15:29.587Z",
-      "videoId": "H1BZ44lOCOU",
-      "baslik": "#CANLI - Altın alacaklar dikkat! Gram ve çeyrek altın ne kadar?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/H1BZ44lOCOU/mqdefault.jpg?v=7"
-    },
-    {
-      "id": "canli-EvAoikO77-o",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “10 Mürettebat Mahsur! Sarıyer'de Gemi Karaya Oturdu | CANLI HABER”",
-      "tarih": "2026-12-03T06:15:29.587Z",
-      "videoId": "EvAoikO77-o",
-      "baslik": "10 Mürettebat Mahsur! Sarıyer'de Gemi Karaya Oturdu | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/EvAoikO77-o/mqdefault.jpg?v=6b10fcd4"
     }
   ]
 }
