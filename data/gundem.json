@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-06T14:37:50.520Z",
+  "guncelleme": "2026-12-06T15:35:47.058Z",
   "olaylar": [
+    {
+      "id": "plan-KPsDWeCCibE",
+      "tur": "plan",
+      "metin": "Rabona, Pazar 22:30 için canlı yayın planladı: “MİRETTİ ŞOV! HEYECANLI VE RİSKLİ ! BEŞİKTAŞ 6 SAMSUNSPOR 2”",
+      "tarih": "2026-12-06T15:35:47.058Z",
+      "videoId": "KPsDWeCCibE",
+      "baslik": "MİRETTİ ŞOV! HEYECANLI VE RİSKLİ ! BEŞİKTAŞ 6 SAMSUNSPOR 2",
+      "kanal": "Rabona",
+      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
+      "resim": "https://i.ytimg.com/vi/KPsDWeCCibE/mqdefault.jpg?v=6b157f75"
+    },
+    {
+      "id": "esik-100000-4xsgjE_TOfw",
+      "tur": "esik",
+      "metin": "Evrim Ağacı kanalının “Askeri Meteoroloji İnsanlığın Kaderini Nasıl Belirliyor?” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T15:35:47.058Z",
+      "videoId": "4xsgjE_TOfw",
+      "baslik": "Askeri Meteoroloji İnsanlığın Kaderini Nasıl Belirliyor?",
+      "kanal": "Evrim Ağacı",
+      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
+      "resim": "https://i.ytimg.com/vi/4xsgjE_TOfw/mqdefault.jpg"
+    },
     {
       "id": "plan-HtquPG5hGC4",
       "tur": "plan",
@@ -2233,28 +2255,6 @@
       "kanal": "Galatasaray",
       "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
       "resim": "https://i.ytimg.com/vi/E2gMjiqTjoc/mqdefault.jpg"
-    },
-    {
-      "id": "canli-ZgWoeHXPQRI",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Semiha Şahin ile Akşam Haberleri - #HabertürkTV”",
-      "tarih": "2026-12-04T15:31:57.100Z",
-      "videoId": "ZgWoeHXPQRI",
-      "baslik": "#CANLI - Semiha Şahin ile Akşam Haberleri - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/ZgWoeHXPQRI/mqdefault.jpg?v=6b12d445"
-    },
-    {
-      "id": "esik-100000-m16JnmU2Aa8",
-      "tur": "esik",
-      "metin": "Perma Band kanalının “PERMAVERSE | Visualizer Backstage Vlog” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-04T15:31:57.100Z",
-      "videoId": "m16JnmU2Aa8",
-      "baslik": "PERMAVERSE | Visualizer Backstage Vlog",
-      "kanal": "Perma Band",
-      "kanalId": "UC6JpmqL03yw4AKLQL2RSiIw",
-      "resim": "https://i.ytimg.com/vi/m16JnmU2Aa8/mqdefault.jpg"
     }
   ]
 }
