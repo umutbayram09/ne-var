@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-06T09:43:48.347Z",
+  "guncelleme": "2026-12-06T10:44:56.506Z",
   "olaylar": [
+    {
+      "id": "esik-100000-Ah3yzzQZ-E4",
+      "tur": "esik",
+      "metin": "netd müzik kanalının “Ayaz Erdoğan - Delirmedim” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T10:44:56.506Z",
+      "videoId": "Ah3yzzQZ-E4",
+      "baslik": "Ayaz Erdoğan - Delirmedim",
+      "kanal": "netd müzik",
+      "kanalId": "UCR5wZcXtOUka8jTA57flzMg",
+      "resim": "https://i.ytimg.com/vi/Ah3yzzQZ-E4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-seQ9E_IZSYg",
+      "tur": "esik",
+      "metin": "Ferited kanalının “KIZLAR VS ERKEKLER: Uçan Ada (Minecraft)” videosu 3 günde 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-06T10:44:56.506Z",
+      "videoId": "seQ9E_IZSYg",
+      "baslik": "KIZLAR VS ERKEKLER: Uçan Ada (Minecraft)",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/seQ9E_IZSYg/mqdefault.jpg"
+    },
     {
       "id": "trend-56tiSrAyArA",
       "tur": "trend",
