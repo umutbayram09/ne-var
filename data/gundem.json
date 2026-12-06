@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-06T07:44:29.962Z",
+  "guncelleme": "2026-12-06T08:41:31.809Z",
   "olaylar": [
+    {
+      "id": "canli-s7pAFO3-_DE",
+      "tur": "canli",
+      "metin": "Trabzonspor canlı yayına başladı: “Kulübümüzün Olağan Genel Kurul Toplantısı”",
+      "tarih": "2026-12-06T08:41:31.809Z",
+      "videoId": "s7pAFO3-_DE",
+      "baslik": "Kulübümüzün Olağan Genel Kurul Toplantısı",
+      "kanal": "Trabzonspor",
+      "kanalId": "UCnZoe1ncVK7ApLBPfpZ_LEA",
+      "resim": "https://i.ytimg.com/vi/s7pAFO3-_DE/mqdefault.jpg?v=6b150e5c"
+    },
+    {
+      "id": "esik-100000-gS4TcM1LKH8",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 05.12.2026 @masterchefturkiye​” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T08:41:31.809Z",
+      "videoId": "gS4TcM1LKH8",
+      "baslik": "MasterChef Türkiye | 05.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/gS4TcM1LKH8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-snD7wxGfGAw",
+      "tur": "esik",
+      "metin": "Taladro - Topic kanalının “Pastel” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T08:41:31.809Z",
+      "videoId": "snD7wxGfGAw",
+      "baslik": "Pastel",
+      "kanal": "Taladro - Topic",
+      "kanalId": "UCbC9z8LAC70HQO0zrXlwWlA",
+      "resim": "https://i.ytimg.com/vi/snD7wxGfGAw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-CdqcH04z8xg",
+      "tur": "esik",
+      "metin": "Kayzer kanalının “Hello Neighbor'da Prototip Modu Oynadım!” videosu 18 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T08:41:31.809Z",
+      "videoId": "CdqcH04z8xg",
+      "baslik": "Hello Neighbor'da Prototip Modu Oynadım!",
+      "kanal": "Kayzer",
+      "kanalId": "UCYzuISvgZ22qS31wE3IkpXw",
+      "resim": "https://i.ytimg.com/vi/CdqcH04z8xg/mqdefault.jpg"
+    },
     {
       "id": "canli-jz4UzoA-qFA",
       "tur": "canli",
@@ -2288,28 +2332,6 @@
       "kanal": "Takla King",
       "kanalId": "UCipvXkfNgZ26Wwznw2mrbnA",
       "resim": "https://i.ytimg.com/vi/EWEoYaEKx3E/mqdefault.jpg"
-    },
-    {
-      "id": "plan-9BjCkp8xMO8",
-      "tur": "plan",
-      "metin": "Medyascope TV, Cuma 17:00 için canlı yayın planladı: “Diploma ortalığı karıştırmaya devam ediyor | Meclis'te izleme komisyonu toplantısı | Hafyaya Bakış”",
-      "tarih": "2026-12-04T08:25:09.842Z",
-      "videoId": "9BjCkp8xMO8",
-      "baslik": "Diploma ortalığı karıştırmaya devam ediyor | Meclis'te izleme komisyonu toplantısı | Hafyaya Bakış",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/9BjCkp8xMO8/mqdefault.jpg?v=6b12716e"
-    },
-    {
-      "id": "canli-mq9F4__krko",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Meclis'te Terörsüz Türkiye Mesaisi! | CANLI HABER”",
-      "tarih": "2026-12-04T08:25:09.842Z",
-      "videoId": "mq9F4__krko",
-      "baslik": "Meclis'te Terörsüz Türkiye Mesaisi! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/mq9F4__krko/mqdefault.jpg?v=6b127197"
     }
   ]
 }
