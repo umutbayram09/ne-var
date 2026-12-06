@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-06T12:44:26.965Z",
+  "guncelleme": "2026-12-06T13:55:00.514Z",
   "olaylar": [
+    {
+      "id": "plan-yPh8H3pdmDs",
+      "tur": "plan",
+      "metin": "Habertürk TV, Pazar 20:30 için canlı yayın planladı: “#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV”",
+      "tarih": "2026-12-06T13:55:00.514Z",
+      "videoId": "yPh8H3pdmDs",
+      "baslik": "#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/yPh8H3pdmDs/mqdefault.jpg?v=6b15689c"
+    },
+    {
+      "id": "esik-500000-TBGICfIyojM",
+      "tur": "esik",
+      "metin": "TepkiKolik kanalının “VİRAL OLAN TREND TATLILARI DENEDİK!” videosu 2 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T13:55:00.514Z",
+      "videoId": "TBGICfIyojM",
+      "baslik": "VİRAL OLAN TREND TATLILARI DENEDİK!",
+      "kanal": "TepkiKolik",
+      "kanalId": "UC49if6153NFe5lUNFSmIDxw",
+      "resim": "https://i.ytimg.com/vi/TBGICfIyojM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-EmxY3gRn8e4",
+      "tur": "esik",
+      "metin": "Taladro Official kanalının “Taladro & Zehra Gülüç - Pastel” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-06T13:55:00.514Z",
+      "videoId": "EmxY3gRn8e4",
+      "baslik": "Taladro & Zehra Gülüç - Pastel",
+      "kanal": "Taladro Official",
+      "kanalId": "UC-x3E6WvSwMZbQilfq-qUOw",
+      "resim": "https://i.ytimg.com/vi/EmxY3gRn8e4/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-uk1GnficPWE",
       "tur": "esik",
@@ -2277,28 +2310,6 @@
       "kanal": "Gürol Çalışkan",
       "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
       "resim": "https://i.ytimg.com/vi/3L3VFDBR4Es/mqdefault.jpg"
-    },
-    {
-      "id": "canli-5BAIkuTjRYE",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “F-35 İçin ABD'deki Yunan Lobisi Devrede! | CANLI HABER”",
-      "tarih": "2026-12-04T13:00:39.380Z",
-      "videoId": "5BAIkuTjRYE",
-      "baslik": "F-35 İçin ABD'deki Yunan Lobisi Devrede! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/5BAIkuTjRYE/mqdefault.jpg?v=6b12b6f4"
-    },
-    {
-      "id": "esik-500000-iCX82VhraEc",
-      "tur": "esik",
-      "metin": "Ferited kanalının “Gizlice Saklandım - Minecraft” videosu 3 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-04T13:00:39.380Z",
-      "videoId": "iCX82VhraEc",
-      "baslik": "Gizlice Saklandım - Minecraft",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/iCX82VhraEc/mqdefault.jpg"
     }
   ]
 }
