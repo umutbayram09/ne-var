@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T10:54:53.840Z",
+  "guncelleme": "2026-12-06T11:50:21.512Z",
   "haberler": [
     {
       "baslik": "Çılgın Sayısal Loto sonuçları açıklandı",
@@ -29,16 +29,6 @@
       "tarih": "2026-12-05T06:36:35.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b13b0f19a08a601f67cf7f8.jpg",
       "ozet": "SEMİRAMİS Pekkan, YouTube kanalında söz yazarı ve besteci Tamer Gürsoy’u ağırladı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube Android Auto'ya geldi",
-      "link": "https://shiftdelete.net/youtube-android-auto-geldi",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-05T04:33:47.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/05/youtube-android-auto-kapak-0512.jpg",
-      "ozet": "Android Auto kullanıcılarının yıllardır beklediği resmi YouTube uygulaması araç ekranlarına gelmeye başladı. Ancak videoları izleyebilmeniz için aracınızın park halinde olması gerekiyor.",
       "eslesen": "youtube"
     },
     {
@@ -100,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 69,
       "adet": 0
     },
     {
@@ -173,7 +163,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
