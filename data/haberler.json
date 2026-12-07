@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T11:38:08.322Z",
+  "guncelleme": "2026-12-07T12:35:56.267Z",
   "haberler": [
     {
       "baslik": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak",
@@ -18,16 +18,6 @@
       "konu": "Gündem",
       "tarih": "2026-12-07T09:52:00.000Z",
       "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2498000/cin-yapay-zeka-2498855.jpg",
-      "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "The Guardian: Dijital müzik platformlarında yapay zekayla üretilen şarkıların etiketlenmediği belirlendi",
-      "link": "https://www.aa.com.tr/tr/kultur/the-guardian-dijital-muzik-platformlarinda-yapay-zekayla-uretilen-sarkilarin-etiketlenmedigi-belirlendi/4150287",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-07T09:46:32.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/07/thumbs_b_c_dbb579a94eb070319c62038a325d3c75.jpg",
       "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit",
       "eslesen": "youtube"
     },
@@ -119,7 +109,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -150,7 +140,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 70,
       "adet": 2
     },
     {
@@ -214,7 +204,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 49,
+      "okunan": 45,
       "adet": 3
     },
     {
