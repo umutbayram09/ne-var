@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T12:35:56.267Z",
+  "guncelleme": "2026-12-07T13:57:34.127Z",
   "haberler": [
     {
       "baslik": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak",
@@ -19,26 +19,6 @@
       "tarih": "2026-12-07T09:52:00.000Z",
       "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2498000/cin-yapay-zeka-2498855.jpg",
       "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Android Auto’ya YouTube Desteği Geldi (Ama Önemli Bir Şartı Var!)",
-      "link": "https://www.webtekno.com/youtube-android-auto-ekranlarina-geldi-h230062.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-07T08:57:48.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/700168/700168-640xauto.jpg",
-      "ozet": "Google, resmî YouTube uygulamasını Android Auto’ya kademeli olarak sunmaya başladı. Böylece sürücüler, araç ekranında video izlemek için artık üçüncü taraf yöntemlere başvurmak zorunda kalmayacak.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube, Yapay Zekâyla Üretilen Müziklere Para Ödemeyi Bırakıyor",
-      "link": "https://www.webtekno.com/youtube-yapay-zekayla-uretilen-muziklere-para-odemeyi-birakiyor-h230056.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-07T08:00:41.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/700147/700147-640xauto.jpg",
-      "ozet": "YouTube, tamamen yapay zekâ ile üretilen müziklerin gelir elde etmesini durduruyor.",
       "eslesen": "youtube"
     },
     {
@@ -90,16 +70,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b13b0f19a08a601f67cf7f8.jpg",
       "ozet": "SEMİRAMİS Pekkan, YouTube kanalında söz yazarı ve besteci Tamer Gürsoy’u ağırladı.",
       "eslesen": "youtube"
-    },
-    {
-      "baslik": "Twitch’in Yeni CEO’su Belli Oldu",
-      "link": "https://www.webtekno.com/twitch-yeni-ceo-stephen-gillett-h229981.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-04T13:25:01.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/700003/700003-640xauto.jpg",
-      "ozet": "Dan Clancy'nin sürpriz veda kararının ardından Twitch, yeni CEO'sunu açıkladı. Amazon çatısı altındaki canlı yayın platformu, yeni yılda dümeni teknoloji dünyasının tecrübeli isimlerinden Stephen Gillett'e bırakıyor.",
-      "eslesen": "twitch"
     }
   ],
   "kaynaklar": [
@@ -140,7 +110,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 71,
       "adet": 2
     },
     {
@@ -148,7 +118,7 @@
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 100,
+      "okunan": 99,
       "adet": 0
     },
     {
@@ -203,9 +173,9 @@
       "kaynak": "Webtekno",
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
-      "durum": "OK",
-      "okunan": 45,
-      "adet": 3
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "The operation was aborted due to timeout"
     },
     {
       "kaynak": "ShiftDelete.Net",
