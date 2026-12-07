@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-07T13:57:34.127Z",
+  "guncelleme": "2026-12-07T15:06:16.648Z",
   "haberler": [
+    {
+      "baslik": "YouTube Reklamları Artık Sadece Google’dan Satılmayabilir (Yahoo ve Dev Şirketler Masada!)",
+      "link": "https://www.webtekno.com/youtube-reklam-satisi-dis-firmalar-h230101.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-07T13:35:41.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/700252/700252-640xauto.jpg",
+      "ozet": "On yılı aşkın süredir YouTube reklamlarını yalnızca kendi sistemi üzerinden satan Google, bu kuralı esnetebilir. İddialara göre şirket, reklam gelirlerindeki yavaşlama ve tekelcilik baskısı nedeniyle YouTube reklam satış",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak",
       "link": "https://webrazzi.com/2026/12/07/youtube-tamamen-yapay-zeka-ile-uretilen-muzikleri-abonelik-odemelerinin-disinda-birakacak/",
@@ -19,6 +29,26 @@
       "tarih": "2026-12-07T09:52:00.000Z",
       "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2498000/cin-yapay-zeka-2498855.jpg",
       "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Android Auto’ya YouTube Desteği Geldi (Ama Önemli Bir Şartı Var!)",
+      "link": "https://www.webtekno.com/youtube-android-auto-ekranlarina-geldi-h230062.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-07T08:57:48.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/700168/700168-640xauto.jpg",
+      "ozet": "Google, resmî YouTube uygulamasını Android Auto’ya kademeli olarak sunmaya başladı. Böylece sürücüler, araç ekranında video izlemek için artık üçüncü taraf yöntemlere başvurmak zorunda kalmayacak.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "YouTube, Yapay Zekâyla Üretilen Müziklere Para Ödemeyi Bırakıyor",
+      "link": "https://www.webtekno.com/youtube-yapay-zekayla-uretilen-muziklere-para-odemeyi-birakiyor-h230056.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-07T08:00:41.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/700147/700147-640xauto.jpg",
+      "ozet": "YouTube, tamamen yapay zekâ ile üretilen müziklerin gelir elde etmesini durduruyor.",
       "eslesen": "youtube"
     },
     {
@@ -110,7 +140,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 71,
+      "okunan": 72,
       "adet": 2
     },
     {
@@ -173,9 +203,9 @@
       "kaynak": "Webtekno",
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "The operation was aborted due to timeout"
+      "durum": "OK",
+      "okunan": 49,
+      "adet": 3
     },
     {
       "kaynak": "ShiftDelete.Net",
@@ -206,7 +236,7 @@
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
-      "okunan": 100,
+      "okunan": 99,
       "adet": 3
     },
     {
