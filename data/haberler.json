@@ -1,13 +1,23 @@
 {
-  "guncelleme": "2026-12-07T04:13:38.652Z",
+  "guncelleme": "2026-12-07T05:48:52.149Z",
   "haberler": [
+    {
+      "baslik": "Adam dediğin böyle olur",
+      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/adam-dedigin-boyle-olur-43404216",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-07T05:32:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1644cb5b4c3821c6ce72b3.jpg",
+      "ozet": "Seda Sayan, YouTube’da yayınlanan ‘Bacıların Bacısı’ programında Mehmet Günsür’ün eşi Katerina Mongio ile ilgili sosyal medyada yapılan yorumlara tepki gösterdi.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube reklamları Google dışına açılabilir",
       "link": "https://shiftdelete.net/youtube-reklamlari-ucuncu-taraf-platformlara-acilabilir",
       "kaynak": "ShiftDelete.Net",
       "konu": "Teknoloji",
       "tarih": "2026-12-06T18:08:39.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/06/youtube-reklam-ctv-kapak-0612.jpg",
+      "resim": "https://ares.shiftdelete.net/2023/08/YouTube-TikToka-donusuyor-Iste-yeni-ozellikler.webp",
       "ozet": "YouTube reklamları, on yılı aşkın süredir yalnızca Google'ın araçlarıyla satılıyor. Yeni bir habere göre YouTube, bazı reklam alanlarını Yahoo ve The Trade Desk gibi dış platformlara açmayı konuşuyor; Google ise geniş ça",
       "eslesen": "youtube"
     },
@@ -39,16 +49,6 @@
       "tarih": "2026-12-05T06:36:35.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b13b0f19a08a601f67cf7f8.jpg",
       "ozet": "SEMİRAMİS Pekkan, YouTube kanalında söz yazarı ve besteci Tamer Gürsoy’u ağırladı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Türkü düeti",
-      "link": "https://www.hurriyet.com.tr/kelebek/stil/turku-dueti-43402111",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-05T04:00:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b132cde0b0ee21195c67c8f.jpg",
-      "ozet": "Kubat’ın YouTube’da yayınlanan “Kubat’la Studio14” programının yeni konuğu Olgun Şimşek oldu.",
       "eslesen": "youtube"
     },
     {
@@ -100,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 57,
+      "okunan": 73,
       "adet": 0
     },
     {
