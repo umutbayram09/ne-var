@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-06T23:32:14.636Z",
+  "guncelleme": "2026-12-07T00:40:09.451Z",
   "olaylar": [
+    {
+      "id": "esik-100000-km2M0USxQR0",
+      "tur": "esik",
+      "metin": "Turancan kanalının “FM 27 S2B1 - YENİ SEZONA BAŞLIYORUZ” videosu 2 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T00:40:09.451Z",
+      "videoId": "km2M0USxQR0",
+      "baslik": "FM 27 S2B1 - YENİ SEZONA BAŞLIYORUZ",
+      "kanal": "Turancan",
+      "kanalId": "UCQ9qcvNuitjpJEwNKeRE3Ig",
+      "resim": "https://i.ytimg.com/vi/km2M0USxQR0/mqdefault.jpg"
+    },
     {
       "id": "plan-bolGmKskCjs",
       "tur": "plan",
@@ -2013,28 +2024,6 @@
       "kanal": "VURAL",
       "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
       "resim": "https://i.ytimg.com/vi/0z8jwi_uojI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-32QpB4b_tnc",
-      "tur": "esik",
-      "metin": "Enis Kirazoglu kanalının “TARİHİN EN İYİ OYUNUNU OYNADIM (AMA GTA 6 DEĞİL)” videosu 9 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-04T23:46:03.689Z",
-      "videoId": "32QpB4b_tnc",
-      "baslik": "TARİHİN EN İYİ OYUNUNU OYNADIM (AMA GTA 6 DEĞİL)",
-      "kanal": "Enis Kirazoglu",
-      "kanalId": "UCXin0u5SrVEBjn5LhOoG97A",
-      "resim": "https://i.ytimg.com/vi/32QpB4b_tnc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-gM4vlh6dfko",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Erdoğan 'Herhalde köşe oluruz' dedi! Türkiye için ilk!” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-04T23:46:03.689Z",
-      "videoId": "gM4vlh6dfko",
-      "baslik": "Erdoğan 'Herhalde köşe oluruz' dedi! Türkiye için ilk!",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/gM4vlh6dfko/mqdefault.jpg"
     }
   ]
 }
