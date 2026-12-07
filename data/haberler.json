@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-07T10:24:02.469Z",
+  "guncelleme": "2026-12-07T11:38:08.322Z",
   "haberler": [
+    {
+      "baslik": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak",
+      "link": "https://webrazzi.com/2026/12/07/youtube-tamamen-yapay-zeka-ile-uretilen-muzikleri-abonelik-odemelerinin-disinda-birakacak/",
+      "kaynak": "Webrazzi",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-07T11:30:00.000Z",
+      "resim": "https://cdn.webrazzi.com/uploads/2024/07/youtube-music-425.png",
+      "ozet": "YouTube, tamamen yapay zeka ile üretilen müzik parçalarını abonelik gelirlerinden yapılan ödemelerin dışında bırakacak. Şirket, Küresel Kayıtlı Müzik İş Geliştirme Başkanı Waleed Diab imzalı blog yazı...",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "The Guardian: Dijital müzik platformlarında yapay zekayla üretilen şarkıların etiketlenmediği belirlendi",
       "link": "https://www.trthaber.com/haber/dunya/the-guardian-dijital-muzik-platformlarinda-yapay-zekayla-uretilen-sarkilarin-etiketlenmedigi-belirlendi-965704.html",
@@ -140,7 +150,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 69,
       "adet": 2
     },
     {
@@ -204,7 +214,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 50,
+      "okunan": 49,
       "adet": 3
     },
     {
@@ -221,7 +231,7 @@
       "url": "https://webrazzi.com/feed",
       "durum": "OK",
       "okunan": 20,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Merlin'in Kazanı",
