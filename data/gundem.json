@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-07T18:54:33.200Z",
+  "guncelleme": "2026-12-07T20:25:29.621Z",
   "olaylar": [
+    {
+      "id": "canli-YpzXFM-xpG8",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV”",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "YpzXFM-xpG8",
+      "baslik": "#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/YpzXFM-xpG8/mqdefault.jpg?v=6b16f6a1"
+    },
+    {
+      "id": "esik-100000-amQffB-965c",
+      "tur": "esik",
+      "metin": "tonguç AKADEMİ kanalının “Aslı Yaren'den İtiraflar! 🤫” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "amQffB-965c",
+      "baslik": "Aslı Yaren'den İtiraflar! 🤫",
+      "kanal": "tonguç AKADEMİ",
+      "kanalId": "UCm3vDH7Uvz_qwql5Qih4yGw",
+      "resim": "https://i.ytimg.com/vi/amQffB-965c/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-xt35iJWx_0k",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Dudağımın Olmadığını Doktorlar'da Fark Ettim I Enis Arıkan İle Boş Ders” videosu 1 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "xt35iJWx_0k",
+      "baslik": "Dudağımın Olmadığını Doktorlar'da Fark Ettim I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/xt35iJWx_0k/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-nBQA7FECBBk",
+      "tur": "esik",
+      "metin": "Beyaz Kurt kanalının “ÖĞRENCİLER BU VİDEOYU MUTLAKA İZLESİN” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "nBQA7FECBBk",
+      "baslik": "ÖĞRENCİLER BU VİDEOYU MUTLAKA İZLESİN",
+      "kanal": "Beyaz Kurt",
+      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
+      "resim": "https://i.ytimg.com/vi/nBQA7FECBBk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-TA9FY413uHg",
+      "tur": "esik",
+      "metin": "BoraLo kanalının “BORALO KÖYÜ HAYALET OLDU - Minecraft” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "TA9FY413uHg",
+      "baslik": "BORALO KÖYÜ HAYALET OLDU - Minecraft",
+      "kanal": "BoraLo",
+      "kanalId": "UClSRQHOTv8551MUhNrtah2A",
+      "resim": "https://i.ytimg.com/vi/TA9FY413uHg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Lbo1Vu1mpUs",
+      "tur": "esik",
+      "metin": "SeeOk kanalının “BARBAR KRAL + RASTGELE DESTE = ?” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "Lbo1Vu1mpUs",
+      "baslik": "BARBAR KRAL + RASTGELE DESTE = ?",
+      "kanal": "SeeOk",
+      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
+      "resim": "https://i.ytimg.com/vi/Lbo1Vu1mpUs/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-eaRQ4uUq2Fg",
+      "tur": "esik",
+      "metin": "ILHAN kanalının “WILSON EVINI ÇOK YÜKSEK YAPTI - HELLO NEIGHBOR MODS” videosu 9 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-07T20:25:29.621Z",
+      "videoId": "eaRQ4uUq2Fg",
+      "baslik": "WILSON EVINI ÇOK YÜKSEK YAPTI - HELLO NEIGHBOR MODS",
+      "kanal": "ILHAN",
+      "kanalId": "UCehg_Okbe44UoDimFFwNB1A",
+      "resim": "https://i.ytimg.com/vi/eaRQ4uUq2Fg/mqdefault.jpg"
+    },
     {
       "id": "plan-YpzXFM-xpG8",
       "tur": "plan",
@@ -1947,72 +2024,6 @@
       "kanal": "MrBeast Gaming",
       "kanalId": "UCIPPMRA040LQr5QPyJEbmXA",
       "resim": "https://i.ytimg.com/vi/YJ6MBae2ODE/mqdefault.jpg"
-    },
-    {
-      "id": "trend-eF1fPNgt_W8",
-      "tur": "trend",
-      "metin": "Ferited kanalının “YENİ BİR ARKADAŞIM OLDU - Minecraft” videosu trendlere 6. sıradan girdi.",
-      "tarih": "2026-12-05T19:45:28.684Z",
-      "videoId": "eF1fPNgt_W8",
-      "baslik": "YENİ BİR ARKADAŞIM OLDU - Minecraft",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/eF1fPNgt_W8/mqdefault.jpg"
-    },
-    {
-      "id": "canli-eAAYt65G0Fs",
-      "tur": "canli",
-      "metin": "TeknoSeyir canlı yayına başladı: “GTA 6'ya DLC Gelecek Mi? Kojima İddialı, Next Fest İptal, Dan Houser'dan Yeni Oyun/ Oyun Gündemi #47”",
-      "tarih": "2026-12-05T19:45:28.684Z",
-      "videoId": "eAAYt65G0Fs",
-      "baslik": "GTA 6'ya DLC Gelecek Mi? Kojima İddialı, Next Fest İptal, Dan Houser'dan Yeni Oyun/ Oyun Gündemi #47",
-      "kanal": "TeknoSeyir",
-      "kanalId": "UCFIHrIGT0MBMRHzQtmzOWlQ",
-      "resim": "https://i.ytimg.com/vi/eAAYt65G0Fs/mqdefault.jpg?v=6b14507b"
-    },
-    {
-      "id": "canli--ALC1snT_RA",
-      "tur": "canli",
-      "metin": "Rabona canlı yayına başladı: “BEŞİKTAŞ - SAMSUNSPOR MAÇI ÖNCESİ SON GELİŞMELER! TRANSFERDE ADI GEÇEN İSİMLER!”",
-      "tarih": "2026-12-05T19:45:28.684Z",
-      "videoId": "-ALC1snT_RA",
-      "baslik": "BEŞİKTAŞ - SAMSUNSPOR MAÇI ÖNCESİ SON GELİŞMELER! TRANSFERDE ADI GEÇEN İSİMLER!",
-      "kanal": "Rabona",
-      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
-      "resim": "https://i.ytimg.com/vi/-ALC1snT_RA/mqdefault.jpg?v=6b144033"
-    },
-    {
-      "id": "esik-100000-2fEVo8oH-fU",
-      "tur": "esik",
-      "metin": "Fenerbahçe SK kanalının “🔵 İstanbul Başakşehir FK -  Fenerbahçe” videosu 1 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-05T19:45:28.684Z",
-      "videoId": "2fEVo8oH-fU",
-      "baslik": "🔵 İstanbul Başakşehir FK -  Fenerbahçe",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/2fEVo8oH-fU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-2sIwiVhO3MI",
-      "tur": "esik",
-      "metin": "Noluyo Ya ¿ kanalının “Çok önemli işim var” videosu 1 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-05T19:45:28.684Z",
-      "videoId": "2sIwiVhO3MI",
-      "baslik": "Çok önemli işim var",
-      "kanal": "Noluyo Ya ¿",
-      "kanalId": "UC4-bGrwiQOCVpvQwEGWaqGA",
-      "resim": "https://i.ytimg.com/vi/2sIwiVhO3MI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-HTGLGXpfSOs",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “FRANKLIN GTA 6 OYNARKEN YAKALADIM - GTA 5 MODS” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-05T19:45:28.684Z",
-      "videoId": "HTGLGXpfSOs",
-      "baslik": "FRANKLIN GTA 6 OYNARKEN YAKALADIM - GTA 5 MODS",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/HTGLGXpfSOs/mqdefault.jpg"
     }
   ]
 }
