@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-07T07:38:04.474Z",
+  "guncelleme": "2026-12-07T09:08:36.074Z",
   "haberler": [
+    {
+      "baslik": "Android Auto’ya YouTube Desteği Geldi (Ama Önemli Bir Şartı Var!)",
+      "link": "https://www.webtekno.com/youtube-android-auto-ekranlarina-geldi-h230062.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-07T08:57:48.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/700168/700168-640xauto.jpg",
+      "ozet": "Google, resmî YouTube uygulamasını Android Auto’ya kademeli olarak sunmaya başladı. Böylece sürücüler, araç ekranında video izlemek için artık üçüncü taraf yöntemlere başvurmak zorunda kalmayacak.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "YouTube, Yapay Zekâyla Üretilen Müziklere Para Ödemeyi Bırakıyor",
+      "link": "https://www.webtekno.com/youtube-yapay-zekayla-uretilen-muziklere-para-odemeyi-birakiyor-h230056.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-07T08:00:41.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/700147/700147-640xauto.jpg",
+      "ozet": "YouTube, tamamen yapay zekâ ile üretilen müziklerin gelir elde etmesini durduruyor.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "57. yaş kutlaması",
       "link": "https://www.hurriyet.com.tr/kelebek/stil/57-yas-kutlamasi-43404229",
@@ -39,16 +59,6 @@
       "tarih": "2026-12-06T11:57:00.000Z",
       "resim": "",
       "ozet": "Youtube kullanıcısının çalışmaları ile GTA 2 üç boyutlu kamera açısına geçiş yaptı. Bu da oyunun havasını hayli değiştirip, oyuncuların da epey ilgisini çekti.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube yapay zeka şarkılarına telif ödemeyecek",
-      "link": "https://shiftdelete.net/youtube-yapay-zeka-sarkilari-abonelik-telifi",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-05T19:12:57.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/05/youtube-yapay-zeka-etiketi-kapak-0512.jpg",
-      "ozet": "YouTube, tamamen yapay zeka ile üretilen şarkıları Premium ve Music aboneliklerinden dağıtılan telif havuzunun dışında bırakıyor. Sanatçılar için yapay zeka ile taklit edilen şarkı seslerini bulan yeni bir araç da kullan",
       "eslesen": "youtube"
     },
     {
@@ -174,8 +184,8 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 46,
-      "adet": 1
+      "okunan": 50,
+      "adet": 3
     },
     {
       "kaynak": "ShiftDelete.Net",
@@ -183,7 +193,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
