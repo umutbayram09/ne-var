@@ -1,11 +1,21 @@
 {
-  "guncelleme": "2026-12-07T05:48:52.149Z",
+  "guncelleme": "2026-12-07T07:38:04.474Z",
   "haberler": [
+    {
+      "baslik": "57. yaş kutlaması",
+      "link": "https://www.hurriyet.com.tr/kelebek/stil/57-yas-kutlamasi-43404229",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-07T05:57:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b164acc5b4c3821c6ce72cd.jpg",
+      "ozet": "Saba Tümer önceki akşam Arnavutköy’de bir mekana girerken objektiflere yansıdı.",
+      "eslesen": "saba tümer"
+    },
     {
       "baslik": "Adam dediğin böyle olur",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/adam-dedigin-boyle-olur-43404216",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
       "tarih": "2026-12-07T05:32:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1644cb5b4c3821c6ce72b3.jpg",
       "ozet": "Seda Sayan, YouTube’da yayınlanan ‘Bacıların Bacısı’ programında Mehmet Günsür’ün eşi Katerina Mongio ile ilgili sosyal medyada yapılan yorumlara tepki gösterdi.",
@@ -100,15 +110,15 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 73,
-      "adet": 0
+      "okunan": 68,
+      "adet": 2
     },
     {
       "kaynak": "Habertürk",
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 98,
+      "okunan": 100,
       "adet": 0
     },
     {
@@ -164,7 +174,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 42,
+      "okunan": 46,
       "adet": 1
     },
     {
@@ -197,7 +207,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 3
     },
     {
       "kaynak": "Beyazperde",
