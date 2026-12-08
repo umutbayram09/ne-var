@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T04:06:01.660Z",
+  "guncelleme": "2026-12-08T05:10:07.697Z",
   "haberler": [
     {
       "baslik": "WoW: Forever Oyuncuları Gizli Yeteneklere Ulaşmanın Yolunu Buldu",
@@ -29,16 +29,6 @@
       "tarih": "2026-12-07T11:30:00.000Z",
       "resim": "https://cdn.webrazzi.com/uploads/2024/07/youtube-music-425.png",
       "ozet": "YouTube, tamamen yapay zeka ile üretilen müzik parçalarını abonelik gelirlerinden yapılan ödemelerin dışında bırakacak. Şirket, Küresel Kayıtlı Müzik İş Geliştirme Başkanı Waleed Diab imzalı blog yazı...",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "The Guardian: Dijital müzik platformlarında yapay zekayla üretilen şarkıların etiketlenmediği belirlendi",
-      "link": "https://www.trthaber.com/haber/dunya/the-guardian-dijital-muzik-platformlarinda-yapay-zekayla-uretilen-sarkilarin-etiketlenmedigi-belirlendi-965704.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-07T09:52:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2498000/cin-yapay-zeka-2498855.jpg",
-      "ozet": "The Guardian'ın incelediği müzik sektörü raporuna göre Deezer, Tidal, Apple Music, Spotify ve YouTube gibi önde gelen dijital müzik platformlarındaki yapay zekayla üretilen şarkıların uygun şekilde etiketlenmediği tespit",
       "eslesen": "youtube"
     },
     {
@@ -107,7 +97,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -130,7 +120,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 70,
       "adet": 2
     },
     {
