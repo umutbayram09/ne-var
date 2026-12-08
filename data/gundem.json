@@ -1,6 +1,61 @@
 {
-  "guncelleme": "2026-12-08T04:55:40.915Z",
+  "guncelleme": "2026-12-08T05:51:33.184Z",
   "olaylar": [
+    {
+      "id": "canli-7y80nBOOL5U",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Bekir Bozdağ Hayatını Kaybetti 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle | A Haber”",
+      "tarih": "2026-12-08T05:51:33.184Z",
+      "videoId": "7y80nBOOL5U",
+      "baslik": "Bekir Bozdağ Hayatını Kaybetti 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle | A Haber",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/7y80nBOOL5U/mqdefault.jpg?v=6b179975"
+    },
+    {
+      "id": "canli-jcQIVASZygI",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨Bekir Bozdağ Hayatını Kaybetti | CANLI HABER”",
+      "tarih": "2026-12-08T05:51:33.184Z",
+      "videoId": "jcQIVASZygI",
+      "baslik": "SON DAKİKA🚨Bekir Bozdağ Hayatını Kaybetti | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/jcQIVASZygI/mqdefault.jpg?v=6b17975b"
+    },
+    {
+      "id": "canli-EPSpQz9nwfc",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Bekir Bozdağ hayatını kaybetti”",
+      "tarih": "2026-12-08T05:51:33.184Z",
+      "videoId": "EPSpQz9nwfc",
+      "baslik": "#CANLI - Bekir Bozdağ hayatını kaybetti",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/EPSpQz9nwfc/mqdefault.jpg?v=6b1795c8"
+    },
+    {
+      "id": "esik-100000-6kuLLxHTRto",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Ambulans Murat 🚑 😂 #hayrettin #kaosshow” videosu 12 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-08T05:51:33.184Z",
+      "videoId": "6kuLLxHTRto",
+      "baslik": "Ambulans Murat 🚑 😂 #hayrettin #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/6kuLLxHTRto/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-9XgIbTMT6Ec",
+      "tur": "esik",
+      "metin": "Socrates Dergi kanalının “Miretti Şov, Tottenham 1-1 Arsenal, Chelsea Üçledi, 11 Gollü Maç, Serie A | Tardini Büfe S8B14” videosu 14 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-08T05:51:33.184Z",
+      "videoId": "9XgIbTMT6Ec",
+      "baslik": "Miretti Şov, Tottenham 1-1 Arsenal, Chelsea Üçledi, 11 Gollü Maç, Serie A | Tardini Büfe S8B14",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/9XgIbTMT6Ec/mqdefault.jpg"
+    },
     {
       "id": "esik-1000000-feWj735q9WQ",
       "tur": "esik",
@@ -1969,17 +2024,6 @@
       "kanal": "Lia",
       "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
       "resim": "https://i.ytimg.com/vi/4mQEEpJfo_4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-kC0WLGgdR_Q",
-      "tur": "esik",
-      "metin": "Orkun Işıtmak kanalının “HİNDİSTAN FALI?!” videosu 15 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T05:30:05.387Z",
-      "videoId": "kC0WLGgdR_Q",
-      "baslik": "HİNDİSTAN FALI?!",
-      "kanal": "Orkun Işıtmak",
-      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
-      "resim": "https://i.ytimg.com/vi/kC0WLGgdR_Q/mqdefault.jpg"
     }
   ]
 }
