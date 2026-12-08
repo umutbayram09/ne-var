@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-08T12:58:33.648Z",
+  "guncelleme": "2026-12-08T14:11:15.420Z",
   "olaylar": [
+    {
+      "id": "canli--7-YMVZKSkA",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
+      "tarih": "2026-12-08T14:11:15.420Z",
+      "videoId": "-7-YMVZKSkA",
+      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/-7-YMVZKSkA/mqdefault.jpg?v=3"
+    },
+    {
+      "id": "plan-4Pis6wcw_Oo",
+      "tur": "plan",
+      "metin": "Bora Kontaş, Salı 17:30 için canlı yayın planladı: “GECE 3'te HAVUZ NEDEN LAV İLE DOLDU ?! (çok sıcak)”",
+      "tarih": "2026-12-08T14:11:15.420Z",
+      "videoId": "4Pis6wcw_Oo",
+      "baslik": "GECE 3'te HAVUZ NEDEN LAV İLE DOLDU ?! (çok sıcak)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/4Pis6wcw_Oo/mqdefault.jpg"
+    },
     {
       "id": "canli-qBObhXrYOBg",
       "tur": "canli",
@@ -2024,39 +2046,6 @@
       "kanal": "TAMER",
       "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
       "resim": "https://i.ytimg.com/vi/VrqbVEHYQtM/mqdefault.jpg"
-    },
-    {
-      "id": "plan-yPh8H3pdmDs",
-      "tur": "plan",
-      "metin": "Habertürk TV, Pazar 20:30 için canlı yayın planladı: “#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV”",
-      "tarih": "2026-12-06T13:55:00.514Z",
-      "videoId": "yPh8H3pdmDs",
-      "baslik": "#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/yPh8H3pdmDs/mqdefault.jpg?v=6b15689c"
-    },
-    {
-      "id": "esik-500000-TBGICfIyojM",
-      "tur": "esik",
-      "metin": "TepkiKolik kanalının “VİRAL OLAN TREND TATLILARI DENEDİK!” videosu 2 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T13:55:00.514Z",
-      "videoId": "TBGICfIyojM",
-      "baslik": "VİRAL OLAN TREND TATLILARI DENEDİK!",
-      "kanal": "TepkiKolik",
-      "kanalId": "UC49if6153NFe5lUNFSmIDxw",
-      "resim": "https://i.ytimg.com/vi/TBGICfIyojM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-EmxY3gRn8e4",
-      "tur": "esik",
-      "metin": "Taladro Official kanalının “Taladro & Zehra Gülüç - Pastel” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T13:55:00.514Z",
-      "videoId": "EmxY3gRn8e4",
-      "baslik": "Taladro & Zehra Gülüç - Pastel",
-      "kanal": "Taladro Official",
-      "kanalId": "UC-x3E6WvSwMZbQilfq-qUOw",
-      "resim": "https://i.ytimg.com/vi/EmxY3gRn8e4/mqdefault.jpg"
     }
   ]
 }
