@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T07:23:51.234Z",
+  "guncelleme": "2026-12-08T08:47:28.312Z",
   "haberler": [
     {
       "baslik": "WoW: Forever Oyuncuları Gizli Yeteneklere Ulaşmanın Yolunu Buldu",
@@ -54,8 +54,8 @@
     {
       "baslik": "57. yaş kutlaması",
       "link": "https://www.hurriyet.com.tr/kelebek/stil/57-yas-kutlamasi-43404229",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
       "tarih": "2026-12-07T05:57:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b164acc5b4c3821c6ce72cd.jpg",
       "ozet": "Saba Tümer önceki akşam Arnavutköy’de bir mekana girerken objektiflere yansıdı.",
@@ -120,8 +120,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 74,
-      "adet": 1
+      "okunan": 73,
+      "adet": 0
     },
     {
       "kaynak": "Habertürk",
@@ -184,7 +184,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 41,
+      "okunan": 44,
       "adet": 3
     },
     {
@@ -216,7 +216,7 @@
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
-      "okunan": 99,
+      "okunan": 98,
       "adet": 2
     },
     {
