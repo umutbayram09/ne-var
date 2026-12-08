@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T11:33:22.499Z",
+  "guncelleme": "2026-12-08T12:38:45.378Z",
   "haberler": [
     {
       "baslik": "YouTube Android Auto'da seviye atladı",
@@ -39,16 +39,6 @@
       "tarih": "2026-12-07T11:30:00.000Z",
       "resim": "https://cdn.webrazzi.com/uploads/2024/07/youtube-music-425.png",
       "ozet": "YouTube, tamamen yapay zeka ile üretilen müzik parçalarını abonelik gelirlerinden yapılan ödemelerin dışında bırakacak. Şirket, Küresel Kayıtlı Müzik İş Geliştirme Başkanı Waleed Diab imzalı blog yazı...",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Android Auto’ya YouTube Desteği Geldi (Ama Önemli Bir Şartı Var!)",
-      "link": "https://www.webtekno.com/youtube-android-auto-ekranlarina-geldi-h230062.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-07T08:57:48.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/700168/700168-640xauto.jpg",
-      "ozet": "Google, resmî YouTube uygulamasını Android Auto’ya kademeli olarak sunmaya başladı. Böylece sürücüler, araç ekranında video izlemek için artık üçüncü taraf yöntemlere başvurmak zorunda kalmayacak.",
       "eslesen": "youtube"
     },
     {
@@ -120,7 +110,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 72,
+      "okunan": 73,
       "adet": 0
     },
     {
@@ -152,7 +142,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 16,
+      "okunan": 17,
       "adet": 0
     },
     {
@@ -185,7 +175,7 @@
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "ShiftDelete.Net",
