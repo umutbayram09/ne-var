@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-08T00:21:37.762Z",
+  "guncelleme": "2026-12-08T01:50:20.547Z",
   "olaylar": [
+    {
+      "id": "esik-5000000-pDFKv81BxFU",
+      "tur": "esik",
+      "metin": "Sony Pictures Entertainment kanalının “Spider-Man: Beyond the Spider-Verse - Official Trailer” videosu 18 saatte 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-08T01:50:20.547Z",
+      "videoId": "pDFKv81BxFU",
+      "baslik": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+      "kanal": "Sony Pictures Entertainment",
+      "kanalId": "UCz97F7dMxBNOfGYu3rx8aCw",
+      "resim": "https://i.ytimg.com/vi/pDFKv81BxFU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000-YJ6MBae2ODE",
+      "tur": "esik",
+      "metin": "MrBeast Gaming kanalının “GTA 6 Without Breaking Any Laws!” videosu 2 günde 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-08T01:50:20.547Z",
+      "videoId": "YJ6MBae2ODE",
+      "baslik": "GTA 6 Without Breaking Any Laws!",
+      "kanal": "MrBeast Gaming",
+      "kanalId": "UCIPPMRA040LQr5QPyJEbmXA",
+      "resim": "https://i.ytimg.com/vi/YJ6MBae2ODE/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-A3Gb9k_atvY",
       "tur": "esik",
@@ -2002,17 +2024,6 @@
       "kanal": "Hayrettin",
       "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
       "resim": "https://i.ytimg.com/vi/kxVHnElyNwo/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-eF1fPNgt_W8",
-      "tur": "esik",
-      "metin": "Ferited kanalının “YENİ BİR ARKADAŞIM OLDU - Minecraft” videosu 10 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T00:39:53.791Z",
-      "videoId": "eF1fPNgt_W8",
-      "baslik": "YENİ BİR ARKADAŞIM OLDU - Minecraft",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/eF1fPNgt_W8/mqdefault.jpg"
     }
   ]
 }
