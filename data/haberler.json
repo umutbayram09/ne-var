@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-08T18:24:03.354Z",
+  "guncelleme": "2026-12-08T19:39:58.962Z",
   "haberler": [
+    {
+      "baslik": "Süper Lig'de 14. haftanın VAR kayıtları açıklandı: 'Açıkça engellemiş!'",
+      "link": "https://www.hurriyet.com.tr/sporarena/super-ligde-14-haftanin-var-kayitlari-aciklandi-acikca-engellemis-43406983",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-08T18:05:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1846455b4c3821c6ce7e4f.jpg",
+      "ozet": "Trendyol Süper Lig'de14. haftanın VAR kayıtları yayınlandı. Türkiye Futbol Federasyonu Merkez Hakem Kurulu, kayıtları YouTube üzerinden yayına verdi.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "14. haftanın VAR kayıtları açıklandı!",
       "link": "https://www.haberturk.com/spor/super-lig-de-14-haftanin-var-kayitlari-aciklandi-3933357",
@@ -110,8 +120,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 75,
-      "adet": 0
+      "okunan": 73,
+      "adet": 1
     },
     {
       "kaynak": "Habertürk",
