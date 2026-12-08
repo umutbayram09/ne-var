@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-08T08:47:28.312Z",
+  "guncelleme": "2026-12-08T10:13:37.690Z",
   "haberler": [
+    {
+      "baslik": "YouTube Android Auto'da seviye atladı",
+      "link": "https://shiftdelete.net/android-auto-youtube-uygulamasi-ilk-bakis",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-08T09:16:03.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/08/youtube-android-auto-ilk-bakis-kapak-0812.jpg",
+      "ozet": "Android Auto YouTube uygulaması, ilk testlerde araca özel kısıtlı bir sürüm yerine tam uygulama gibi görünüyor. Elle açılan uygulamada Shorts, 2160p kalite seçeneği ve resim içinde resim desteği yer alıyor.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "WoW: Forever Oyuncuları Gizli Yeteneklere Ulaşmanın Yolunu Buldu",
       "link": "https://www.merlininkazani.com/wow-forever-oyunculari-gizli-yeteneklere-ulasmanin-yolunu-buldu-haber-264904",
@@ -184,7 +194,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 44,
+      "okunan": 50,
       "adet": 3
     },
     {
@@ -193,7 +203,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
