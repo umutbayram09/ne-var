@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T12:38:45.378Z",
+  "guncelleme": "2026-12-08T13:54:01.406Z",
   "haberler": [
     {
       "baslik": "YouTube Android Auto'da seviye atladı",
@@ -60,16 +60,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1644cb5b4c3821c6ce72b3.jpg",
       "ozet": "Seda Sayan, YouTube’da yayınlanan ‘Bacıların Bacısı’ programında Mehmet Günsür’ün eşi Katerina Mongio ile ilgili sosyal medyada yapılan yorumlara tepki gösterdi.",
       "eslesen": "youtube"
-    },
-    {
-      "baslik": "GTA 2 Üç Boyutlu Kamera Açısı ile Nasıl Bir Görünüme Kavuşurdu?",
-      "link": "https://www.merlininkazani.com/gta-2-uc-boyutlu-kamera-acisindan-nasil-gorunurdu-haber-264876",
-      "kaynak": "Merlin'in Kazanı",
-      "konu": "Oyun",
-      "tarih": "2026-12-06T11:57:00.000Z",
-      "resim": "",
-      "ozet": "Youtube kullanıcısının çalışmaları ile GTA 2 üç boyutlu kamera açısına geçiş yaptı. Bu da oyunun havasını hayli değiştirip, oyuncuların da epey ilgisini çekti.",
-      "eslesen": "youtube"
     }
   ],
   "kaynaklar": [
@@ -110,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 73,
+      "okunan": 75,
       "adet": 0
     },
     {
@@ -142,7 +132,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 17,
+      "okunan": 16,
       "adet": 0
     },
     {
@@ -199,7 +189,7 @@
       "url": "https://www.merlininkazani.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Hürriyet Kelebek",
