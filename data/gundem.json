@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-08T01:50:20.547Z",
+  "guncelleme": "2026-12-08T02:49:57.641Z",
   "olaylar": [
+    {
+      "id": "esik-500000-ioBwNQ-2nO8",
+      "tur": "esik",
+      "metin": "Fatih Altaylı kanalının “Fon soygunu seçmenin güvenini etkiledi mi? / Ank-Ar Araştırma Direktörü Mert Uzunsoy & Fatih Altaylı” videosu 3 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-08T02:49:57.641Z",
+      "videoId": "ioBwNQ-2nO8",
+      "baslik": "Fon soygunu seçmenin güvenini etkiledi mi? / Ank-Ar Araştırma Direktörü Mert Uzunsoy & Fatih Altaylı",
+      "kanal": "Fatih Altaylı",
+      "kanalId": "UCdS7OE5qbJQc7AG4SwlTzKg",
+      "resim": "https://i.ytimg.com/vi/ioBwNQ-2nO8/mqdefault.jpg"
+    },
     {
       "id": "esik-5000000-pDFKv81BxFU",
       "tur": "esik",
@@ -2002,28 +2013,6 @@
       "kanal": "Netflix Türkiye",
       "kanalId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "resim": "https://i.ytimg.com/vi/Gzw1ZtxoiY0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-feWj735q9WQ",
-      "tur": "esik",
-      "metin": "Enes Batur S kanalının “GÜLERSEN KAYBEDERSİN (500 TL)” videosu 11 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-06T02:02:46.782Z",
-      "videoId": "feWj735q9WQ",
-      "baslik": "GÜLERSEN KAYBEDERSİN (500 TL)",
-      "kanal": "Enes Batur S",
-      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
-      "resim": "https://i.ytimg.com/vi/feWj735q9WQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-kxVHnElyNwo",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Bakkal amca 😊 #hayrettin #kaos #kaosshow” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T02:02:46.782Z",
-      "videoId": "kxVHnElyNwo",
-      "baslik": "Bakkal amca 😊 #hayrettin #kaos #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/kxVHnElyNwo/mqdefault.jpg"
     }
   ]
 }
