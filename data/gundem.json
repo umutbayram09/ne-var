@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-08T06:56:48.767Z",
+  "guncelleme": "2026-12-08T08:23:20.011Z",
   "olaylar": [
+    {
+      "id": "plan-TBerTvlqVWc",
+      "tur": "plan",
+      "metin": "Cüneyt Özdemir, Salı 12:00 için canlı yayın planladı: “CÜNEYT ÖZDEMİR CANLI YAYINDA GÜNDEMİ YORUMLUYOR”",
+      "tarih": "2026-12-08T08:23:20.011Z",
+      "videoId": "TBerTvlqVWc",
+      "baslik": "CÜNEYT ÖZDEMİR CANLI YAYINDA GÜNDEMİ YORUMLUYOR",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/TBerTvlqVWc/mqdefault.jpg?v=6b17ba7d"
+    },
+    {
+      "id": "canli-xBBPZA7xxjg",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari Ücreti Ne Kadar Olacak? İlk Toplantı Yarın! Masadaki Zam Senaryoları ve Rakamlar”",
+      "tarih": "2026-12-08T08:23:20.011Z",
+      "videoId": "xBBPZA7xxjg",
+      "baslik": "#CANLI - Asgari Ücreti Ne Kadar Olacak? İlk Toplantı Yarın! Masadaki Zam Senaryoları ve Rakamlar",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/xBBPZA7xxjg/mqdefault.jpg?v=6b17bb58"
+    },
+    {
+      "id": "canli-CFeu3PlGKeE",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de 2027 bütçe görüşmeleri ikinci gününde | Hangi kurumların bütçesi görüşülecek? #CANLI”",
+      "tarih": "2026-12-08T08:23:20.011Z",
+      "videoId": "CFeu3PlGKeE",
+      "baslik": "TBMM'de 2027 bütçe görüşmeleri ikinci gününde | Hangi kurumların bütçesi görüşülecek? #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/CFeu3PlGKeE/mqdefault.jpg?v=6b173338"
+    },
+    {
+      "id": "esik-100000-eQGVrUTRioU",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 07.12.2026 @masterchefturkiye​” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-08T08:23:20.011Z",
+      "videoId": "eQGVrUTRioU",
+      "baslik": "MasterChef Türkiye | 07.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/eQGVrUTRioU/mqdefault.jpg"
+    },
     {
       "id": "trend-iUmHyeNfcXo",
       "tur": "trend",
@@ -2046,72 +2090,6 @@
       "kanal": "Kayzer",
       "kanalId": "UCYzuISvgZ22qS31wE3IkpXw",
       "resim": "https://i.ytimg.com/vi/CdqcH04z8xg/mqdefault.jpg"
-    },
-    {
-      "id": "canli-jz4UzoA-qFA",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Bir İniyor Bir Çıkıyor! Altında Son Durum Ne? | CANLI HABER”",
-      "tarih": "2026-12-06T07:44:29.962Z",
-      "videoId": "jz4UzoA-qFA",
-      "baslik": "Bir İniyor Bir Çıkıyor! Altında Son Durum Ne? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/jz4UzoA-qFA/mqdefault.jpg?v=6b150a8f"
-    },
-    {
-      "id": "canli-xVviha_H7CA",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Bahreyn'den Kritik İddia: \"İran İç İşlerimize Müdahale Ediyor\" | CANLI HABER”",
-      "tarih": "2026-12-06T07:44:29.962Z",
-      "videoId": "xVviha_H7CA",
-      "baslik": "Bahreyn'den Kritik İddia: \"İran İç İşlerimize Müdahale Ediyor\" | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/xVviha_H7CA/mqdefault.jpg?v=6b150a33"
-    },
-    {
-      "id": "canli-E0_YVSYMv_Y",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “Ortaya Karışık Gündem: Zulmün Hızı. Yapay Zeka ve İnternete Güven. Buffet & Caine | BUNLAR”",
-      "tarih": "2026-12-06T07:44:29.962Z",
-      "videoId": "E0_YVSYMv_Y",
-      "baslik": "Ortaya Karışık Gündem: Zulmün Hızı. Yapay Zeka ve İnternete Güven. Buffet & Caine | BUNLAR",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/E0_YVSYMv_Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-d1_XUVou8uA",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 06.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T07:44:29.962Z",
-      "videoId": "d1_XUVou8uA",
-      "baslik": "MasterChef Türkiye 06.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/d1_XUVou8uA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-v26Gz5vf-f0",
-      "tur": "esik",
-      "metin": "SeeOk kanalının “1 ENDERLİK HER MAÇ YASAKLANIYOR” videosu 18 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T07:44:29.962Z",
-      "videoId": "v26Gz5vf-f0",
-      "baslik": "1 ENDERLİK HER MAÇ YASAKLANIYOR",
-      "kanal": "SeeOk",
-      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
-      "resim": "https://i.ytimg.com/vi/v26Gz5vf-f0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-4mQEEpJfo_4",
-      "tur": "esik",
-      "metin": "Lia kanalının “BU MAYMUNDAN KAÇMAM LAZIM... - Roblox” videosu 17 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-06T07:44:29.962Z",
-      "videoId": "4mQEEpJfo_4",
-      "baslik": "BU MAYMUNDAN KAÇMAM LAZIM... - Roblox",
-      "kanal": "Lia",
-      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
-      "resim": "https://i.ytimg.com/vi/4mQEEpJfo_4/mqdefault.jpg"
     }
   ]
 }
