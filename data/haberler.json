@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T01:15:57.193Z",
+  "guncelleme": "2026-12-08T02:41:41.698Z",
   "haberler": [
     {
       "baslik": "WoW: Forever Oyuncuları Gizli Yeteneklere Ulaşmanın Yolunu Buldu",
@@ -121,9 +121,9 @@
       "kaynak": "NTV",
       "konu": "Gündem",
       "url": "https://www.ntv.com.tr/gundem.rss",
-      "durum": "OK",
-      "okunan": 20,
-      "adet": 0
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "HTTP 403"
     },
     {
       "kaynak": "Hürriyet",
