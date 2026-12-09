@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-09T05:04:21.725Z",
+  "guncelleme": "2026-12-09T06:44:14.428Z",
   "haberler": [
+    {
+      "baslik": "YouTube'un deepfake tespit aracı herkese açıldı",
+      "link": "https://shiftdelete.net/youtube-deepfake-tespit-araci-herkese-acildi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-09T05:18:25.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/09/youtube-likeness-detection-yuz-eslesmesi-kapak-0912.jpg",
+      "ozet": "YouTube'un yapay zekayla kopyalanan yüzleri bulan likeness detection aracı artık mobil uygulamada. Özellik, kanalı olmayanlar dahil oturum açmış tüm kullanıcılara açık.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "İngiltere'de 16 yaş sınırı geliyor",
       "link": "https://www.sabah.com.tr/yasam/ingilterede-16-yas-siniri-geliyor-7718244",
@@ -120,7 +130,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 79,
+      "okunan": 76,
       "adet": 0
     },
     {
@@ -193,7 +203,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
