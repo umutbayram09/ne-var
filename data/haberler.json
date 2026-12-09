@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-09T12:38:36.343Z",
+  "guncelleme": "2026-12-09T14:27:48.279Z",
   "haberler": [
+    {
+      "baslik": "Onlar TV'ye soruşturma ve erişim engeli kararı",
+      "link": "https://www.bbc.com/turkce/articles/cvglrppw1jl3o?at_medium=RSS&at_campaign=rss",
+      "kaynak": "BBC Türkçe",
+      "konu": "Dünya",
+      "tarih": "2026-12-09T13:19:57.000Z",
+      "resim": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf79/live/a16fbaf0-f3cf-11f1-a11e-7d1d67700488.png",
+      "ozet": "Ankara Cumhuriyet Başsavcılığı Onlar TV hakkında \"halkı yanıltıcı bilgi alenen yapma\" iddiasıyla soruşturma başlattı. Başsavcılığın talebi üzerine kanalın Youtube ile X hesapları için erişim engeli kararı verildi.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Onlar TV hesaplarına erişim engeli getirildi",
       "link": "https://www.dw.com/tr/onlar-tv-hesaplarına-erişim-engeli-getirildi/a-80179909?maca=tur-rss-tur-all-1495-rdf",
@@ -19,16 +29,6 @@
       "tarih": "2026-12-09T11:55:00.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/09/shiftdelete-net-canli-bilgi-yarismasi-hakki-alkan-kapak-0912.jpg",
       "ozet": "ShiftDelete.Net'in hediyeli canlı bilgi yarışması bu akşam saat 20.00'de YouTube'da. Hakkı Alkan'ın sunacağı yarışmada akıllı telefonlardan yapay zekaya uzanan teknoloji soruları sizi bekliyor.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Ankara'da kritik soruşturma! İki sosyal medya hesabına erişim engeli",
-      "link": "https://www.hurriyet.com.tr/gundem/ankarada-kritik-sorusturma-iki-sosyal-medya-hesabina-erisim-engeli-43407874",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-09T11:53:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1941190b0ee21195c69cc3.jpg",
-      "ozet": "Ankara Cumhuriyet Başsavcılığının halkı yanıltıcı bilgiyi alenen yayma soruşturması kapsamında YouTube ve X'teki 'tvonlar' ve 'onlartv' hesaplarına erişim engeli getirildi.",
       "eslesen": "youtube"
     },
     {
@@ -111,7 +111,7 @@
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
       "okunan": 77,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Habertürk",
@@ -143,7 +143,7 @@
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
       "okunan": 16,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "DW Türkçe",
