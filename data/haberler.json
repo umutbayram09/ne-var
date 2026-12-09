@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T09:06:55.994Z",
+  "guncelleme": "2026-12-09T10:52:57.589Z",
   "haberler": [
     {
       "baslik": "Vevo kapanıyor: 17 yıllık klip devri bitiyor",
@@ -22,16 +22,6 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "YouTube Android Auto'da seviye atladı",
-      "link": "https://shiftdelete.net/android-auto-youtube-uygulamasi-ilk-bakis",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-08T09:16:03.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/08/youtube-android-auto-ilk-bakis-kapak-0812.jpg",
-      "ozet": "Android Auto YouTube uygulaması, ilk testlerde araca özel kısıtlı bir sürüm yerine tam uygulama gibi görünüyor. Elle açılan uygulamada Shorts, 2160p kalite seçeneği ve resim içinde resim desteği yer alıyor.",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "WoW: Forever Oyuncuları Gizli Yeteneklere Ulaşmanın Yolunu Buldu",
       "link": "https://www.merlininkazani.com/wow-forever-oyunculari-gizli-yeteneklere-ulasmanin-yolunu-buldu-haber-264904",
       "kaynak": "Merlin'in Kazanı",
@@ -50,16 +40,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b164acc5b4c3821c6ce72cd.jpg",
       "ozet": "Saba Tümer önceki akşam Arnavutköy’de bir mekana girerken objektiflere yansıdı.",
       "eslesen": "saba tümer"
-    },
-    {
-      "baslik": "Adam dediğin böyle olur",
-      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/adam-dedigin-boyle-olur-43404216",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-07T05:32:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1644cb5b4c3821c6ce72b3.jpg",
-      "ozet": "Seda Sayan, YouTube’da yayınlanan ‘Bacıların Bacısı’ programında Mehmet Günsür’ün eşi Katerina Mongio ile ilgili sosyal medyada yapılan yorumlara tepki gösterdi.",
-      "eslesen": "youtube"
     }
   ],
   "kaynaklar": [
@@ -100,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 76,
+      "okunan": 80,
       "adet": 0
     },
     {
@@ -173,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 3
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
@@ -197,7 +177,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 98,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
