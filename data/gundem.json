@@ -1,6 +1,94 @@
 {
-  "guncelleme": "2026-12-09T12:58:08.178Z",
+  "guncelleme": "2026-12-09T14:47:30.758Z",
   "olaylar": [
+    {
+      "id": "plan-8YN6TRwaiio",
+      "tur": "plan",
+      "metin": "Habertürk TV, Çarşamba 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "8YN6TRwaiio",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/8YN6TRwaiio/mqdefault.jpg?v=6b1961c0"
+    },
+    {
+      "id": "canli-okaTNE_65k4",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "okaTNE_65k4",
+      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/okaTNE_65k4/mqdefault.jpg?v=6b195df6"
+    },
+    {
+      "id": "plan-oJ5BNdtzFPA",
+      "tur": "plan",
+      "metin": "Medyascope TV, Çarşamba 18:00 için canlı yayın planladı: “Fon krizi, ekonomi, çözüm süreci: 2027 seçimlerini ne belirleyecek? | Kemal Can | 5 Soru 10 Cevap”",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "oJ5BNdtzFPA",
+      "baslik": "Fon krizi, ekonomi, çözüm süreci: 2027 seçimlerini ne belirleyecek? | Kemal Can | 5 Soru 10 Cevap",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/oJ5BNdtzFPA/mqdefault.jpg"
+    },
+    {
+      "id": "plan-CYaNVzUpgNs",
+      "tur": "plan",
+      "metin": "Bora Kontaş, Çarşamba 18:15 için canlı yayın planladı: “GECE 3'te ALKIŞLAYAN KEDİ EVİME GELDİ (yakalamak imkansız)”",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "CYaNVzUpgNs",
+      "baslik": "GECE 3'te ALKIŞLAYAN KEDİ EVİME GELDİ (yakalamak imkansız)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/CYaNVzUpgNs/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-QMkdvOlu3lk",
+      "tur": "esik",
+      "metin": "Galatasaray kanalının “🔴 Galatasaray Spor Kulübü Divan Kurulu Aralık Ayı Olağan Toplantısı” videosu 1 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "QMkdvOlu3lk",
+      "baslik": "🔴 Galatasaray Spor Kulübü Divan Kurulu Aralık Ayı Olağan Toplantısı",
+      "kanal": "Galatasaray",
+      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
+      "resim": "https://i.ytimg.com/vi/QMkdvOlu3lk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Evh56Q5u7ow",
+      "tur": "esik",
+      "metin": "Hirai Zerdüş kanalının “HiraiZerdüş  |  Sevda Çiçeğimsin ” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "Evh56Q5u7ow",
+      "baslik": "HiraiZerdüş  |  Sevda Çiçeğimsin ",
+      "kanal": "Hirai Zerdüş",
+      "kanalId": "UCs_EMrsfDodxiCIrmCFaCuQ",
+      "resim": "https://i.ytimg.com/vi/Evh56Q5u7ow/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-64wc-KufSE8",
+      "tur": "esik",
+      "metin": "Berca kanalının “GİZLİ KAMERADA HAMAM BÖCEKLERİNİ YAKALADIK -Minecraft” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "64wc-KufSE8",
+      "baslik": "GİZLİ KAMERADA HAMAM BÖCEKLERİNİ YAKALADIK -Minecraft",
+      "kanal": "Berca",
+      "kanalId": "UCpNTW8srrmmDcR9y8IPBmvg",
+      "resim": "https://i.ytimg.com/vi/64wc-KufSE8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-IFxQoVBuHsc",
+      "tur": "esik",
+      "metin": "HYPNOS CR kanalının “Barbar Kral Oyuna Geldi” videosu 24 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T14:47:30.758Z",
+      "videoId": "IFxQoVBuHsc",
+      "baslik": "Barbar Kral Oyuna Geldi",
+      "kanal": "HYPNOS CR",
+      "kanalId": "UC5pUCwGNR9rnoWLfweHcnRw",
+      "resim": "https://i.ytimg.com/vi/IFxQoVBuHsc/mqdefault.jpg"
+    },
     {
       "id": "canli-fUG3zw_pWSQ",
       "tur": "canli",
@@ -2266,105 +2354,6 @@
       "kanal": "Still 24 - Topic",
       "kanalId": "UCtgRhanjmI-3qHfhePYhqlA",
       "resim": "https://i.ytimg.com/vi/VxQxxd9LehE/mqdefault.jpg"
-    },
-    {
-      "id": "canli-BH5dwPdiHlc",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “Yekta Kopan yeni kitabı \"Okudum da Ne Oldu?\"yu anlatıyor | Zeytin Dalı”",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "BH5dwPdiHlc",
-      "baslik": "Yekta Kopan yeni kitabı \"Okudum da Ne Oldu?\"yu anlatıyor | Zeytin Dalı",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/BH5dwPdiHlc/mqdefault.jpg"
-    },
-    {
-      "id": "canli-odi4Hi37Khg",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "odi4Hi37Khg",
-      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/odi4Hi37Khg/mqdefault.jpg?v=6b16bbd3"
-    },
-    {
-      "id": "canli-PrQ97MJ4qUU",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “Kuzey Kıbrıs'ta sandıktan sol çıktı! Ankara ile ilişkiler nasıl değişecek? | Lefkoşa'dan #CANLI”",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "PrQ97MJ4qUU",
-      "baslik": "Kuzey Kıbrıs'ta sandıktan sol çıktı! Ankara ile ilişkiler nasıl değişecek? | Lefkoşa'dan #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/PrQ97MJ4qUU/mqdefault.jpg?v=6b1683fe"
-    },
-    {
-      "id": "esik-100000-bi-RBg5DSnk",
-      "tur": "esik",
-      "metin": "Cüneyt Özdemir kanalının “BIÇAK KEMİĞE DAYANDI! EKONOMİDE YENİ BİR HİKÂYEYE İHTİYACIMIZ VAR. CÜNEYT ÖZDEMİR ÖNERİ İLE GELİYOR.” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "bi-RBg5DSnk",
-      "baslik": "BIÇAK KEMİĞE DAYANDI! EKONOMİDE YENİ BİR HİKÂYEYE İHTİYACIMIZ VAR. CÜNEYT ÖZDEMİR ÖNERİ İLE GELİYOR.",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/bi-RBg5DSnk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-l5eFe_TDado",
-      "tur": "esik",
-      "metin": "Galatasaray kanalının “🔴 Kulüp Doktorumuz Yener İnce'den açıklamalar” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "l5eFe_TDado",
-      "baslik": "🔴 Kulüp Doktorumuz Yener İnce'den açıklamalar",
-      "kanal": "Galatasaray",
-      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
-      "resim": "https://i.ytimg.com/vi/l5eFe_TDado/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-N8XW9zeFggo",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Ahmet kaçırıldı 😊 #hayrettin #kaos #kaosshow” videosu 16 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "N8XW9zeFggo",
-      "baslik": "Ahmet kaçırıldı 😊 #hayrettin #kaos #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/N8XW9zeFggo/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-cYCJfBHTbao",
-      "tur": "esik",
-      "metin": "Ferited kanalının “Anomali Kontrolü” videosu 22 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "cYCJfBHTbao",
-      "baslik": "Anomali Kontrolü",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/cYCJfBHTbao/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-56tiSrAyArA",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 HARİTASINDAN ÇIKMAYI BAŞARDIM - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "56tiSrAyArA",
-      "baslik": "GTA 6 HARİTASINDAN ÇIKMAYI BAŞARDIM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/56tiSrAyArA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-8KbPjZADwMA",
-      "tur": "esik",
-      "metin": "VURAL kanalının “TÜKÜREREK GÜNEŞİ SÖNDÜRMEK?! EKİPLE GÜNEŞİ SÖNDÜRÜYORUZ! Put Out The Sun” videosu 21 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T14:19:15.894Z",
-      "videoId": "8KbPjZADwMA",
-      "baslik": "TÜKÜREREK GÜNEŞİ SÖNDÜRMEK?! EKİPLE GÜNEŞİ SÖNDÜRÜYORUZ! Put Out The Sun",
-      "kanal": "VURAL",
-      "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
-      "resim": "https://i.ytimg.com/vi/8KbPjZADwMA/mqdefault.jpg"
     }
   ]
 }
