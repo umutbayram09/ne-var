@@ -1,6 +1,138 @@
 {
-  "guncelleme": "2026-12-09T07:06:35.643Z",
+  "guncelleme": "2026-12-09T09:30:55.091Z",
   "olaylar": [
+    {
+      "id": "canli--uRmlPCHYQI",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Milyonların Gözü Ankara'da! Asgari Ücrette 45.960 TL Talebi ve Masadaki Rakamlar”",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "-uRmlPCHYQI",
+      "baslik": "#CANLI - Milyonların Gözü Ankara'da! Asgari Ücrette 45.960 TL Talebi ve Masadaki Rakamlar",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/-uRmlPCHYQI/mqdefault.jpg?v=6b19158e"
+    },
+    {
+      "id": "canli-96yh8bBb764",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Bekir Bozdağ Son Yolculuğuna Uğurlanıyor I CANLI HABER”",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "96yh8bBb764",
+      "baslik": "Bekir Bozdağ Son Yolculuğuna Uğurlanıyor I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/96yh8bBb764/mqdefault.jpg?v=6b190954"
+    },
+    {
+      "id": "canli-ryEfIr2hoIc",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Bekir Bozdağ Son Yolculuğuna Uğurlanıyor! 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle”",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "ryEfIr2hoIc",
+      "baslik": "Bekir Bozdağ Son Yolculuğuna Uğurlanıyor! 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/ryEfIr2hoIc/mqdefault.jpg?v=6b1908a2"
+    },
+    {
+      "id": "canli-YgBWvtv9Fts",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Asgari Ücret Komisyonu Toplandı! Yeni Asgari Ücret Ne Kadar Olacak? 🔴 #Canlı Yayın - Canlı TV İzle”",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "YgBWvtv9Fts",
+      "baslik": "Asgari Ücret Komisyonu Toplandı! Yeni Asgari Ücret Ne Kadar Olacak? 🔴 #Canlı Yayın - Canlı TV İzle",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/YgBWvtv9Fts/mqdefault.jpg?v=6b1904d9"
+    },
+    {
+      "id": "canli--Pdl_HjRhNk",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “A Haber Canlı TV | Son Dakika! 🔴 #Haberler - Gündemde Neler Oluyor? | #Canlı Haber İzle”",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "-Pdl_HjRhNk",
+      "baslik": "A Haber Canlı TV | Son Dakika! 🔴 #Haberler - Gündemde Neler Oluyor? | #Canlı Haber İzle",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/-Pdl_HjRhNk/mqdefault.jpg?v=6b1902a7"
+    },
+    {
+      "id": "canli-uTcLIDe7Lwk",
+      "tur": "canli",
+      "metin": "Cüneyt Özdemir canlı yayına başladı: “KIŞ KABUSU! DOĞAL GAZ UCUZ AMA FATURA CAN YAKIYOR, SINIRI GEÇEN NASIL ÇARPILIYOR?”",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "uTcLIDe7Lwk",
+      "baslik": "KIŞ KABUSU! DOĞAL GAZ UCUZ AMA FATURA CAN YAKIYOR, SINIRI GEÇEN NASIL ÇARPILIYOR?",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/uTcLIDe7Lwk/mqdefault.jpg?v=6b190ff0"
+    },
+    {
+      "id": "esik-100000-ONRgo_mD318",
+      "tur": "esik",
+      "metin": "Socrates Dergi kanalının “AEK 3-3 Galatasaray, Maç Sonu Kaos, Barış Alper, Buruk'un Açıklamaları | Şampiyonlar Lokali #14” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "ONRgo_mD318",
+      "baslik": "AEK 3-3 Galatasaray, Maç Sonu Kaos, Barış Alper, Buruk'un Açıklamaları | Şampiyonlar Lokali #14",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/ONRgo_mD318/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-U7L46h7PLgY",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 09.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 12 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "U7L46h7PLgY",
+      "baslik": "MasterChef Türkiye 09.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/U7L46h7PLgY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-dClaIqZSHh8",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Anlamadım 😊 #hayrettin #kaos #kaosshow” videosu 18 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "dClaIqZSHh8",
+      "baslik": "Anlamadım 😊 #hayrettin #kaos #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/dClaIqZSHh8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-ELGlMUEZsd8",
+      "tur": "esik",
+      "metin": "Ferited kanalının “0 Yaşından 100 Yaşına: Hayat Simülatörü (Minecraft)” videosu 18 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "ELGlMUEZsd8",
+      "baslik": "0 Yaşından 100 Yaşına: Hayat Simülatörü (Minecraft)",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/ELGlMUEZsd8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-H2JWZZk4fyc",
+      "tur": "esik",
+      "metin": "mabelmatiz kanalının “‘’Dağlanıyo’ gibi gençliğim, aç şu kapıyı❤️‍🔥’’” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "H2JWZZk4fyc",
+      "baslik": "‘’Dağlanıyo’ gibi gençliğim, aç şu kapıyı❤️‍🔥’’",
+      "kanal": "mabelmatiz",
+      "kanalId": "UCFWOCsO264XTkBYc3UCvnMA",
+      "resim": "https://i.ytimg.com/vi/H2JWZZk4fyc/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-o2R2GN9-pLg",
+      "tur": "esik",
+      "metin": "doguqn STUDIOS kanalının “Avengers Doomsday Yeni Sahneler Ve Tanıtım Fragmanları İnceleme! THOR VS FANTASTİK DÖRTLÜ” videosu 18 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-09T09:30:55.091Z",
+      "videoId": "o2R2GN9-pLg",
+      "baslik": "Avengers Doomsday Yeni Sahneler Ve Tanıtım Fragmanları İnceleme! THOR VS FANTASTİK DÖRTLÜ",
+      "kanal": "doguqn STUDIOS",
+      "kanalId": "UCjKSkUQFZYnhYxXIGDHJxyA",
+      "resim": "https://i.ytimg.com/vi/o2R2GN9-pLg/mqdefault.jpg"
+    },
     {
       "id": "plan-uTcLIDe7Lwk",
       "tur": "plan",
@@ -2233,105 +2365,6 @@
       "kanal": "Ferited",
       "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
       "resim": "https://i.ytimg.com/vi/eF1fPNgt_W8/mqdefault.jpg"
-    },
-    {
-      "id": "canli-bi-RBg5DSnk",
-      "tur": "canli",
-      "metin": "Cüneyt Özdemir canlı yayına başladı: “BIÇAK KEMİĞE DAYANDI! EKONOMİDE YENİ BİR HİKÂYEYE İHTİYACIMIZ VAR. CÜNEYT ÖZDEMİR ÖNERİ İLE GELİYOR.”",
-      "tarih": "2026-12-07T09:03:02.634Z",
-      "videoId": "bi-RBg5DSnk",
-      "baslik": "BIÇAK KEMİĞE DAYANDI! EKONOMİDE YENİ BİR HİKÂYEYE İHTİYACIMIZ VAR. CÜNEYT ÖZDEMİR ÖNERİ İLE GELİYOR.",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/bi-RBg5DSnk/mqdefault.jpg?v=6b167219"
-    },
-    {
-      "id": "canli-j3EAxEFR7YA",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de bütçe mesaisi: 2027 bütçesi için 14 günlük maraton başlıyor #CANLI”",
-      "tarih": "2026-12-07T09:03:02.634Z",
-      "videoId": "j3EAxEFR7YA",
-      "baslik": "TBMM'de bütçe mesaisi: 2027 bütçesi için 14 günlük maraton başlıyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/j3EAxEFR7YA/mqdefault.jpg?v=6b16587b"
-    },
-    {
-      "id": "esik-100000-AibcTP3j6us",
-      "tur": "esik",
-      "metin": "Trabzonspor kanalının “#RUTİN, 3 golle aldığımız 3 puan ile devam ediyor 3️⃣” videosu 15 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T09:03:02.634Z",
-      "videoId": "AibcTP3j6us",
-      "baslik": "#RUTİN, 3 golle aldığımız 3 puan ile devam ediyor 3️⃣",
-      "kanal": "Trabzonspor",
-      "kanalId": "UCnZoe1ncVK7ApLBPfpZ_LEA",
-      "resim": "https://i.ytimg.com/vi/AibcTP3j6us/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-OfXgzOi-I_A",
-      "tur": "esik",
-      "metin": "Anlatan Adamlar kanalının “ARABANIZI MAHVETMENİN EN KOLAY YOLU | Amortisör Okulu” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T09:03:02.634Z",
-      "videoId": "OfXgzOi-I_A",
-      "baslik": "ARABANIZI MAHVETMENİN EN KOLAY YOLU | Amortisör Okulu",
-      "kanal": "Anlatan Adamlar",
-      "kanalId": "UCJ1XD2rEfmifXyOQflpZZgw",
-      "resim": "https://i.ytimg.com/vi/OfXgzOi-I_A/mqdefault.jpg"
-    },
-    {
-      "id": "plan-j3EAxEFR7YA",
-      "tur": "plan",
-      "metin": "Medyascope TV, Pazartesi 11:00 için canlı yayın planladı: “TBMM'de bütçe mesaisi: 2027 bütçesi için 14 günlük maraton başlıyor #CANLI”",
-      "tarih": "2026-12-07T07:22:48.635Z",
-      "videoId": "j3EAxEFR7YA",
-      "baslik": "TBMM'de bütçe mesaisi: 2027 bütçesi için 14 günlük maraton başlıyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/j3EAxEFR7YA/mqdefault.jpg?v=6b16587b"
-    },
-    {
-      "id": "esik-100000-ZFaQpypln6g",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 06.12.2026 @masterchefturkiye​” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T07:22:48.635Z",
-      "videoId": "ZFaQpypln6g",
-      "baslik": "MasterChef Türkiye | 06.12.2026 @masterchefturkiye​",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/ZFaQpypln6g/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-JqoraTJgF5A",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 07.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T07:22:48.635Z",
-      "videoId": "JqoraTJgF5A",
-      "baslik": "MasterChef Türkiye 07.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/JqoraTJgF5A/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-NOnkFxJdYcQ",
-      "tur": "esik",
-      "metin": "Cüneyt Özdemir kanalının “Cüneyt Özdemir ile Dilber Ay’ın stüdyoyu güldüren diyaloğu.” videosu 15 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T07:22:48.635Z",
-      "videoId": "NOnkFxJdYcQ",
-      "baslik": "Cüneyt Özdemir ile Dilber Ay’ın stüdyoyu güldüren diyaloğu.",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/NOnkFxJdYcQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-h3QiW21dUhQ",
-      "tur": "esik",
-      "metin": "Doğukan Adal [Tvo] kanalının “Başımın Belası Geri Döndü! - Minecraft Fast Fredbear” videosu 16 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-07T07:22:48.635Z",
-      "videoId": "h3QiW21dUhQ",
-      "baslik": "Başımın Belası Geri Döndü! - Minecraft Fast Fredbear",
-      "kanal": "Doğukan Adal [Tvo]",
-      "kanalId": "UCxIG4ujCM9eW7E5qRyGXCjw",
-      "resim": "https://i.ytimg.com/vi/h3QiW21dUhQ/mqdefault.jpg"
     }
   ]
 }
