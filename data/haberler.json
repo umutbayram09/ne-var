@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-09T03:12:49.147Z",
+  "guncelleme": "2026-12-09T05:04:21.725Z",
   "haberler": [
     {
-      "baslik": "Süper Lig'de 14. haftanın VAR kayıtları açıklandı: 'Açıkça engellemiş!'",
-      "link": "https://www.hurriyet.com.tr/sporarena/super-ligde-14-haftanin-var-kayitlari-aciklandi-acikca-engellemis-43406983",
-      "kaynak": "Hürriyet",
+      "baslik": "İngiltere'de 16 yaş sınırı geliyor",
+      "link": "https://www.sabah.com.tr/yasam/ingilterede-16-yas-siniri-geliyor-7718244",
+      "kaynak": "Sabah",
       "konu": "Gündem",
-      "tarih": "2026-12-08T18:05:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1846455b4c3821c6ce7e4f.jpg",
-      "ozet": "Trendyol Süper Lig'de14. haftanın VAR kayıtları yayınlandı. Türkiye Futbol Federasyonu Merkez Hakem Kurulu, kayıtları YouTube üzerinden yayına verdi.",
+      "tarih": "2026-12-08T19:29:50.000Z",
+      "resim": "https://iasbh.tmgrup.com.tr/f990dc/1200/675/0/0/495/279?u=https://isbh.tmgrup.com.tr/sbh/2026/12/08/ingilterede-16-yas-siniri-geliyor-1796758169417.jpeg",
+      "ozet": "İngiltere'de 16 yaş altındaki çocuklar için getirilen sosyal medya yasağı 26 Mayıs 2027'de yürürlüğe girecek. Yasak, YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads ve Twitch'in yanı... Devamı için tık",
       "eslesen": "youtube"
     },
     {
@@ -105,7 +105,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "NTV",
@@ -120,15 +120,15 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 80,
-      "adet": 1
+      "okunan": 79,
+      "adet": 0
     },
     {
       "kaynak": "Habertürk",
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 99,
+      "okunan": 100,
       "adet": 1
     },
     {
