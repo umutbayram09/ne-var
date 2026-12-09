@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-09T06:44:14.428Z",
+  "guncelleme": "2026-12-09T09:06:55.994Z",
   "haberler": [
+    {
+      "baslik": "Vevo kapanıyor: 17 yıllık klip devri bitiyor",
+      "link": "https://shiftdelete.net/vevo-kapaniyor-youtube-muzik-klipleri",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-09T08:32:03.000Z",
+      "resim": "https://shiftdelete.net/static/img/content/26-12/09/vevo.webp",
+      "ozet": "Büyük plak şirketlerinin müzik kliplerini YouTube'a taşıyan Vevo, faaliyetlerini 2027'nin ilk çeyreğinde sona erdiriyor. Sanatçıların kliplerinin akıbeti de netleşti.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube'un deepfake tespit aracı herkese açıldı",
       "link": "https://shiftdelete.net/youtube-deepfake-tespit-araci-herkese-acildi",
@@ -9,26 +19,6 @@
       "tarih": "2026-12-09T05:18:25.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/09/youtube-likeness-detection-yuz-eslesmesi-kapak-0912.jpg",
       "ozet": "YouTube'un yapay zekayla kopyalanan yüzleri bulan likeness detection aracı artık mobil uygulamada. Özellik, kanalı olmayanlar dahil oturum açmış tüm kullanıcılara açık.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "İngiltere'de 16 yaş sınırı geliyor",
-      "link": "https://www.sabah.com.tr/yasam/ingilterede-16-yas-siniri-geliyor-7718244",
-      "kaynak": "Sabah",
-      "konu": "Gündem",
-      "tarih": "2026-12-08T19:29:50.000Z",
-      "resim": "https://iasbh.tmgrup.com.tr/f990dc/1200/675/0/0/495/279?u=https://isbh.tmgrup.com.tr/sbh/2026/12/08/ingilterede-16-yas-siniri-geliyor-1796758169417.jpeg",
-      "ozet": "İngiltere'de 16 yaş altındaki çocuklar için getirilen sosyal medya yasağı 26 Mayıs 2027'de yürürlüğe girecek. Yasak, YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads ve Twitch'in yanı... Devamı için tık",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "14. haftanın VAR kayıtları açıklandı!",
-      "link": "https://www.haberturk.com/spor/super-lig-de-14-haftanin-var-kayitlari-aciklandi-3933357",
-      "kaynak": "Habertürk",
-      "konu": "Gündem",
-      "tarih": "2026-12-08T17:11:44.000Z",
-      "resim": "https://im.haberturk.com/l/2026/12/08/ver1796749897/3933357/jpg/1920x1080",
-      "ozet": "Trendyol Süper Lig'de 14. haftanın VAR kayıtlarını TFF'nin YouTube kanalında yayınlandı.",
       "eslesen": "youtube"
     },
     {
@@ -50,26 +40,6 @@
       "resim": "",
       "ozet": "WoW: Forever oynayanlar, artık oyunda olmadığını sandıkları yetenekleri yeniden buldu. Bir YouTuber, Blizzard'ın gözünden kaçan bu ayrıntıyı ortaya çıkardı.",
       "eslesen": "youtuber"
-    },
-    {
-      "baslik": "YouTube Reklamları Artık Sadece Google’dan Satılmayabilir (Yahoo ve Dev Şirketler Masada!)",
-      "link": "https://www.webtekno.com/youtube-reklam-satisi-dis-firmalar-h230101.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-07T13:35:41.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/700252/700252-640xauto.jpg",
-      "ozet": "On yılı aşkın süredir YouTube reklamlarını yalnızca kendi sistemi üzerinden satan Google, bu kuralı esnetebilir. İddialara göre şirket, reklam gelirlerindeki yavaşlama ve tekelcilik baskısı nedeniyle YouTube reklam satış",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak",
-      "link": "https://webrazzi.com/2026/12/07/youtube-tamamen-yapay-zeka-ile-uretilen-muzikleri-abonelik-odemelerinin-disinda-birakacak/",
-      "kaynak": "Webrazzi",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-07T11:30:00.000Z",
-      "resim": "https://cdn.webrazzi.com/uploads/2024/07/youtube-music-425.png",
-      "ozet": "YouTube, tamamen yapay zeka ile üretilen müzik parçalarını abonelik gelirlerinden yapılan ödemelerin dışında bırakacak. Şirket, Küresel Kayıtlı Müzik İş Geliştirme Başkanı Waleed Diab imzalı blog yazı...",
-      "eslesen": "youtube"
     },
     {
       "baslik": "57. yaş kutlaması",
@@ -115,7 +85,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "NTV",
@@ -139,7 +109,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sözcü",
@@ -195,7 +165,7 @@
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "ShiftDelete.Net",
@@ -203,7 +173,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 3
     },
     {
       "kaynak": "Webrazzi",
@@ -211,7 +181,7 @@
       "url": "https://webrazzi.com/feed",
       "durum": "OK",
       "okunan": 20,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Merlin'in Kazanı",
