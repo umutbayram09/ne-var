@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-10T02:56:02.793Z",
+  "guncelleme": "2026-12-10T04:50:14.835Z",
   "haberler": [
+    {
+      "baslik": "Danla Bilic’i ölümle tehdit eski sevgilisine 1 yıl hapis cezası",
+      "link": "https://www.hurriyet.com.tr/kelebek/hayat/danla-bilici-olumle-tehdit-eski-sevgilisine-1-yil-hapis-cezasi-43408533",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-10T04:43:02.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1a2d989a08a601f67d0e49.jpg",
+      "ozet": "Sosyal medya fenomeni Danla Bilic’i ölümle tehdit ettiği iddiasıyla yargılanan eski sevgilisi Berk Çetin hapis cezasına çarptırıldı.",
+      "eslesen": "sosyal medya fenomeni"
+    },
     {
       "baslik": "Muhalefete sansür dörtnala...",
       "link": "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/muhalefete-sansur-dortnala-2563567",
@@ -217,7 +227,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 98,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
