@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-10T11:13:08.373Z",
+  "guncelleme": "2026-12-10T13:10:10.052Z",
   "haberler": [
+    {
+      "baslik": "Onlar TV kararı: YouTube ne yapıyor, VPN işe yarar mı?",
+      "link": "https://www.dw.com/tr/onlar-tv-kararı-youtube-ne-yapıyor-vpn-işe-yarar-mı/a-80190196?maca=tur-rss-tur-all-1495-rdf",
+      "kaynak": "DW Türkçe",
+      "konu": "Dünya",
+      "tarih": "2026-12-10T12:21:00.000Z",
+      "resim": "",
+      "ozet": "Onlar TV'nin YouTube ve X hesapları hakkında erişim engeli kararı verildi. Karar kime bildiriliyor? YouTube kararı uygulamazsa ne olur? VPN ne zaman işe yarar?",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Pınar Altuğ’dan ‘reklam evliliği’ yorumlarına yanıt: ‘PR için yirmi sene aynı evde yaşanır mı?’",
       "link": "https://www.cumhuriyet.com.tr/magazin/pinar-altug-dan-reklam-evliligi-yorumlarina-yanit-pr-icin-yirmi-sene-ayni-evde-yasanir-mi-2563702",
@@ -121,7 +131,7 @@
       "url": "https://rss.dw.com/rdf/rss-tur-all",
       "durum": "OK",
       "okunan": 15,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Bloomberg HT",
@@ -176,7 +186,7 @@
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
-      "okunan": 99,
+      "okunan": 100,
       "adet": 1
     },
     {
