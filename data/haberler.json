@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-10T00:41:15.957Z",
+  "guncelleme": "2026-12-10T02:56:02.793Z",
   "haberler": [
+    {
+      "baslik": "Muhalefete sansür dörtnala...",
+      "link": "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/muhalefete-sansur-dortnala-2563567",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-10T01:00:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/yazarlar/sabit/yazar70_cover.jpeg",
+      "ozet": "Arkadaşlarımızın oluşturduğu OnlarTV YouTube kanalına yayın yasağı getirildi. Onlar TV’nin “halkı yanıltıcı bilgiyi alenen yayma” diye herkesi ve her şeyi kapsayan bir genel suç icat ettiler ya, bu “suçtan” üstelik soruş",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Kısmetse Olur yeni sezon ne zaman başlayacak? Kısmetse Olur nereden izlenir?",
       "link": "https://www.cumhuriyet.com.tr/tv-rehberi/kismetse-olur-yeni-sezon-ne-zaman-baslayacak-kismetse-olur-nereden-izlenir-2563588",
@@ -135,7 +145,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "BBC Türkçe",
