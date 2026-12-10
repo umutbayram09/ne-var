@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-10T13:10:10.052Z",
+  "guncelleme": "2026-12-10T14:59:13.453Z",
   "haberler": [
+    {
+      "baslik": "Claude'un yazdığı Winamp klonu Spotify çalıyor",
+      "link": "https://shiftdelete.net/claude-code-winamp-klonu-soranix-spotify",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-10T14:21:04.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/10/soranix-winamp-klonu-spotify-modu-kapak-1012.jpg",
+      "ozet": "Claude Code ile geliştirilen Soranix, Winamp'ın klasik görünümünü Spotify, YouTube Music ve SoundCloud desteğiyle birleştiriyor. Açık kaynaklı uygulama Windows'ta ücretsiz.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Onlar TV kararı: YouTube ne yapıyor, VPN işe yarar mı?",
       "link": "https://www.dw.com/tr/onlar-tv-kararı-youtube-ne-yapıyor-vpn-işe-yarar-mı/a-80190196?maca=tur-rss-tur-all-1495-rdf",
@@ -9,26 +19,6 @@
       "tarih": "2026-12-10T12:21:00.000Z",
       "resim": "",
       "ozet": "Onlar TV'nin YouTube ve X hesapları hakkında erişim engeli kararı verildi. Karar kime bildiriliyor? YouTube kararı uygulamazsa ne olur? VPN ne zaman işe yarar?",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Pınar Altuğ’dan ‘reklam evliliği’ yorumlarına yanıt: ‘PR için yirmi sene aynı evde yaşanır mı?’",
-      "link": "https://www.cumhuriyet.com.tr/magazin/pinar-altug-dan-reklam-evliligi-yorumlarina-yanit-pr-icin-yirmi-sene-ayni-evde-yasanir-mi-2563702",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-10T09:49:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/bb3cff26-14e3-467e-9033-f10a4185c6a4.jpg",
-      "ozet": "Oyuncu ve sunucu Pınar Altuğ, katıldığı YouTube programında eşi Yağmur Atacan ile evliliklerine yönelik “reklam” yorumlarına tepki göstererek, “PR için insan yirmi sene aynı evde yaşar mı?” dedi. Altuğ, YouTube içerikler",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Mabel Matiz’in 'Umrumdışı' şarkısına savcılık soruşturması",
-      "link": "https://www.cumhuriyet.com.tr/magazin/mabel-matiz-in-umrumdisi-sarkisina-savcilik-sorusturmasi-2563699",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-10T09:36:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/3c4f63c1-710a-4d0b-86ae-adac4c2a2594.jpg",
-      "ozet": "Mabel Matiz’in YouTube’da 86 milyon görüntülenmeye ulaşan “Umrumdışı” şarkısına ilişkin telif tartışması savcılığa taşındı. Şarkının altyapısının kendisine ait olduğunu öne süren aranjör Bahti Sutekin’in suç duyurusu üze",
       "eslesen": "youtube"
     },
     {
@@ -90,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 77,
+      "okunan": 74,
       "adet": 2
     },
     {
@@ -115,7 +105,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 0
     },
     {
       "kaynak": "BBC Türkçe",
@@ -163,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
