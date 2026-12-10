@@ -1,6 +1,105 @@
 {
-  "guncelleme": "2026-12-10T09:01:26.101Z",
+  "guncelleme": "2026-12-10T11:05:49.710Z",
   "olaylar": [
+    {
+      "id": "canli-SXEJnSb0ll0",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Yılın son faiz kararı birazdan açıklanacak!”",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "SXEJnSb0ll0",
+      "baslik": "#CANLI - Yılın son faiz kararı birazdan açıklanacak!",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/SXEJnSb0ll0/mqdefault.jpg?v=6"
+    },
+    {
+      "id": "canli-hrjHTnGysGQ",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Merkez Bankası'nın FAİZ Kararı Ne Olacak? 🔴 Canlı TV | Son Dakika!  #Haberler | A Haber”",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "hrjHTnGysGQ",
+      "baslik": "Merkez Bankası'nın FAİZ Kararı Ne Olacak? 🔴 Canlı TV | Son Dakika!  #Haberler | A Haber",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/hrjHTnGysGQ/mqdefault.jpg?v=6b1a8563"
+    },
+    {
+      "id": "plan-r0F-7sA77sk",
+      "tur": "plan",
+      "metin": "Nevşin Mengü, Perşembe 15:00 için canlı yayın planladı: “114 Bin İş Yeri Kapandı. Asgari Ücret Kurtarır mı? | Bugün Ne Oldu? | Nevşin Mengü”",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "r0F-7sA77sk",
+      "baslik": "114 Bin İş Yeri Kapandı. Asgari Ücret Kurtarır mı? | Bugün Ne Oldu? | Nevşin Mengü",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/r0F-7sA77sk/mqdefault.jpg?v=6b1a8138"
+    },
+    {
+      "id": "canli-_LUWwMxsJhU",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Dünyayı Bekleyen Yeni Rekor: 2027 En Sıcak Yıl Olabilir  | CANLI HABER”",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "_LUWwMxsJhU",
+      "baslik": "Dünyayı Bekleyen Yeni Rekor: 2027 En Sıcak Yıl Olabilir  | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/_LUWwMxsJhU/mqdefault.jpg?v=6b1a6e93"
+    },
+    {
+      "id": "canli-0Lnd7AM2YKg",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Günlerdir Aranan Firari Katil! Rize'de Alarm... | CANLI HABER”",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "0Lnd7AM2YKg",
+      "baslik": "Günlerdir Aranan Firari Katil! Rize'de Alarm... | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/0Lnd7AM2YKg/mqdefault.jpg?v=6b1a6e16"
+    },
+    {
+      "id": "esik-500000-Hr0EbK1cUF4",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Yasemin Ergene: Psikoloğa Gitmek Bana Göre Değil I Enis Arıkan İle Boş Ders” videosu 17 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "Hr0EbK1cUF4",
+      "baslik": "Yasemin Ergene: Psikoloğa Gitmek Bana Göre Değil I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/Hr0EbK1cUF4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-aNZ83VTPCZk",
+      "tur": "esik",
+      "metin": "Perma Band kanalının “Permaverse on shuffle. 🎧🔀” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "aNZ83VTPCZk",
+      "baslik": "Permaverse on shuffle. 🎧🔀",
+      "kanal": "Perma Band",
+      "kanalId": "UC6JpmqL03yw4AKLQL2RSiIw",
+      "resim": "https://i.ytimg.com/vi/aNZ83VTPCZk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-wxlYe5z6JwM",
+      "tur": "esik",
+      "metin": "Gürol Çalışkan kanalının “KAYIP ARKADAŞIMI BULDUM - Minecraft” videosu 19 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "wxlYe5z6JwM",
+      "baslik": "KAYIP ARKADAŞIMI BULDUM - Minecraft",
+      "kanal": "Gürol Çalışkan",
+      "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
+      "resim": "https://i.ytimg.com/vi/wxlYe5z6JwM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-5DKJK6Ts5oE",
+      "tur": "esik",
+      "metin": "Kibariye kanalının “Kibariye - Sev Yeter (Gassal 4. Sezon Soundtrack)” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T11:05:49.710Z",
+      "videoId": "5DKJK6Ts5oE",
+      "baslik": "Kibariye - Sev Yeter (Gassal 4. Sezon Soundtrack)",
+      "kanal": "Kibariye",
+      "kanalId": "UC1F17LKl2wlzXIwbr3jYbWQ",
+      "resim": "https://i.ytimg.com/vi/5DKJK6Ts5oE/mqdefault.jpg"
+    },
     {
       "id": "canli-VfhYKxykN-E",
       "tur": "canli",
@@ -2277,83 +2376,6 @@
       "kanal": "Beşiktaş JK",
       "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
       "resim": "https://i.ytimg.com/vi/P6IjGwMhSK0/mqdefault.jpg?v=6b16e9b5"
-    },
-    {
-      "id": "plan-UXfrT3UYFpE",
-      "tur": "plan",
-      "metin": "Nevşin Mengü, Salı 15:00 için canlı yayın planladı: “Bütçede Fon Var mı? Milletvekilleri Ne Dedi, Ne Demedi? | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-12-08T10:48:35.482Z",
-      "videoId": "UXfrT3UYFpE",
-      "baslik": "Bütçede Fon Var mı? Milletvekilleri Ne Dedi, Ne Demedi? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/UXfrT3UYFpE/mqdefault.jpg?v=6b17db25"
-    },
-    {
-      "id": "esik-100000-RAthTRKQtT8",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “Kelechi Iheanacho, Oturduğu Yerden Golü Atıyor! 😅 #shorts #bursaspor” videosu 15 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-08T10:48:35.482Z",
-      "videoId": "RAthTRKQtT8",
-      "baslik": "Kelechi Iheanacho, Oturduğu Yerden Golü Atıyor! 😅 #shorts #bursaspor",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/RAthTRKQtT8/mqdefault.jpg"
-    },
-    {
-      "id": "zirve-VxQxxd9LehE",
-      "tur": "zirve",
-      "metin": "“Yıkıldığım Doğru Gerisi Mübalağa” trendlerin zirvesine yerleşti. Still 24 - Topic kanalının videosu 4. sıradan 1. sıraya çıktı.",
-      "tarih": "2026-12-08T09:42:31.988Z",
-      "videoId": "VxQxxd9LehE",
-      "baslik": "Yıkıldığım Doğru Gerisi Mübalağa",
-      "kanal": "Still 24 - Topic",
-      "kanalId": "UCtgRhanjmI-3qHfhePYhqlA",
-      "resim": "https://i.ytimg.com/vi/VxQxxd9LehE/mqdefault.jpg"
-    },
-    {
-      "id": "canli-Qsl0mlcPH5w",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Altın İçin Sınav Haftası Mı? | CANLI HABER”",
-      "tarih": "2026-12-08T09:42:31.988Z",
-      "videoId": "Qsl0mlcPH5w",
-      "baslik": "Altın İçin Sınav Haftası Mı? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/Qsl0mlcPH5w/mqdefault.jpg?v=6b17cc35"
-    },
-    {
-      "id": "canli-0TUo0glYXU4",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨Sarıgül Soruşturmasında Özgür Özel'e Fezleke! | CANLI HABER”",
-      "tarih": "2026-12-08T09:42:31.988Z",
-      "videoId": "0TUo0glYXU4",
-      "baslik": "SON DAKİKA🚨Sarıgül Soruşturmasında Özgür Özel'e Fezleke! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/0TUo0glYXU4/mqdefault.jpg?v=6b17ca74"
-    },
-    {
-      "id": "canli-TBerTvlqVWc",
-      "tur": "canli",
-      "metin": "Cüneyt Özdemir canlı yayına başladı: “DÜNYADA CUMHURBAŞKANLIĞI SEÇİMİ İÇİN ÜNİVERSİTE DİPLOMASI İSTEYEN KAÇ ÜLKE VAR DERSİNİZ?”",
-      "tarih": "2026-12-08T09:42:31.988Z",
-      "videoId": "TBerTvlqVWc",
-      "baslik": "DÜNYADA CUMHURBAŞKANLIĞI SEÇİMİ İÇİN ÜNİVERSİTE DİPLOMASI İSTEYEN KAÇ ÜLKE VAR DERSİNİZ?",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/TBerTvlqVWc/mqdefault.jpg?v=6b17c954"
-    },
-    {
-      "id": "esik-100000--SqtC64lAWE",
-      "tur": "esik",
-      "metin": "Rehber Matematik kanalının “Daha 17 Bu Yıl Neden Bu Kadar Ağır?” videosu 20 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-08T09:42:31.988Z",
-      "videoId": "-SqtC64lAWE",
-      "baslik": "Daha 17 Bu Yıl Neden Bu Kadar Ağır?",
-      "kanal": "Rehber Matematik",
-      "kanalId": "UCzxj9SKkLuDhdxSDXxcmwqQ",
-      "resim": "https://i.ytimg.com/vi/-SqtC64lAWE/mqdefault.jpg"
     }
   ]
 }
