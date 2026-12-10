@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-10T06:49:12.184Z",
+  "guncelleme": "2026-12-10T09:13:19.641Z",
   "haberler": [
     {
-      "baslik": "Danla Bilic’i ölümle tehdit eski sevgilisine 1 yıl hapis cezası",
+      "baslik": "Danla Bilic’i ölümle tehdit... Eski sevgilisine 1 yıl hapis cezası",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/danla-bilici-olumle-tehdit-eski-sevgilisine-1-yil-hapis-cezasi-43408533",
       "kaynak": "Hürriyet",
       "konu": "Gündem",
@@ -17,18 +17,8 @@
       "kaynak": "Cumhuriyet",
       "konu": "Gündem",
       "tarih": "2026-12-10T01:00:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/yazarlar/sabit/yazar70_cover.jpeg",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/6719867d-feff-4a4c-a1f9-d3a322d19056.jpg",
       "ozet": "Arkadaşlarımızın oluşturduğu OnlarTV YouTube kanalına yayın yasağı getirildi. Onlar TV’nin “halkı yanıltıcı bilgiyi alenen yayma” diye herkesi ve her şeyi kapsayan bir genel suç icat ettiler ya, bu “suçtan” üstelik soruş",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Kısmetse Olur yeni sezon ne zaman başlayacak? Kısmetse Olur nereden izlenir?",
-      "link": "https://www.cumhuriyet.com.tr/tv-rehberi/kismetse-olur-yeni-sezon-ne-zaman-baslayacak-kismetse-olur-nereden-izlenir-2563588",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-09T20:15:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/4fca1fd5-b90f-40e4-8ae9-5082b5ce7f25.jpg",
-      "ozet": "Bir döneme damga vuran Kısmetse Olur: Aşkın Gücü, yeni sezonuyla yeniden izleyicilerin gündeminde. Yarışmanın yeni sezonunun ne zaman başlayacağı, hangi platformda yayınlanacağı ve YouTube üzerinden izlenip izlenemeyeceğ",
       "eslesen": "youtube"
     },
     {
@@ -59,16 +49,6 @@
       "tarih": "2026-12-09T11:55:00.000Z",
       "resim": "https://shiftdelete.net/static/img/content/26-12/09/img_1720.jpeg",
       "ozet": "ShiftDelete.Net'in hediyeli canlı bilgi yarışması bu akşam saat 20.00'de YouTube'da. Hakkı Alkan'ın sunacağı yarışmada akıllı telefonlardan yapay zekaya uzanan teknoloji soruları sizi bekliyor.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Vevo kapanıyor: 17 yıllık klip devri bitiyor",
-      "link": "https://shiftdelete.net/vevo-kapaniyor-youtube-muzik-klipleri",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-09T08:32:03.000Z",
-      "resim": "https://shiftdelete.net/static/img/content/26-12/09/vevo.webp",
-      "ozet": "Büyük plak şirketlerinin müzik kliplerini YouTube'a taşıyan Vevo, faaliyetlerini 2027'nin ilk çeyreğinde sona erdiriyor. Sanatçıların kliplerinin akıbeti de netleşti.",
       "eslesen": "youtube"
     }
   ],
@@ -110,8 +90,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 73,
-      "adet": 1
+      "okunan": 77,
+      "adet": 2
     },
     {
       "kaynak": "Habertürk",
@@ -135,7 +115,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "BBC Türkçe",
@@ -183,7 +163,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
@@ -206,7 +186,7 @@
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
-      "okunan": 98,
+      "okunan": 99,
       "adet": 1
     },
     {
