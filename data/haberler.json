@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T14:59:13.453Z",
+  "guncelleme": "2026-12-10T16:41:34.941Z",
   "haberler": [
     {
       "baslik": "Claude'un yazdığı Winamp klonu Spotify çalıyor",
@@ -30,16 +30,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1a2d989a08a601f67d0e49.jpg",
       "ozet": "Sosyal medya fenomeni Danla Bilic’i ölümle tehdit ettiği iddiasıyla yargılanan eski sevgilisi Berk Çetin hapis cezasına çarptırıldı.",
       "eslesen": "sosyal medya fenomeni"
-    },
-    {
-      "baslik": "Onlar TV'ye soruşturma ve erişim engeli kararı",
-      "link": "https://www.bbc.com/turkce/articles/cvglrppw1jl3o?at_medium=RSS&at_campaign=rss",
-      "kaynak": "BBC Türkçe",
-      "konu": "Dünya",
-      "tarih": "2026-12-09T13:19:57.000Z",
-      "resim": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf79/live/a16fbaf0-f3cf-11f1-a11e-7d1d67700488.png",
-      "ozet": "Ankara Cumhuriyet Başsavcılığı Onlar TV hakkında \"halkı yanıltıcı bilgi alenen yapma\" iddiasıyla soruşturma başlattı. Başsavcılığın talebi üzerine kanalın Youtube ile X hesapları için erişim engeli kararı verildi.",
-      "eslesen": "youtube"
     }
   ],
   "kaynaklar": [
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 74,
+      "okunan": 75,
       "adet": 2
     },
     {
@@ -113,7 +103,7 @@
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
       "okunan": 16,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "DW Türkçe",
