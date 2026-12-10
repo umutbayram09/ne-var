@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-10T09:13:19.641Z",
+  "guncelleme": "2026-12-10T11:13:08.373Z",
   "haberler": [
+    {
+      "baslik": "Pınar Altuğ’dan ‘reklam evliliği’ yorumlarına yanıt: ‘PR için yirmi sene aynı evde yaşanır mı?’",
+      "link": "https://www.cumhuriyet.com.tr/magazin/pinar-altug-dan-reklam-evliligi-yorumlarina-yanit-pr-icin-yirmi-sene-ayni-evde-yasanir-mi-2563702",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-10T09:49:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/bb3cff26-14e3-467e-9033-f10a4185c6a4.jpg",
+      "ozet": "Oyuncu ve sunucu Pınar Altuğ, katıldığı YouTube programında eşi Yağmur Atacan ile evliliklerine yönelik “reklam” yorumlarına tepki göstererek, “PR için insan yirmi sene aynı evde yaşar mı?” dedi. Altuğ, YouTube içerikler",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Mabel Matiz’in 'Umrumdışı' şarkısına savcılık soruşturması",
+      "link": "https://www.cumhuriyet.com.tr/magazin/mabel-matiz-in-umrumdisi-sarkisina-savcilik-sorusturmasi-2563699",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-10T09:36:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/3c4f63c1-710a-4d0b-86ae-adac4c2a2594.jpg",
+      "ozet": "Mabel Matiz’in YouTube’da 86 milyon görüntülenmeye ulaşan “Umrumdışı” şarkısına ilişkin telif tartışması savcılığa taşındı. Şarkının altyapısının kendisine ait olduğunu öne süren aranjör Bahti Sutekin’in suç duyurusu üze",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Danla Bilic’i ölümle tehdit... Eski sevgilisine 1 yıl hapis cezası",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/danla-bilici-olumle-tehdit-eski-sevgilisine-1-yil-hapis-cezasi-43408533",
@@ -12,16 +32,6 @@
       "eslesen": "sosyal medya fenomeni"
     },
     {
-      "baslik": "Muhalefete sansür dörtnala...",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/muhalefete-sansur-dortnala-2563567",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-10T01:00:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/6719867d-feff-4a4c-a1f9-d3a322d19056.jpg",
-      "ozet": "Arkadaşlarımızın oluşturduğu OnlarTV YouTube kanalına yayın yasağı getirildi. Onlar TV’nin “halkı yanıltıcı bilgiyi alenen yayma” diye herkesi ve her şeyi kapsayan bir genel suç icat ettiler ya, bu “suçtan” üstelik soruş",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "Onlar TV'ye soruşturma ve erişim engeli kararı",
       "link": "https://www.bbc.com/turkce/articles/cvglrppw1jl3o?at_medium=RSS&at_campaign=rss",
       "kaynak": "BBC Türkçe",
@@ -29,26 +39,6 @@
       "tarih": "2026-12-09T13:19:57.000Z",
       "resim": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf79/live/a16fbaf0-f3cf-11f1-a11e-7d1d67700488.png",
       "ozet": "Ankara Cumhuriyet Başsavcılığı Onlar TV hakkında \"halkı yanıltıcı bilgi alenen yapma\" iddiasıyla soruşturma başlattı. Başsavcılığın talebi üzerine kanalın Youtube ile X hesapları için erişim engeli kararı verildi.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Onlar TV hesaplarına erişim engeli getirildi",
-      "link": "https://www.dw.com/tr/onlar-tv-hesaplarına-erişim-engeli-getirildi/a-80179909?maca=tur-rss-tur-all-1495-rdf",
-      "kaynak": "DW Türkçe",
-      "konu": "Dünya",
-      "tarih": "2026-12-09T12:19:00.000Z",
-      "resim": "",
-      "ozet": "Onlar TV'nin YouTube ve X hesaplarına, Ankara Cumhuriyet Başsavcılığı tarafından erişim engeli getirildi.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Ödüllü canlı bilgi yarışmamız başlıyor",
-      "link": "https://shiftdelete.net/shiftdelete-net-canli-bilgi-yarismasi-hakki-alkan",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-09T11:55:00.000Z",
-      "resim": "https://shiftdelete.net/static/img/content/26-12/09/img_1720.jpeg",
-      "ozet": "ShiftDelete.Net'in hediyeli canlı bilgi yarışması bu akşam saat 20.00'de YouTube'da. Hakkı Alkan'ın sunacağı yarışmada akıllı telefonlardan yapay zekaya uzanan teknoloji soruları sizi bekliyor.",
       "eslesen": "youtube"
     }
   ],
@@ -98,7 +88,7 @@
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 99,
+      "okunan": 100,
       "adet": 0
     },
     {
@@ -115,7 +105,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "BBC Türkçe",
@@ -131,7 +121,7 @@
       "url": "https://rss.dw.com/rdf/rss-tur-all",
       "durum": "OK",
       "okunan": 15,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Bloomberg HT",
@@ -163,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Webrazzi",
