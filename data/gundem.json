@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-10T00:32:34.515Z",
+  "guncelleme": "2026-12-10T02:44:39.567Z",
   "olaylar": [
+    {
+      "id": "esik-100000-CrRmpqWtL3s",
+      "tur": "esik",
+      "metin": "TRT SPOR kanalının “Şampiyonlar Ligi 6. Hafta | PSV - Atletico (Özet)” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T02:44:39.567Z",
+      "videoId": "CrRmpqWtL3s",
+      "baslik": "Şampiyonlar Ligi 6. Hafta | PSV - Atletico (Özet)",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/CrRmpqWtL3s/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-A3Gb9k_atvY",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Çakma Çantayı Nasıl Anlarsın? | Seda Sayan İle Bacıların Bacısı” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T02:44:39.567Z",
+      "videoId": "A3Gb9k_atvY",
+      "baslik": "Çakma Çantayı Nasıl Anlarsın? | Seda Sayan İle Bacıların Bacısı",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/A3Gb9k_atvY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-svxitTYrwj4",
+      "tur": "esik",
+      "metin": "Anatolian Split - Topic kanalının “BLOK3 - Bir Fidan Gibi” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T02:44:39.567Z",
+      "videoId": "svxitTYrwj4",
+      "baslik": "BLOK3 - Bir Fidan Gibi",
+      "kanal": "Anatolian Split - Topic",
+      "kanalId": "UCygeW01WrEjtev2haS_zLcg",
+      "resim": "https://i.ytimg.com/vi/svxitTYrwj4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-C8BDdURjdWA",
+      "tur": "esik",
+      "metin": "Hasagen kanalının “Jetpack Joyride'ı %100 Bitirmek Beni DELİRTTİ!” videosu 13 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-10T02:44:39.567Z",
+      "videoId": "C8BDdURjdWA",
+      "baslik": "Jetpack Joyride'ı %100 Bitirmek Beni DELİRTTİ!",
+      "kanal": "Hasagen",
+      "kanalId": "UCkCGv-JyuJ3OZNYcR8ge7dQ",
+      "resim": "https://i.ytimg.com/vi/C8BDdURjdWA/mqdefault.jpg"
+    },
     {
       "id": "canli-IPI05067MZU",
       "tur": "canli",
@@ -2387,28 +2431,6 @@
       "kanal": "Fatih Altaylı",
       "kanalId": "UCdS7OE5qbJQc7AG4SwlTzKg",
       "resim": "https://i.ytimg.com/vi/ioBwNQ-2nO8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-5000000-pDFKv81BxFU",
-      "tur": "esik",
-      "metin": "Sony Pictures Entertainment kanalının “Spider-Man: Beyond the Spider-Verse - Official Trailer” videosu 18 saatte 5 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-08T01:50:20.547Z",
-      "videoId": "pDFKv81BxFU",
-      "baslik": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
-      "kanal": "Sony Pictures Entertainment",
-      "kanalId": "UCz97F7dMxBNOfGYu3rx8aCw",
-      "resim": "https://i.ytimg.com/vi/pDFKv81BxFU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-5000000-YJ6MBae2ODE",
-      "tur": "esik",
-      "metin": "MrBeast Gaming kanalının “GTA 6 Without Breaking Any Laws!” videosu 2 günde 5 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-08T01:50:20.547Z",
-      "videoId": "YJ6MBae2ODE",
-      "baslik": "GTA 6 Without Breaking Any Laws!",
-      "kanal": "MrBeast Gaming",
-      "kanalId": "UCIPPMRA040LQr5QPyJEbmXA",
-      "resim": "https://i.ytimg.com/vi/YJ6MBae2ODE/mqdefault.jpg"
     }
   ]
 }
