@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-10T04:50:14.835Z",
+  "guncelleme": "2026-12-10T06:49:12.184Z",
   "haberler": [
     {
       "baslik": "Danla Bilic’i ölümle tehdit eski sevgilisine 1 yıl hapis cezası",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/danla-bilici-olumle-tehdit-eski-sevgilisine-1-yil-hapis-cezasi-43408533",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-10T04:43:02.000Z",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-10T04:43:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1a2d989a08a601f67d0e49.jpg",
       "ozet": "Sosyal medya fenomeni Danla Bilic’i ölümle tehdit ettiği iddiasıyla yargılanan eski sevgilisi Berk Çetin hapis cezasına çarptırıldı.",
       "eslesen": "sosyal medya fenomeni"
@@ -62,16 +62,6 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "Onlar TV hesaplarına erişim engeli",
-      "link": "https://www.ntv.com.tr/turkiye/onlar-tv-hesaplarina-erisim-engeli-1754704",
-      "kaynak": "NTV",
-      "konu": "Gündem",
-      "tarih": "2026-12-09T11:37:06.000Z",
-      "resim": "https://images.ntv.com.tr/images/Onlartv-116005",
-      "ozet": "Onlar TV'nin Youtube ve X hesapları \"halkı yanıltıcı bilgiyi alenen yayma\" suçlamasıyla erişime engellendi.",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "Vevo kapanıyor: 17 yıllık klip devri bitiyor",
       "link": "https://shiftdelete.net/vevo-kapaniyor-youtube-muzik-klipleri",
       "kaynak": "ShiftDelete.Net",
@@ -79,16 +69,6 @@
       "tarih": "2026-12-09T08:32:03.000Z",
       "resim": "https://shiftdelete.net/static/img/content/26-12/09/vevo.webp",
       "ozet": "Büyük plak şirketlerinin müzik kliplerini YouTube'a taşıyan Vevo, faaliyetlerini 2027'nin ilk çeyreğinde sona erdiriyor. Sanatçıların kliplerinin akıbeti de netleşti.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube'un deepfake tespit aracı herkese açıldı",
-      "link": "https://shiftdelete.net/youtube-deepfake-tespit-araci-herkese-acildi",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-09T05:18:25.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/09/youtube-likeness-detection-yuz-eslesmesi-kapak-0912.jpg",
-      "ozet": "YouTube'un yapay zekayla kopyalanan yüzleri bulan likeness detection aracı artık mobil uygulamada. Özellik, kanalı olmayanlar dahil oturum açmış tüm kullanıcılara açık.",
       "eslesen": "youtube"
     }
   ],
@@ -123,22 +103,22 @@
       "url": "https://www.ntv.com.tr/gundem.rss",
       "durum": "OK",
       "okunan": 20,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Hürriyet",
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 74,
-      "adet": 0
+      "okunan": 73,
+      "adet": 1
     },
     {
       "kaynak": "Habertürk",
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 100,
+      "okunan": 99,
       "adet": 0
     },
     {
@@ -203,7 +183,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 3
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
