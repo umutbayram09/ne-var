@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-11T19:00:44.995Z",
+  "guncelleme": "2026-12-11T20:24:01.959Z",
   "olaylar": [
+    {
+      "id": "canli-vggSEFv3qy0",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Putin 'Şeytan'ı Devreye Soktu! \"En Çok Atom Bombası Bende\" | CANLI HABER”",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "vggSEFv3qy0",
+      "baslik": "Putin 'Şeytan'ı Devreye Soktu! \"En Çok Atom Bombası Bende\" | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/vggSEFv3qy0/mqdefault.jpg?v=6b1c4dcf"
+    },
+    {
+      "id": "plan-_Vl-zMVBQ1g",
+      "tur": "plan",
+      "metin": "Nevşin Mengü, Cumartesi 10:00 için canlı yayın planladı: “Galata'daki Dev Martı Neden Kaldırıldı? Sanat mı, Reklam mı, Siyaset mi? | Cansu Şimşek”",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "_Vl-zMVBQ1g",
+      "baslik": "Galata'daki Dev Martı Neden Kaldırıldı? Sanat mı, Reklam mı, Siyaset mi? | Cansu Şimşek",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/_Vl-zMVBQ1g/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-r-SXQEGNmxw",
+      "tur": "esik",
+      "metin": "Danla Bilic kanalının “DanlaCast - Biran Damla Yılmaz” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "r-SXQEGNmxw",
+      "baslik": "DanlaCast - Biran Damla Yılmaz",
+      "kanal": "Danla Bilic",
+      "kanalId": "UCJXKKGzjjqnHAEkJsdC7ZKw",
+      "resim": "https://i.ytimg.com/vi/r-SXQEGNmxw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-ikAKcO_MhuU",
+      "tur": "esik",
+      "metin": "DW Türkçe kanalının “Erbakan'dan Erdoğan'a: \"Bir aydır biliyorum...\"” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "ikAKcO_MhuU",
+      "baslik": "Erbakan'dan Erdoğan'a: \"Bir aydır biliyorum...\"",
+      "kanal": "DW Türkçe",
+      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
+      "resim": "https://i.ytimg.com/vi/ikAKcO_MhuU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-dEirsNzsVqI",
+      "tur": "esik",
+      "metin": "TepkiKolik kanalının “SADECE EVLİ OLANLARIN ANLADIĞI VİDEOLAR!” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "dEirsNzsVqI",
+      "baslik": "SADECE EVLİ OLANLARIN ANLADIĞI VİDEOLAR!",
+      "kanal": "TepkiKolik",
+      "kanalId": "UC49if6153NFe5lUNFSmIDxw",
+      "resim": "https://i.ytimg.com/vi/dEirsNzsVqI/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000--mGmlT6EMkw",
+      "tur": "esik",
+      "metin": "TÜRKPRO kanalının “GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "-mGmlT6EMkw",
+      "baslik": "GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6",
+      "kanal": "TÜRKPRO",
+      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
+      "resim": "https://i.ytimg.com/vi/-mGmlT6EMkw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-xYaDDbzozz0",
+      "tur": "esik",
+      "metin": "emrcl1k - Topic kanalının “ESMER SARIDAN TEHLİKELİ” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T20:24:01.959Z",
+      "videoId": "xYaDDbzozz0",
+      "baslik": "ESMER SARIDAN TEHLİKELİ",
+      "kanal": "emrcl1k - Topic",
+      "kanalId": "UCX5v_ANc8F5n0zpWG0ZuYNg",
+      "resim": "https://i.ytimg.com/vi/xYaDDbzozz0/mqdefault.jpg"
+    },
     {
       "id": "plan-j36srnoevhA",
       "tur": "plan",
@@ -2431,138 +2508,6 @@
       "kanal": "Lia",
       "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
       "resim": "https://i.ytimg.com/vi/e-Ob4V61k-4/mqdefault.jpg"
-    },
-    {
-      "id": "trend--mGmlT6EMkw",
-      "tur": "trend",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6” videosu trendlere 12. sıradan girdi.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "-mGmlT6EMkw",
-      "baslik": "GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/-mGmlT6EMkw/mqdefault.jpg"
-    },
-    {
-      "id": "canli-Zia2S55PLV8",
-      "tur": "canli",
-      "metin": "A Haber canlı yayına başladı: “Çağla Tuğaltay Cinayetinde Sır Perdesi Aralandı! - Akşam Ajansı | A Haber”",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "Zia2S55PLV8",
-      "baslik": "Çağla Tuğaltay Cinayetinde Sır Perdesi Aralandı! - Akşam Ajansı | A Haber",
-      "kanal": "A Haber",
-      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
-      "resim": "https://i.ytimg.com/vi/Zia2S55PLV8/mqdefault.jpg"
-    },
-    {
-      "id": "canli-01A0J8xNMaw",
-      "tur": "canli",
-      "metin": "Fenerbahçe SK canlı yayına başladı: “🔵 CANLI | LASK Linz - Fenerbahçe | UEFA Şampiyonlar Ligi 6. Hafta”",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "01A0J8xNMaw",
-      "baslik": "🔵 CANLI | LASK Linz - Fenerbahçe | UEFA Şampiyonlar Ligi 6. Hafta",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/01A0J8xNMaw/mqdefault.jpg?v=6b19994f"
-    },
-    {
-      "id": "canli-amBoDXqK_AI",
-      "tur": "canli",
-      "metin": "Mantra  canlı yayına başladı: “Mantra | Şampiyonlar Ligi, LASK-Fenerbahçe | Tıraş #47 | Ali Biçim & Efe Uygaç & Koray Koç”",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "amBoDXqK_AI",
-      "baslik": "Mantra | Şampiyonlar Ligi, LASK-Fenerbahçe | Tıraş #47 | Ali Biçim & Efe Uygaç & Koray Koç",
-      "kanal": "Mantra ",
-      "kanalId": "UC28kupTc-n580PhgT1KT2uw",
-      "resim": "https://i.ytimg.com/vi/amBoDXqK_AI/mqdefault.jpg?v=6b192982"
-    },
-    {
-      "id": "esik-100000-oJCTxzIBWnU",
-      "tur": "esik",
-      "metin": "Murat Soner kanalının “ENİŞTESİYLE EVLENEN ANNE YARISI - DİZİ ELEŞTİRİSİ” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "oJCTxzIBWnU",
-      "baslik": "ENİŞTESİYLE EVLENEN ANNE YARISI - DİZİ ELEŞTİRİSİ",
-      "kanal": "Murat Soner",
-      "kanalId": "UCTpnOrDAyEUsCCfC0AE6zDw",
-      "resim": "https://i.ytimg.com/vi/oJCTxzIBWnU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-CYaNVzUpgNs",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “GECE 3'te ALKIŞLAYAN KEDİ EVİME GELDİ (yakalamak imkansız)” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "CYaNVzUpgNs",
-      "baslik": "GECE 3'te ALKIŞLAYAN KEDİ EVİME GELDİ (yakalamak imkansız)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/CYaNVzUpgNs/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-NpGasEYNa5w",
-      "tur": "esik",
-      "metin": "Minecraft Parodileri kanalının “AREF TUZAĞA DÜŞTÜ! 😱 - Minecraftt” videosu 11 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "NpGasEYNa5w",
-      "baslik": "AREF TUZAĞA DÜŞTÜ! 😱 - Minecraftt",
-      "kanal": "Minecraft Parodileri",
-      "kanalId": "UC2XbMXD6jSrixkpgs7vHFUA",
-      "resim": "https://i.ytimg.com/vi/NpGasEYNa5w/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-2A1G4vsvD8c",
-      "tur": "esik",
-      "metin": "Hayalhanem kanalının “Bebeklerin Haftalık Gelişimi” videosu 1 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "2A1G4vsvD8c",
-      "baslik": "Bebeklerin Haftalık Gelişimi",
-      "kanal": "Hayalhanem",
-      "kanalId": "UCaDpCyQiDfjLJ5jTmzZz7ZA",
-      "resim": "https://i.ytimg.com/vi/2A1G4vsvD8c/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-R93bABA9HAU",
-      "tur": "esik",
-      "metin": "Onedio kanalının “Oyuncuların Ünlü Olmadan Önceki Meslekleri 😂 Ulaş Tuna Astepe 😂 #shorts #shortsvideo” videosu 1 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "R93bABA9HAU",
-      "baslik": "Oyuncuların Ünlü Olmadan Önceki Meslekleri 😂 Ulaş Tuna Astepe 😂 #shorts #shortsvideo",
-      "kanal": "Onedio",
-      "kanalId": "UCRr2Ib2uv9JSr77h6dY1d3A",
-      "resim": "https://i.ytimg.com/vi/R93bABA9HAU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-bW1GJE0oNjI",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA TREVORUN EVINI BULDUM - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "bW1GJE0oNjI",
-      "baslik": "GTA 6 DA TREVORUN EVINI BULDUM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/bW1GJE0oNjI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-ZuY8AFj2ox4",
-      "tur": "esik",
-      "metin": "BoraLo kanalının “Minecraft'ta OĞLUMU EVLATLIKTAN REDDETTİM 😡 (elveda)” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "ZuY8AFj2ox4",
-      "baslik": "Minecraft'ta OĞLUMU EVLATLIKTAN REDDETTİM 😡 (elveda)",
-      "kanal": "BoraLo",
-      "kanalId": "UClSRQHOTv8551MUhNrtah2A",
-      "resim": "https://i.ytimg.com/vi/ZuY8AFj2ox4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Ai553Mx5tWM",
-      "tur": "esik",
-      "metin": "SeseGel kanalının “2X CARLOS 30 METRE FRİKİK GOLÜ! 8 GOLLÜ MAÇ!? SESEGEL vs ÜMİDİ!” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T19:32:18.824Z",
-      "videoId": "Ai553Mx5tWM",
-      "baslik": "2X CARLOS 30 METRE FRİKİK GOLÜ! 8 GOLLÜ MAÇ!? SESEGEL vs ÜMİDİ!",
-      "kanal": "SeseGel",
-      "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
-      "resim": "https://i.ytimg.com/vi/Ai553Mx5tWM/mqdefault.jpg"
     }
   ]
 }
