@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-11T14:38:54.009Z",
+  "guncelleme": "2026-12-11T16:21:51.593Z",
   "olaylar": [
+    {
+      "id": "canli-7NxIzFYGeMw",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Netanyahu Gitti, İsrail Değişir Mi? Yeni Hükümetin Türkiye'ye Bakışı Ne? | CANLI HABER”",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "7NxIzFYGeMw",
+      "baslik": "Netanyahu Gitti, İsrail Değişir Mi? Yeni Hükümetin Türkiye'ye Bakışı Ne? | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/7NxIzFYGeMw/mqdefault.jpg?v=6b1c1bfd"
+    },
+    {
+      "id": "canli-L_PslImeqnY",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “İşte Türkiye'nin Savaş Uçağı Alım Planı! F-35, F-16, Envantere Kaç Jet Girecek? | CANLI HABER”",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "L_PslImeqnY",
+      "baslik": "İşte Türkiye'nin Savaş Uçağı Alım Planı! F-35, F-16, Envantere Kaç Jet Girecek? | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/L_PslImeqnY/mqdefault.jpg?v=6b1c19fe"
+    },
+    {
+      "id": "canli-FCvQ_Uc5aLs",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Rize'de Firari Katil Vurularak Yakalandı! Firari Katil 6 Gün Boyunca Nasıl Saklandı? | Ajans Bugün”",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "FCvQ_Uc5aLs",
+      "baslik": "Rize'de Firari Katil Vurularak Yakalandı! Firari Katil 6 Gün Boyunca Nasıl Saklandı? | Ajans Bugün",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/FCvQ_Uc5aLs/mqdefault.jpg"
+    },
+    {
+      "id": "canli-t4YeWAZjx_U",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Pınar Erbaş ile Haber Bülteni”",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "t4YeWAZjx_U",
+      "baslik": "#CANLI Pınar Erbaş ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/t4YeWAZjx_U/mqdefault.jpg?v=6b1c0973"
+    },
+    {
+      "id": "esik-100000-gRitTWxp258",
+      "tur": "esik",
+      "metin": "Orkun Işıtmak kanalının “GECE GİZLİCE SAVAŞ SIĞINAĞINA GİRMEK! (FRANSA)” videosu 2 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "gRitTWxp258",
+      "baslik": "GECE GİZLİCE SAVAŞ SIĞINAĞINA GİRMEK! (FRANSA)",
+      "kanal": "Orkun Işıtmak",
+      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
+      "resim": "https://i.ytimg.com/vi/gRitTWxp258/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-UuVDOZZGZdI",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “KIŞ UYKUSU!!! YENİ PARTİ İSTİFALARLA SARSILIYOR, GÖZALTINDAKİ PATRONLAR SESSİZCE SERBEST KALIYOR...” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "UuVDOZZGZdI",
+      "baslik": "KIŞ UYKUSU!!! YENİ PARTİ İSTİFALARLA SARSILIYOR, GÖZALTINDAKİ PATRONLAR SESSİZCE SERBEST KALIYOR...",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/UuVDOZZGZdI/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Uy7VM_22G74",
+      "tur": "esik",
+      "metin": "Saba Tümer kanalının “Saba Tümer'den Aytaç Şaşmaz'a Olay Soru: Ayakların Kaç Numara? #short” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T16:21:51.593Z",
+      "videoId": "Uy7VM_22G74",
+      "baslik": "Saba Tümer'den Aytaç Şaşmaz'a Olay Soru: Ayakların Kaç Numara? #short",
+      "kanal": "Saba Tümer",
+      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
+      "resim": "https://i.ytimg.com/vi/Uy7VM_22G74/mqdefault.jpg"
+    },
     {
       "id": "trend-XQ7apm5fd5o",
       "tur": "trend",
@@ -2409,94 +2486,6 @@
       "kanal": "Kayzer",
       "kanalId": "UCYzuISvgZ22qS31wE3IkpXw",
       "resim": "https://i.ytimg.com/vi/ldMZfnvJpdc/mqdefault.jpg"
-    },
-    {
-      "id": "plan-8YN6TRwaiio",
-      "tur": "plan",
-      "metin": "Habertürk TV, Çarşamba 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "8YN6TRwaiio",
-      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/8YN6TRwaiio/mqdefault.jpg?v=6b1961c0"
-    },
-    {
-      "id": "canli-okaTNE_65k4",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "okaTNE_65k4",
-      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/okaTNE_65k4/mqdefault.jpg?v=6b195df6"
-    },
-    {
-      "id": "plan-oJ5BNdtzFPA",
-      "tur": "plan",
-      "metin": "Medyascope TV, Çarşamba 18:00 için canlı yayın planladı: “Fon krizi, ekonomi, çözüm süreci: 2027 seçimlerini ne belirleyecek? | Kemal Can | 5 Soru 10 Cevap”",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "oJ5BNdtzFPA",
-      "baslik": "Fon krizi, ekonomi, çözüm süreci: 2027 seçimlerini ne belirleyecek? | Kemal Can | 5 Soru 10 Cevap",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/oJ5BNdtzFPA/mqdefault.jpg"
-    },
-    {
-      "id": "plan-CYaNVzUpgNs",
-      "tur": "plan",
-      "metin": "Bora Kontaş, Çarşamba 18:15 için canlı yayın planladı: “GECE 3'te ALKIŞLAYAN KEDİ EVİME GELDİ (yakalamak imkansız)”",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "CYaNVzUpgNs",
-      "baslik": "GECE 3'te ALKIŞLAYAN KEDİ EVİME GELDİ (yakalamak imkansız)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/CYaNVzUpgNs/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-QMkdvOlu3lk",
-      "tur": "esik",
-      "metin": "Galatasaray kanalının “🔴 Galatasaray Spor Kulübü Divan Kurulu Aralık Ayı Olağan Toplantısı” videosu 1 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "QMkdvOlu3lk",
-      "baslik": "🔴 Galatasaray Spor Kulübü Divan Kurulu Aralık Ayı Olağan Toplantısı",
-      "kanal": "Galatasaray",
-      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
-      "resim": "https://i.ytimg.com/vi/QMkdvOlu3lk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Evh56Q5u7ow",
-      "tur": "esik",
-      "metin": "Hirai Zerdüş kanalının “HiraiZerdüş  |  Sevda Çiçeğimsin ” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "Evh56Q5u7ow",
-      "baslik": "HiraiZerdüş  |  Sevda Çiçeğimsin ",
-      "kanal": "Hirai Zerdüş",
-      "kanalId": "UCs_EMrsfDodxiCIrmCFaCuQ",
-      "resim": "https://i.ytimg.com/vi/Evh56Q5u7ow/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-64wc-KufSE8",
-      "tur": "esik",
-      "metin": "Berca kanalının “GİZLİ KAMERADA HAMAM BÖCEKLERİNİ YAKALADIK -Minecraft” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "64wc-KufSE8",
-      "baslik": "GİZLİ KAMERADA HAMAM BÖCEKLERİNİ YAKALADIK -Minecraft",
-      "kanal": "Berca",
-      "kanalId": "UCpNTW8srrmmDcR9y8IPBmvg",
-      "resim": "https://i.ytimg.com/vi/64wc-KufSE8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-IFxQoVBuHsc",
-      "tur": "esik",
-      "metin": "HYPNOS CR kanalının “Barbar Kral Oyuna Geldi” videosu 24 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T14:47:30.758Z",
-      "videoId": "IFxQoVBuHsc",
-      "baslik": "Barbar Kral Oyuna Geldi",
-      "kanal": "HYPNOS CR",
-      "kanalId": "UC5pUCwGNR9rnoWLfweHcnRw",
-      "resim": "https://i.ytimg.com/vi/IFxQoVBuHsc/mqdefault.jpg"
     }
   ]
 }
