@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T12:58:42.479Z",
+  "guncelleme": "2026-12-11T14:51:46.210Z",
   "haberler": [
     {
       "baslik": "Onlar TV’nin erişim engeline itiraz edildi: 'Sansür niteliğinde'",
@@ -12,16 +12,6 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
-      "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-5-5-milyondan-fazla-izlendi/4155675",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-11T11:29:01.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_346026ca193cf7bb272413438a91992e.jpg",
-      "ozet": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
       "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-55-milyondan-fazla-izlendi-966250.html",
       "kaynak": "TRT Haber",
@@ -30,16 +20,6 @@
       "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/gazze-cenaze-a-2495141.jpg",
       "ozet": "Katil İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
       "eslesen": "youtube"
-    },
-    {
-      "baslik": "Enes Batur hakkında karar",
-      "link": "https://www.haberturk.com/magazin/enes-batur-hakkinda-karar-3861599",
-      "kaynak": "Habertürk",
-      "konu": "Gündem",
-      "tarih": "2026-12-11T09:25:36.000Z",
-      "resim": "https://im.haberturk.com/l/2026/02/13/ver1770989265/3861599/jpg/1920x1080",
-      "ozet": "Uyuşturucu soruşturması kapsamında gözaltına alınan Enes Batur hakkında karar çıktı. Batur, 'uyuşturucu kullanma' suçundan yurt dışına çıkış yasağı şeklinde adli kontrol şartıyla serbest bırakıldı",
-      "eslesen": "enes batur"
     },
     {
       "baslik": "YouTube simgesi değiştirme özelliği geldi",
@@ -89,7 +69,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -120,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 67,
       "adet": 1
     },
     {
@@ -129,7 +109,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sözcü",
@@ -152,7 +132,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 16,
+      "okunan": 15,
       "adet": 0
     },
     {
