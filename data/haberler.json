@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T22:09:19.622Z",
+  "guncelleme": "2026-12-11T23:15:28.510Z",
   "haberler": [
     {
       "baslik": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
@@ -47,9 +47,9 @@
       "kaynak": "Anadolu Ajansı",
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "fetch failed"
+      "durum": "OK",
+      "okunan": 30,
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
