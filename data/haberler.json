@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-11T11:35:12.755Z",
+  "guncelleme": "2026-12-11T12:58:42.479Z",
   "haberler": [
+    {
+      "baslik": "Onlar TV’nin erişim engeline itiraz edildi: 'Sansür niteliğinde'",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/onlar-tv-nin-erisim-engeline-itiraz-edildi-sansur-niteliginde-2564061",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-11T12:43:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/b4f7c208-a695-4e83-a1c4-e98b8675dd1e.jpg",
+      "ozet": "Avukat Hüseyin Ersöz, Onlar TV’nin YouTube ve X hesaplarına getirilen erişim engeli kararlarına itiraz ettiklerini açıkladı. Ersöz, kararların yüzlerce içeriğin yanı sıra gelecekte yapılacak yayınları da kapsadığına dikk",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
       "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-5-5-milyondan-fazla-izlendi/4155675",
@@ -9,6 +19,16 @@
       "tarih": "2026-12-11T11:29:01.000Z",
       "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_346026ca193cf7bb272413438a91992e.jpg",
       "ozet": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
+      "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-55-milyondan-fazla-izlendi-966250.html",
+      "kaynak": "TRT Haber",
+      "konu": "Gündem",
+      "tarih": "2026-12-11T11:28:00.000Z",
+      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/gazze-cenaze-a-2495141.jpg",
+      "ozet": "Katil İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
       "eslesen": "youtube"
     },
     {
@@ -52,26 +72,6 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "Claude'un yazdığı Winamp klonu Spotify çalıyor",
-      "link": "https://shiftdelete.net/claude-code-winamp-klonu-soranix-spotify",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-10T14:21:04.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/10/soranix-winamp-klonu-spotify-modu-kapak-1012.jpg",
-      "ozet": "Claude Code ile geliştirilen Soranix, Winamp'ın klasik görünümünü Spotify, YouTube Music ve SoundCloud desteğiyle birleştiriyor. Açık kaynaklı uygulama Windows'ta ücretsiz.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Onlar TV kararı: YouTube ne yapıyor, VPN işe yarar mı?",
-      "link": "https://www.dw.com/tr/onlar-tv-kararı-youtube-ne-yapıyor-vpn-işe-yarar-mı/a-80190196?maca=tur-rss-tur-all-1495-rdf",
-      "kaynak": "DW Türkçe",
-      "konu": "Dünya",
-      "tarih": "2026-12-10T12:21:00.000Z",
-      "resim": "",
-      "ozet": "Onlar TV'nin YouTube ve X hesapları hakkında erişim engeli kararı verildi. Karar kime bildiriliyor? YouTube kararı uygulamazsa ne olur? VPN ne zaman işe yarar?",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "Danla Bilic’i ölümle tehdit... Eski sevgilisine 1 yıl hapis cezası",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/danla-bilici-olumle-tehdit-eski-sevgilisine-1-yil-hapis-cezasi-43408533",
       "kaynak": "Hürriyet",
@@ -97,7 +97,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sabah",
@@ -120,7 +120,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 66,
       "adet": 1
     },
     {
@@ -145,7 +145,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "BBC Türkçe",
@@ -161,7 +161,7 @@
       "url": "https://rss.dw.com/rdf/rss-tur-all",
       "durum": "OK",
       "okunan": 15,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Bloomberg HT",
@@ -193,7 +193,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 3
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
