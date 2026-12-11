@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T11:02:58.523Z",
+  "guncelleme": "2026-12-11T12:51:11.346Z",
   "videolar": [
     {
       "id": "ciyAYVLc6IU",
@@ -8,7 +8,7 @@
       "kanalId": "UCLABxZxQEoop1ycAU5FYODQ",
       "tarih": "2026-12-10T10:00:25Z",
       "resim": "https://i.ytimg.com/vi/ciyAYVLc6IU/mqdefault.jpg",
-      "izlenme": 193008,
+      "izlenme": 244609,
       "sure": 173,
       "canli": false
     },
@@ -19,7 +19,7 @@
       "kanalId": "UCe8gBe_265Bn06NBHAig-gw",
       "tarih": "2026-12-09T14:18:51Z",
       "resim": "https://i.ytimg.com/vi/EHwZdy7_4r8/mqdefault.jpg",
-      "izlenme": 348375,
+      "izlenme": 368865,
       "sure": 185,
       "canli": false
     },
@@ -30,7 +30,7 @@
       "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
       "tarih": "2026-12-10T15:00:48Z",
       "resim": "https://i.ytimg.com/vi/ttIIihzGVNs/mqdefault.jpg",
-      "izlenme": 734697,
+      "izlenme": 779591,
       "sure": 4696,
       "canli": false
     },
@@ -41,41 +41,8 @@
       "kanalId": "UCyxevwlFyqVLuQekVCUXwXg",
       "tarih": "2026-12-10T10:04:41Z",
       "resim": "https://i.ytimg.com/vi/U1spxl_wfek/mqdefault.jpg",
-      "izlenme": 48896,
+      "izlenme": 62200,
       "sure": 168,
-      "canli": false
-    },
-    {
-      "id": "fkwSuF8e4zU",
-      "baslik": "Harry Potter ve Felsefe Taşı | Final Fragman | HBO Max",
-      "kanal": "HBO Max Türkiye",
-      "kanalId": "UCgwVmujVzvH8jjCf2e1-W7g",
-      "tarih": "2026-12-08T16:02:52Z",
-      "resim": "https://i.ytimg.com/vi/fkwSuF8e4zU/mqdefault.jpg",
-      "izlenme": 583358,
-      "sure": 157,
-      "canli": false
-    },
-    {
-      "id": "IbsjMuY5O_o",
-      "baslik": "GTA 6 100 SAAT OYNADIM! BİTTİ",
-      "kanal": "Enis Kirazoglu",
-      "kanalId": "UCXin0u5SrVEBjn5LhOoG97A",
-      "tarih": "2026-12-09T14:55:36Z",
-      "resim": "https://i.ytimg.com/vi/IbsjMuY5O_o/mqdefault.jpg",
-      "izlenme": 1218946,
-      "sure": 4293,
-      "canli": false
-    },
-    {
-      "id": "VOTNAR54RQE",
-      "baslik": "Emre Fel - Yangınlara Doğdu Güneş",
-      "kanal": "Emre Fel",
-      "kanalId": "UC68zjaRBbA5PWOtQyy6Msmw",
-      "tarih": "2026-12-10T21:00:09Z",
-      "resim": "https://i.ytimg.com/vi/VOTNAR54RQE/mqdefault.jpg",
-      "izlenme": 103667,
-      "sure": 301,
       "canli": false
     },
     {
@@ -85,7 +52,7 @@
       "kanalId": "UCKy1dAqELo0zrOtPkf0eTMw",
       "tarih": "2026-12-11T01:29:45Z",
       "resim": "https://i.ytimg.com/vi/-98iY1V__Dk/mqdefault.jpg",
-      "izlenme": 2901975,
+      "izlenme": 3549278,
       "sure": 225,
       "canli": false
     },
@@ -96,8 +63,41 @@
       "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
       "tarih": "2026-12-10T15:27:58Z",
       "resim": "https://i.ytimg.com/vi/4X1piJUW81c/mqdefault.jpg",
-      "izlenme": 446697,
+      "izlenme": 498838,
       "sure": 2161,
+      "canli": false
+    },
+    {
+      "id": "VOTNAR54RQE",
+      "baslik": "Emre Fel - Yangınlara Doğdu Güneş",
+      "kanal": "Emre Fel",
+      "kanalId": "UC68zjaRBbA5PWOtQyy6Msmw",
+      "tarih": "2026-12-10T21:00:09Z",
+      "resim": "https://i.ytimg.com/vi/VOTNAR54RQE/mqdefault.jpg",
+      "izlenme": 128840,
+      "sure": 301,
+      "canli": false
+    },
+    {
+      "id": "fkwSuF8e4zU",
+      "baslik": "Harry Potter ve Felsefe Taşı | Final Fragman | HBO Max",
+      "kanal": "HBO Max Türkiye",
+      "kanalId": "UCgwVmujVzvH8jjCf2e1-W7g",
+      "tarih": "2026-12-08T16:02:52Z",
+      "resim": "https://i.ytimg.com/vi/fkwSuF8e4zU/mqdefault.jpg",
+      "izlenme": 585964,
+      "sure": 157,
+      "canli": false
+    },
+    {
+      "id": "IbsjMuY5O_o",
+      "baslik": "GTA 6 100 SAAT OYNADIM! BİTTİ",
+      "kanal": "Enis Kirazoglu",
+      "kanalId": "UCXin0u5SrVEBjn5LhOoG97A",
+      "tarih": "2026-12-09T14:55:36Z",
+      "resim": "https://i.ytimg.com/vi/IbsjMuY5O_o/mqdefault.jpg",
+      "izlenme": 1238951,
+      "sure": 4293,
       "canli": false
     },
     {
@@ -107,7 +107,7 @@
       "kanalId": "UCE8hs3r9uew8dIMEemQ7Y1Q",
       "tarih": "2026-12-10T10:04:50Z",
       "resim": "https://i.ytimg.com/vi/YD3F7gCEdXY/mqdefault.jpg",
-      "izlenme": 24898,
+      "izlenme": 32824,
       "sure": 172,
       "canli": false
     },
@@ -118,7 +118,7 @@
       "kanalId": "UCDpnylF7rZxbdKfJSRB28Ag",
       "tarih": "2026-12-09T14:45:06Z",
       "resim": "https://i.ytimg.com/vi/kKsTchtYzzg/mqdefault.jpg",
-      "izlenme": 497650,
+      "izlenme": 527063,
       "sure": 122,
       "canli": false
     },
@@ -129,7 +129,7 @@
       "kanalId": "UC2XbMXD6jSrixkpgs7vHFUA",
       "tarih": "2026-12-09T09:00:18Z",
       "resim": "https://i.ytimg.com/vi/NpGasEYNa5w/mqdefault.jpg",
-      "izlenme": 832848,
+      "izlenme": 846060,
       "sure": 1069,
       "canli": false
     },
@@ -140,7 +140,7 @@
       "kanalId": "UCsviScn0QA8wyV1fc9DFytg",
       "tarih": "2026-12-10T10:04:05Z",
       "resim": "https://i.ytimg.com/vi/dDEBPLuWxL8/mqdefault.jpg",
-      "izlenme": 31158,
+      "izlenme": 41068,
       "sure": 260,
       "canli": false
     },
@@ -151,7 +151,7 @@
       "kanalId": "UC-VzHiGl3Be3t3Z94OIwg4w",
       "tarih": "2026-12-09T19:03:59Z",
       "resim": "https://i.ytimg.com/vi/Ibt9skcvU94/mqdefault.jpg",
-      "izlenme": 107973,
+      "izlenme": 112042,
       "sure": 392,
       "canli": false
     },
@@ -162,7 +162,7 @@
       "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
       "tarih": "2026-12-10T12:00:32Z",
       "resim": "https://i.ytimg.com/vi/HEyEABkumlA/mqdefault.jpg",
-      "izlenme": 308317,
+      "izlenme": 331628,
       "sure": 2163,
       "canli": false
     },
@@ -173,7 +173,7 @@
       "kanalId": "UCHw_izpwqDl2yGRY2oYzLIQ",
       "tarih": "2026-12-06T15:11:40Z",
       "resim": "https://i.ytimg.com/vi/N21Kmers8QY/mqdefault.jpg",
-      "izlenme": 425402,
+      "izlenme": 433261,
       "sure": 181,
       "canli": false
     },
@@ -184,7 +184,7 @@
       "kanalId": "UCZfOWuGRCBIW75310IXrrtg",
       "tarih": "2026-12-11T02:14:46Z",
       "resim": "https://i.ytimg.com/vi/P7fzq4GbT1c/mqdefault.jpg",
-      "izlenme": 17118,
+      "izlenme": 26019,
       "sure": 68,
       "canli": false
     },
@@ -195,7 +195,7 @@
       "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
       "tarih": "2026-12-10T15:53:39Z",
       "resim": "https://i.ytimg.com/vi/6mSRiM6RbNE/mqdefault.jpg",
-      "izlenme": 112563,
+      "izlenme": 126839,
       "sure": 1386,
       "canli": false
     },
@@ -206,19 +206,19 @@
       "kanalId": "UCs_EMrsfDodxiCIrmCFaCuQ",
       "tarih": "2026-12-08T10:00:02Z",
       "resim": "https://i.ytimg.com/vi/Evh56Q5u7ow/mqdefault.jpg",
-      "izlenme": 180566,
+      "izlenme": 184390,
       "sure": 240,
       "canli": false
     },
     {
-      "id": "o2R2GN9-pLg",
-      "baslik": "Avengers Doomsday Yeni Sahneler Ve Tanıtım Fragmanları İnceleme! THOR VS FANTASTİK DÖRTLÜ",
-      "kanal": "doguqn STUDIOS",
-      "kanalId": "UCjKSkUQFZYnhYxXIGDHJxyA",
-      "tarih": "2026-12-08T15:08:15Z",
-      "resim": "https://i.ytimg.com/vi/o2R2GN9-pLg/mqdefault.jpg",
-      "izlenme": 171839,
-      "sure": 592,
+      "id": "wtjGNj3tBtg",
+      "baslik": "God of War Laufey - Story Trailer | PS5 Games",
+      "kanal": "PlayStation",
+      "kanalId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+      "tarih": "2026-12-11T02:19:48Z",
+      "resim": "https://i.ytimg.com/vi/wtjGNj3tBtg/mqdefault.jpg",
+      "izlenme": 586397,
+      "sure": 157,
       "canli": false
     },
     {
@@ -228,7 +228,7 @@
       "kanalId": "UCbaLwi1xl2wUNNZycbfQdIg",
       "tarih": "2026-12-10T12:30:35Z",
       "resim": "https://i.ytimg.com/vi/s4v8QHcHrik/mqdefault.jpg",
-      "izlenme": 223986,
+      "izlenme": 234148,
       "sure": 1629,
       "canli": false
     },
@@ -239,107 +239,8 @@
       "kanalId": "UC0448Mc4hBnGLiEvSYFm6bQ",
       "tarih": "2026-12-09T05:57:07Z",
       "resim": "https://i.ytimg.com/vi/ft6NPM1YVdY/mqdefault.jpg",
-      "izlenme": 58769,
+      "izlenme": 62225,
       "sure": 229,
-      "canli": false
-    },
-    {
-      "id": "iUmHyeNfcXo",
-      "baslik": "Avengers: Doomsday | In Theaters December 18",
-      "kanal": "Marvel Entertainment",
-      "kanalId": "UCvC4D8onUfXzvjTOM-dBfEA",
-      "tarih": "2026-12-08T02:57:18Z",
-      "resim": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
-      "izlenme": 9763233,
-      "sure": 60,
-      "canli": false
-    },
-    {
-      "id": "M31S001U6oM",
-      "baslik": "ŞAMPİYON BELLİ OLABİLİR | Gukesh vs Sindarov | Salesforce FIDE Dünya Satranç Şampiyonası 13.Oyun",
-      "kanal": "Chesscom Türkçe",
-      "kanalId": "UCTQbZcv-4ImPg9rC9jIjzpQ",
-      "tarih": "2026-12-10T19:58:25Z",
-      "resim": "https://i.ytimg.com/vi/M31S001U6oM/mqdefault.jpg",
-      "izlenme": 395898,
-      "sure": 20928,
-      "canli": false
-    },
-    {
-      "id": "Qwr4RyYfZTE",
-      "baslik": "Ayrılsak Ölürüz Biz (İlk Versiyon)",
-      "kanal": "Taner KAYA - Topic",
-      "kanalId": "UCVEPY-HrJZ1e8hIZ3QdCC8w",
-      "tarih": "2026-12-08T12:33:33Z",
-      "resim": "https://i.ytimg.com/vi/Qwr4RyYfZTE/mqdefault.jpg",
-      "izlenme": 104626,
-      "sure": 261,
-      "canli": false
-    },
-    {
-      "id": "wtjGNj3tBtg",
-      "baslik": "God of War Laufey - Story Trailer | PS5 Games",
-      "kanal": "PlayStation",
-      "kanalId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
-      "tarih": "2026-12-11T02:19:48Z",
-      "resim": "https://i.ytimg.com/vi/wtjGNj3tBtg/mqdefault.jpg",
-      "izlenme": 499721,
-      "sure": 157,
-      "canli": false
-    },
-    {
-      "id": "p5GVXWhanBI",
-      "baslik": "EVİMİZİ SU BASTI! (ben yaptım)",
-      "kanal": "Lia",
-      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
-      "tarih": "2026-12-10T12:00:08Z",
-      "resim": "https://i.ytimg.com/vi/p5GVXWhanBI/mqdefault.jpg",
-      "izlenme": 147677,
-      "sure": 1378,
-      "canli": false
-    },
-    {
-      "id": "QF0RxIrT0M4",
-      "baslik": "Ayrılamıyorum Senden (Remix)",
-      "kanal": "Gizem Kara - Topic",
-      "kanalId": "UCFDi-mssq0ydFo619sYN7pw",
-      "tarih": "2026-12-03T10:00:39Z",
-      "resim": "https://i.ytimg.com/vi/QF0RxIrT0M4/mqdefault.jpg",
-      "izlenme": 202297,
-      "sure": 154,
-      "canli": false
-    },
-    {
-      "id": "vYgOdneIPF0",
-      "baslik": "Sonic 4 Detaylı Fragman İncelemesi! En İyi Film Geliyor!",
-      "kanal": "Talha 1991",
-      "kanalId": "UCUUAblM5IxY0XFRMPTBVQRA",
-      "tarih": "2026-12-10T13:34:01Z",
-      "resim": "https://i.ytimg.com/vi/vYgOdneIPF0/mqdefault.jpg",
-      "izlenme": 29321,
-      "sure": 639,
-      "canli": false
-    },
-    {
-      "id": "KBgUGM6eIV4",
-      "baslik": "1 TL vs 1.000.000.000 TL SU KAYDIRAĞI! - Minecraft",
-      "kanal": "Lia Minecraft",
-      "kanalId": "UCdZLjkrowEWbUQQycBxr1SQ",
-      "tarih": "2026-12-10T13:30:01Z",
-      "resim": "https://i.ytimg.com/vi/KBgUGM6eIV4/mqdefault.jpg",
-      "izlenme": 128018,
-      "sure": 1422,
-      "canli": false
-    },
-    {
-      "id": "qM9_BsaL4lY",
-      "baslik": "Aklı Duman",
-      "kanal": "Ozbi - Topic",
-      "kanalId": "UCybubVuwcyd0LXAxzjyrZiQ",
-      "tarih": "2026-12-10T10:00:21Z",
-      "resim": "https://i.ytimg.com/vi/qM9_BsaL4lY/mqdefault.jpg",
-      "izlenme": 14641,
-      "sure": 201,
       "canli": false
     },
     {
@@ -349,19 +250,19 @@
       "kanalId": "UCbu2SsF-Or3Rsn3NxqODImw",
       "tarih": "2026-12-11T04:52:22Z",
       "resim": "https://i.ytimg.com/vi/OtEpPJTBTVQ/mqdefault.jpg",
-      "izlenme": 608381,
+      "izlenme": 836544,
       "sure": 3046,
       "canli": false
     },
     {
-      "id": "FhuRKRA0Xro",
-      "baslik": "OKÇU KRALİÇE EVRİMİ + RASTGELE DESTE",
-      "kanal": "SeeOk",
-      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
-      "tarih": "2026-12-10T14:12:51Z",
-      "resim": "https://i.ytimg.com/vi/FhuRKRA0Xro/mqdefault.jpg",
-      "izlenme": 164289,
-      "sure": 1248,
+      "id": "M31S001U6oM",
+      "baslik": "ŞAMPİYON BELLİ OLABİLİR | Gukesh vs Sindarov | Salesforce FIDE Dünya Satranç Şampiyonası 13.Oyun",
+      "kanal": "Chesscom Türkçe",
+      "kanalId": "UCTQbZcv-4ImPg9rC9jIjzpQ",
+      "tarih": "2026-12-10T19:58:25Z",
+      "resim": "https://i.ytimg.com/vi/M31S001U6oM/mqdefault.jpg",
+      "izlenme": 396565,
+      "sure": 20928,
       "canli": false
     },
     {
@@ -371,8 +272,41 @@
       "kanalId": "UCX5v_ANc8F5n0zpWG0ZuYNg",
       "tarih": "2026-12-10T11:31:01Z",
       "resim": "https://i.ytimg.com/vi/xYaDDbzozz0/mqdefault.jpg",
-      "izlenme": 29639,
+      "izlenme": 39000,
       "sure": 122,
+      "canli": false
+    },
+    {
+      "id": "o2R2GN9-pLg",
+      "baslik": "Avengers Doomsday Yeni Sahneler Ve Tanıtım Fragmanları İnceleme! THOR VS FANTASTİK DÖRTLÜ",
+      "kanal": "doguqn STUDIOS",
+      "kanalId": "UCjKSkUQFZYnhYxXIGDHJxyA",
+      "tarih": "2026-12-08T15:08:15Z",
+      "resim": "https://i.ytimg.com/vi/o2R2GN9-pLg/mqdefault.jpg",
+      "izlenme": 172435,
+      "sure": 592,
+      "canli": false
+    },
+    {
+      "id": "p5GVXWhanBI",
+      "baslik": "EVİMİZİ SU BASTI! (ben yaptım)",
+      "kanal": "Lia",
+      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
+      "tarih": "2026-12-10T12:00:08Z",
+      "resim": "https://i.ytimg.com/vi/p5GVXWhanBI/mqdefault.jpg",
+      "izlenme": 154870,
+      "sure": 1378,
+      "canli": false
+    },
+    {
+      "id": "qM9_BsaL4lY",
+      "baslik": "Aklı Duman",
+      "kanal": "Ozbi - Topic",
+      "kanalId": "UCybubVuwcyd0LXAxzjyrZiQ",
+      "tarih": "2026-12-10T10:00:21Z",
+      "resim": "https://i.ytimg.com/vi/qM9_BsaL4lY/mqdefault.jpg",
+      "izlenme": 18315,
+      "sure": 201,
       "canli": false
     },
     {
@@ -382,8 +316,41 @@
       "kanalId": "UCS2iGSouOopNHXFBcWtBQiA",
       "tarih": "2026-12-11T04:48:48Z",
       "resim": "https://i.ytimg.com/vi/vaRgPK7ZuRs/mqdefault.jpg",
-      "izlenme": 319267,
+      "izlenme": 440914,
       "sure": 88,
+      "canli": false
+    },
+    {
+      "id": "KBgUGM6eIV4",
+      "baslik": "1 TL vs 1.000.000.000 TL SU KAYDIRAĞI! - Minecraft",
+      "kanal": "Lia Minecraft",
+      "kanalId": "UCdZLjkrowEWbUQQycBxr1SQ",
+      "tarih": "2026-12-10T13:30:01Z",
+      "resim": "https://i.ytimg.com/vi/KBgUGM6eIV4/mqdefault.jpg",
+      "izlenme": 133419,
+      "sure": 1422,
+      "canli": false
+    },
+    {
+      "id": "Qwr4RyYfZTE",
+      "baslik": "Ayrılsak Ölürüz Biz (İlk Versiyon)",
+      "kanal": "Taner KAYA - Topic",
+      "kanalId": "UCVEPY-HrJZ1e8hIZ3QdCC8w",
+      "tarih": "2026-12-08T12:33:33Z",
+      "resim": "https://i.ytimg.com/vi/Qwr4RyYfZTE/mqdefault.jpg",
+      "izlenme": 108547,
+      "sure": 261,
+      "canli": false
+    },
+    {
+      "id": "vYgOdneIPF0",
+      "baslik": "Sonic 4 Detaylı Fragman İncelemesi! En İyi Film Geliyor!",
+      "kanal": "Talha 1991",
+      "kanalId": "UCUUAblM5IxY0XFRMPTBVQRA",
+      "tarih": "2026-12-10T13:34:01Z",
+      "resim": "https://i.ytimg.com/vi/vYgOdneIPF0/mqdefault.jpg",
+      "izlenme": 30864,
+      "sure": 639,
       "canli": false
     },
     {
@@ -393,19 +360,52 @@
       "kanalId": "UCRZglZD3Zbz6fgz5IzMXcGg",
       "tarih": "2026-12-11T04:36:31Z",
       "resim": "https://i.ytimg.com/vi/ayDRAZLZmv0/mqdefault.jpg",
-      "izlenme": 114141,
+      "izlenme": 124133,
       "sure": 19148,
       "canli": false
     },
     {
-      "id": "9lXezLdMnGw",
-      "baslik": "Bundan Boyle Yol Yok",
-      "kanal": "ronixd34 - Topic",
-      "kanalId": "UCQvlhqrF4f0q4MyHYa4SJ-w",
-      "tarih": "2026-12-04T06:06:56Z",
-      "resim": "https://i.ytimg.com/vi/9lXezLdMnGw/mqdefault.jpg",
-      "izlenme": 171384,
-      "sure": 189,
+      "id": "QF0RxIrT0M4",
+      "baslik": "Ayrılamıyorum Senden (Remix)",
+      "kanal": "Gizem Kara - Topic",
+      "kanalId": "UCFDi-mssq0ydFo619sYN7pw",
+      "tarih": "2026-12-03T10:00:39Z",
+      "resim": "https://i.ytimg.com/vi/QF0RxIrT0M4/mqdefault.jpg",
+      "izlenme": 205710,
+      "sure": 154,
+      "canli": false
+    },
+    {
+      "id": "iUmHyeNfcXo",
+      "baslik": "Avengers: Doomsday | In Theaters December 18",
+      "kanal": "Marvel Entertainment",
+      "kanalId": "UCvC4D8onUfXzvjTOM-dBfEA",
+      "tarih": "2026-12-08T02:57:18Z",
+      "resim": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
+      "izlenme": 9837772,
+      "sure": 60,
+      "canli": false
+    },
+    {
+      "id": "FhuRKRA0Xro",
+      "baslik": "OKÇU KRALİÇE EVRİMİ + RASTGELE DESTE",
+      "kanal": "SeeOk",
+      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
+      "tarih": "2026-12-10T14:12:51Z",
+      "resim": "https://i.ytimg.com/vi/FhuRKRA0Xro/mqdefault.jpg",
+      "izlenme": 169693,
+      "sure": 1248,
+      "canli": false
+    },
+    {
+      "id": "TgWrA-f48Rc",
+      "baslik": "Gözlerin",
+      "kanal": "Cem Adrian - Topic",
+      "kanalId": "UCeCim6X1nQhGJ0wfQ9pBw8w",
+      "tarih": "2026-12-09T10:00:06Z",
+      "resim": "https://i.ytimg.com/vi/TgWrA-f48Rc/mqdefault.jpg",
+      "izlenme": 23025,
+      "sure": 233,
       "canli": false
     },
     {
@@ -415,7 +415,7 @@
       "kanalId": "UCx-KWLTKlB83hDI6UKECtJQ",
       "tarih": "2026-12-10T16:00:10Z",
       "resim": "https://i.ytimg.com/vi/FO7n-DOtRaQ/mqdefault.jpg",
-      "izlenme": 4975282,
+      "izlenme": 5175320,
       "sure": 87,
       "canli": false
     },
@@ -426,19 +426,19 @@
       "kanalId": "UCKyasU_ct-abyrElyMt09tg",
       "tarih": "2026-12-10T15:12:00Z",
       "resim": "https://i.ytimg.com/vi/PzSCefBCyiU/mqdefault.jpg",
-      "izlenme": 136011,
+      "izlenme": 146551,
       "sure": 1279,
       "canli": false
     },
     {
-      "id": "TgWrA-f48Rc",
-      "baslik": "Gözlerin",
-      "kanal": "Cem Adrian - Topic",
-      "kanalId": "UCeCim6X1nQhGJ0wfQ9pBw8w",
-      "tarih": "2026-12-09T10:00:06Z",
-      "resim": "https://i.ytimg.com/vi/TgWrA-f48Rc/mqdefault.jpg",
-      "izlenme": 21039,
-      "sure": 233,
+      "id": "9lXezLdMnGw",
+      "baslik": "Bundan Boyle Yol Yok",
+      "kanal": "ronixd34 - Topic",
+      "kanalId": "UCQvlhqrF4f0q4MyHYa4SJ-w",
+      "tarih": "2026-12-04T06:06:56Z",
+      "resim": "https://i.ytimg.com/vi/9lXezLdMnGw/mqdefault.jpg",
+      "izlenme": 180572,
+      "sure": 189,
       "canli": false
     },
     {
@@ -448,7 +448,7 @@
       "kanalId": "UCjmJDM5pRKbUlVIzDYYWb6g",
       "tarih": "2026-12-08T16:59:10Z",
       "resim": "https://i.ytimg.com/vi/7-H5jiGZeTM/mqdefault.jpg",
-      "izlenme": 24114741,
+      "izlenme": 24308832,
       "sure": 176,
       "canli": false
     },
@@ -459,7 +459,7 @@
       "kanalId": "UClSRQHOTv8551MUhNrtah2A",
       "tarih": "2026-12-09T14:01:55Z",
       "resim": "https://i.ytimg.com/vi/ZuY8AFj2ox4/mqdefault.jpg",
-      "izlenme": 239861,
+      "izlenme": 245331,
       "sure": 1393,
       "canli": false
     },
@@ -470,7 +470,7 @@
       "kanalId": "UCDRRSfMafziqkQptMejhsQw",
       "tarih": "2026-12-10T10:02:36Z",
       "resim": "https://i.ytimg.com/vi/yDLLDtCPMIE/mqdefault.jpg",
-      "izlenme": 20832,
+      "izlenme": 23312,
       "sure": 158,
       "canli": false
     },
@@ -481,7 +481,7 @@
       "kanalId": "UC8iCQxH-_nzjZFRcJY8I_bQ",
       "tarih": "2026-12-08T12:07:21Z",
       "resim": "https://i.ytimg.com/vi/XeLbXddZPdk/mqdefault.jpg",
-      "izlenme": 177501,
+      "izlenme": 178763,
       "sure": 166,
       "canli": false
     },
@@ -492,7 +492,7 @@
       "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
       "tarih": "2026-12-10T14:03:15Z",
       "resim": "https://i.ytimg.com/vi/VD0wFnnE8X0/mqdefault.jpg",
-      "izlenme": 156770,
+      "izlenme": 163648,
       "sure": 1037,
       "canli": false
     },
@@ -503,8 +503,41 @@
       "kanalId": "UCDvdviZboW0-gLOIenyPBKw",
       "tarih": "2026-12-02T13:31:15Z",
       "resim": "https://i.ytimg.com/vi/TybWyIFdS9M/mqdefault.jpg",
-      "izlenme": 33662,
+      "izlenme": 36452,
       "sure": 212,
+      "canli": false
+    },
+    {
+      "id": "gkBKupFHmWc",
+      "baslik": "Injustice 3 | Official Reveal Trailer",
+      "kanal": "Injustice",
+      "kanalId": "UCM7EG1_z6zNJdjAYsyTuCyg",
+      "tarih": "2026-12-11T03:50:24Z",
+      "resim": "https://i.ytimg.com/vi/gkBKupFHmWc/mqdefault.jpg",
+      "izlenme": 1935994,
+      "sure": 166,
+      "canli": false
+    },
+    {
+      "id": "-85Tp-S0s1I",
+      "baslik": "Help Hay Day Complete This Holiday Delivery!",
+      "kanal": "Hay Day",
+      "kanalId": "UCBrMq7wkdPWb3PxR-GUR61A",
+      "tarih": "2026-12-11T08:39:17Z",
+      "resim": "https://i.ytimg.com/vi/-85Tp-S0s1I/mqdefault.jpg",
+      "izlenme": 270024,
+      "sure": 110,
+      "canli": false
+    },
+    {
+      "id": "Y5ZZF3IdqSU",
+      "baslik": "FADIL AYDIN | VAV MİSALİ (AKUSTİK)",
+      "kanal": "FADIL AYDIN",
+      "kanalId": "UCe0ws3-m8JYWIuQcOfwhhBQ",
+      "tarih": "2026-12-08T17:36:39Z",
+      "resim": "https://i.ytimg.com/vi/Y5ZZF3IdqSU/mqdefault.jpg",
+      "izlenme": 85116,
+      "sure": 263,
       "canli": false
     },
     {
@@ -514,41 +547,8 @@
       "kanalId": "UCC2WX81SKnhj7utVypKTzyQ",
       "tarih": "2026-12-04T10:00:30Z",
       "resim": "https://i.ytimg.com/vi/ZRHQO-A--xo/mqdefault.jpg",
-      "izlenme": 515869,
+      "izlenme": 517077,
       "sure": 15,
-      "canli": false
-    },
-    {
-      "id": "mZ5DAM58_5g",
-      "baslik": "HAMSİ ve LOST'UN HESAPLARINI FULLEDİM!! 😱 S2G İLE UCUZ, ORTA, PAHALI #2 - PUBG Mobile",
-      "kanal": "Barış G",
-      "kanalId": "UCCmDxZyqH2pdVQ7HkHnjD3Q",
-      "tarih": "2026-12-10T11:09:33Z",
-      "resim": "https://i.ytimg.com/vi/mZ5DAM58_5g/mqdefault.jpg",
-      "izlenme": 145294,
-      "sure": 1888,
-      "canli": false
-    },
-    {
-      "id": "svxitTYrwj4",
-      "baslik": "BLOK3 - Bir Fidan Gibi",
-      "kanal": "Anatolian Split - Topic",
-      "kanalId": "UCygeW01WrEjtev2haS_zLcg",
-      "tarih": "2026-12-07T18:06:40Z",
-      "resim": "https://i.ytimg.com/vi/svxitTYrwj4/mqdefault.jpg",
-      "izlenme": 130956,
-      "sure": 175,
-      "canli": false
-    },
-    {
-      "id": "NmhPnuzCcqk",
-      "baslik": "Knights of the Old Republic Remake™ | Announcement Trailer",
-      "kanal": "Star Wars",
-      "kanalId": "UCZGYJFUizSax-yElQaFDp5Q",
-      "tarih": "2026-12-11T04:02:31Z",
-      "resim": "https://i.ytimg.com/vi/NmhPnuzCcqk/mqdefault.jpg",
-      "izlenme": 743431,
-      "sure": 132,
       "canli": false
     }
   ]
