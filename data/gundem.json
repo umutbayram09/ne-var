@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-11T01:09:51.598Z",
+  "guncelleme": "2026-12-11T03:07:29.911Z",
   "olaylar": [
+    {
+      "id": "esik-100000-OxAv-MUkXII",
+      "tur": "esik",
+      "metin": "Yemek.com kanalının “Milyonlarca İzlenen Bu Tarif Gerçekten Güzel Mi 🤔🍌 #yemekcom” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T03:07:29.911Z",
+      "videoId": "OxAv-MUkXII",
+      "baslik": "Milyonlarca İzlenen Bu Tarif Gerçekten Güzel Mi 🤔🍌 #yemekcom",
+      "kanal": "Yemek.com",
+      "kanalId": "UCWA2nh0yrIMC6uG0hfbucRQ",
+      "resim": "https://i.ytimg.com/vi/OxAv-MUkXII/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-vo2iOxT2Obw",
       "tur": "esik",
@@ -2310,39 +2321,6 @@
       "kanal": "YusufTe 2",
       "kanalId": "UCgJjiIX6eI9rVS_e6yND1zw",
       "resim": "https://i.ytimg.com/vi/EK-9K2LtHNw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-u2dbWlBajl8",
-      "tur": "esik",
-      "metin": "TRT SPOR kanalının “Şampiyonlar Ligi 6. Hafta | AEK Atina - Galatasaray (Özet)” videosu 3 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T02:15:35.055Z",
-      "videoId": "u2dbWlBajl8",
-      "baslik": "Şampiyonlar Ligi 6. Hafta | AEK Atina - Galatasaray (Özet)",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/u2dbWlBajl8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Wf8YLg_VyAk",
-      "tur": "esik",
-      "metin": "TRT SPOR kanalının “Şampiyonlar Ligi 6. Hafta | Aston Villa - Paris Saint Germain (Özet)” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T02:15:35.055Z",
-      "videoId": "Wf8YLg_VyAk",
-      "baslik": "Şampiyonlar Ligi 6. Hafta | Aston Villa - Paris Saint Germain (Özet)",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/Wf8YLg_VyAk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Lhcs80jI3EU",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Cem Yılmaz, Yılmaz Erdoğan… O filmlerin arkasındaki isim hayatını kaybetti!” videosu 14 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T02:15:35.055Z",
-      "videoId": "Lhcs80jI3EU",
-      "baslik": "Cem Yılmaz, Yılmaz Erdoğan… O filmlerin arkasındaki isim hayatını kaybetti!",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/Lhcs80jI3EU/mqdefault.jpg"
     }
   ]
 }
