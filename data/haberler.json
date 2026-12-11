@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-11T05:47:07.778Z",
+  "guncelleme": "2026-12-11T07:49:26.730Z",
   "haberler": [
+    {
+      "baslik": "YouTube simgesi değiştirme özelliği geldi",
+      "link": "https://shiftdelete.net/youtube-premium-uygulama-simgesi-degistirme",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-11T07:41:55.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/11/youtube-premium-yeni-uygulama-simgeleri-kapak.jpg",
+      "ozet": "YouTube, Android ve iPhone uygulamasına simge değiştirme özelliğini getirdi. Premium üyeler eski TV simgesi ve klasik logo dahil 7 yeni tasarım arasından seçim yapabiliyor.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "YouTube sesli kitap dönemini başlattı",
+      "link": "https://shiftdelete.net/youtube-sesli-kitap-books-sayfasi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-11T06:38:55.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/11/youtube-books-sesli-kitap-kapak.jpg",
+      "ozet": "YouTube sesli kitap ve kitap videolarını Books sayfasında topladı. ABD'de açılan sayfada INaudio ve Podium gibi yayıncılardan gelen tam sesli kitaplar ücretsiz dinlenebiliyor.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Aytaç Şaşmaz: Aşıksam dibine kadar severim",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/aytac-sasmaz-asiksam-dibine-kadar-severim-43409940",
@@ -80,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 64,
       "adet": 1
     },
     {
@@ -153,7 +173,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 3
     },
     {
       "kaynak": "Webrazzi",
