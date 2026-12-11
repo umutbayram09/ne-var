@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-11T07:49:26.730Z",
+  "guncelleme": "2026-12-11T09:52:27.565Z",
   "haberler": [
+    {
+      "baslik": "Enes Batur hakkında karar",
+      "link": "https://www.haberturk.com/magazin/enes-batur-hakkinda-karar-3861599",
+      "kaynak": "Habertürk",
+      "konu": "Gündem",
+      "tarih": "2026-12-11T09:25:36.000Z",
+      "resim": "https://im.haberturk.com/l/2026/02/13/ver1770989265/3861599/jpg/1920x1080",
+      "ozet": "Uyuşturucu soruşturması kapsamında gözaltına alınan Enes Batur hakkında karar çıktı. Batur, 'uyuşturucu kullanma' suçundan yurt dışına çıkış yasağı şeklinde adli kontrol şartıyla serbest bırakıldı",
+      "eslesen": "enes batur"
+    },
     {
       "baslik": "YouTube simgesi değiştirme özelliği geldi",
       "link": "https://shiftdelete.net/youtube-premium-uygulama-simgesi-degistirme",
@@ -100,7 +110,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 68,
       "adet": 1
     },
     {
@@ -109,7 +119,7 @@
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sözcü",
