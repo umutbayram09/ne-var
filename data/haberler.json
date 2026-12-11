@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-11T09:52:27.565Z",
+  "guncelleme": "2026-12-11T11:35:12.755Z",
   "haberler": [
+    {
+      "baslik": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
+      "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-5-5-milyondan-fazla-izlendi/4155675",
+      "kaynak": "Anadolu Ajansı",
+      "konu": "Gündem",
+      "tarih": "2026-12-11T11:29:01.000Z",
+      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_346026ca193cf7bb272413438a91992e.jpg",
+      "ozet": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Enes Batur hakkında karar",
       "link": "https://www.haberturk.com/magazin/enes-batur-hakkinda-karar-3861599",
@@ -79,7 +89,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "TRT Haber",
@@ -110,7 +120,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 68,
+      "okunan": 67,
       "adet": 1
     },
     {
