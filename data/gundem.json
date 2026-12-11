@@ -1,6 +1,160 @@
 {
-  "guncelleme": "2026-12-11T17:56:22.412Z",
+  "guncelleme": "2026-12-11T19:00:44.995Z",
   "olaylar": [
+    {
+      "id": "plan-j36srnoevhA",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cumartesi 19:50 için canlı yayın planladı: “Nedim Bayhan ile Haber Bülteni”",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "j36srnoevhA",
+      "baslik": "Nedim Bayhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/j36srnoevhA/mqdefault.jpg?v=6b1c3f76"
+    },
+    {
+      "id": "plan-2z9RA3hpCPc",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cumartesi 14:50 için canlı yayın planladı: “Nagihan Turhan ile Haber Bülteni”",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "2z9RA3hpCPc",
+      "baslik": "Nagihan Turhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/2z9RA3hpCPc/mqdefault.jpg?v=6b1c3f01"
+    },
+    {
+      "id": "plan-QZ_r6o0R0n0",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cumartesi 08:50 için canlı yayın planladı: “Gülinay Selçuk ile Haber Bülteni”",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "QZ_r6o0R0n0",
+      "baslik": "Gülinay Selçuk ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/QZ_r6o0R0n0/mqdefault.jpg?v=6b1c3e5e"
+    },
+    {
+      "id": "canli-OHnpSPU3-GQ",
+      "tur": "canli",
+      "metin": "Rabona canlı yayına başladı: “YABANCI SORUNU! TRANSFER GÜNDEMİ! KRİZ YOK, REÇETE VAR! LEVERKUSEN 4 BEŞİKTAŞ 0”",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "OHnpSPU3-GQ",
+      "baslik": "YABANCI SORUNU! TRANSFER GÜNDEMİ! KRİZ YOK, REÇETE VAR! LEVERKUSEN 4 BEŞİKTAŞ 0",
+      "kanal": "Rabona",
+      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
+      "resim": "https://i.ytimg.com/vi/OHnpSPU3-GQ/mqdefault.jpg?v=6b1be838"
+    },
+    {
+      "id": "esik-100000-4vx870IMEcE",
+      "tur": "esik",
+      "metin": "Atik Ailesi kanalının “SABAH UYANDIĞIMIZDA HER ŞEY KARA GÖMÜLMÜŞTÜ” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "4vx870IMEcE",
+      "baslik": "SABAH UYANDIĞIMIZDA HER ŞEY KARA GÖMÜLMÜŞTÜ",
+      "kanal": "Atik Ailesi",
+      "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
+      "resim": "https://i.ytimg.com/vi/4vx870IMEcE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-P9X2FfajGEU",
+      "tur": "esik",
+      "metin": "Ferited kanalının “Verity Topları Buldum - Minecraft” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "P9X2FfajGEU",
+      "baslik": "Verity Topları Buldum - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/P9X2FfajGEU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-DrdbnGA2FRQ",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “GECE 3'te ALKIŞLAYAN KEDİ AİLESİ EVİMİZİ ELE GEÇİRDİ” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "DrdbnGA2FRQ",
+      "baslik": "GECE 3'te ALKIŞLAYAN KEDİ AİLESİ EVİMİZİ ELE GEÇİRDİ",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/DrdbnGA2FRQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-gRitTWxp258",
+      "tur": "esik",
+      "metin": "Orkun Işıtmak kanalının “GECE GİZLİCE SAVAŞ SIĞINAĞINA GİRMEK! (FRANSA)” videosu 5 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "gRitTWxp258",
+      "baslik": "GECE GİZLİCE SAVAŞ SIĞINAĞINA GİRMEK! (FRANSA)",
+      "kanal": "Orkun Işıtmak",
+      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
+      "resim": "https://i.ytimg.com/vi/gRitTWxp258/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-U8H_FT6jVyc",
+      "tur": "esik",
+      "metin": "DW Türkçe kanalının “Almanya'da sıra dışı olay, iş bulamadıkça milyoner oldu” videosu 7 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "U8H_FT6jVyc",
+      "baslik": "Almanya'da sıra dışı olay, iş bulamadıkça milyoner oldu",
+      "kanal": "DW Türkçe",
+      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
+      "resim": "https://i.ytimg.com/vi/U8H_FT6jVyc/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-vGYsgTA9aok",
+      "tur": "esik",
+      "metin": "Nefis Yemek Tarifleri kanalının “Portakallı Anne Kurabiyesi Tarifi 🍊🧡 Nefis Yemek Tarifleri #shorts #nefisyemektarifleri” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "vGYsgTA9aok",
+      "baslik": "Portakallı Anne Kurabiyesi Tarifi 🍊🧡 Nefis Yemek Tarifleri #shorts #nefisyemektarifleri",
+      "kanal": "Nefis Yemek Tarifleri",
+      "kanalId": "UCeh3XQszWO6lLdKz_SZmm1Q",
+      "resim": "https://i.ytimg.com/vi/vGYsgTA9aok/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000--98iY1V__Dk",
+      "tur": "esik",
+      "metin": "IGN kanalının “The Witcher 4 - Official Story Trailer | The Game Awards 2026” videosu 18 saatte 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "-98iY1V__Dk",
+      "baslik": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+      "kanal": "IGN",
+      "kanalId": "UCKy1dAqELo0zrOtPkf0eTMw",
+      "resim": "https://i.ytimg.com/vi/-98iY1V__Dk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-NxzZjZf98mQ",
+      "tur": "esik",
+      "metin": "PUBG MOBILE Türkiye kanalının “[EN] 2026 PMGC Grand Finals | Day 1 | PUBG MOBILE Global Championship” videosu 2 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "NxzZjZf98mQ",
+      "baslik": "[EN] 2026 PMGC Grand Finals | Day 1 | PUBG MOBILE Global Championship",
+      "kanal": "PUBG MOBILE Türkiye",
+      "kanalId": "UCbirTc2eA8spyfd2Y8Ak6lg",
+      "resim": "https://i.ytimg.com/vi/NxzZjZf98mQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-OgKx2cHO1bI",
+      "tur": "esik",
+      "metin": "Amigo kanalının “2026 PMGC BÜYÜK FİNALLER 1.GÜN !!  | AMİGO PUBG MOBİLE  #pubgmobile” videosu 2 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "OgKx2cHO1bI",
+      "baslik": "2026 PMGC BÜYÜK FİNALLER 1.GÜN !!  | AMİGO PUBG MOBİLE  #pubgmobile",
+      "kanal": "Amigo",
+      "kanalId": "UCQFTJStVpqfJ86eZPKm8Xww",
+      "resim": "https://i.ytimg.com/vi/OgKx2cHO1bI/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-0zrt-6cSVm8",
+      "tur": "esik",
+      "metin": "ILHAN kanalının “WILSON BENI YUKARIYA ÇIKARTTI - HELLO NEIGHBOR MODS” videosu 9 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T19:00:44.995Z",
+      "videoId": "0zrt-6cSVm8",
+      "baslik": "WILSON BENI YUKARIYA ÇIKARTTI - HELLO NEIGHBOR MODS",
+      "kanal": "ILHAN",
+      "kanalId": "UCehg_Okbe44UoDimFFwNB1A",
+      "resim": "https://i.ytimg.com/vi/0zrt-6cSVm8/mqdefault.jpg"
+    },
     {
       "id": "trend-UNwlKlAJFEg",
       "tur": "trend",
@@ -2409,138 +2563,6 @@
       "kanal": "SeseGel",
       "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
       "resim": "https://i.ytimg.com/vi/Ai553Mx5tWM/mqdefault.jpg"
-    },
-    {
-      "id": "trend-EHwZdy7_4r8",
-      "tur": "trend",
-      "metin": "United International Pictures kanalının “KİRPİ SONIC 4 | Türkçe Dublajlı Birinci Fragman” videosu trendlere 5. sıradan girdi.",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "EHwZdy7_4r8",
-      "baslik": "KİRPİ SONIC 4 | Türkçe Dublajlı Birinci Fragman",
-      "kanal": "United International Pictures",
-      "kanalId": "UCe8gBe_265Bn06NBHAig-gw",
-      "resim": "https://i.ytimg.com/vi/EHwZdy7_4r8/mqdefault.jpg"
-    },
-    {
-      "id": "trend-IbsjMuY5O_o",
-      "tur": "trend",
-      "metin": "Enis Kirazoglu kanalının “GTA 6 100 SAAT OYNADIM! BİTTİ” videosu trendlere 9. sıradan girdi.",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "IbsjMuY5O_o",
-      "baslik": "GTA 6 100 SAAT OYNADIM! BİTTİ",
-      "kanal": "Enis Kirazoglu",
-      "kanalId": "UCXin0u5SrVEBjn5LhOoG97A",
-      "resim": "https://i.ytimg.com/vi/IbsjMuY5O_o/mqdefault.jpg"
-    },
-    {
-      "id": "canli-bERWd1K32Pw",
-      "tur": "canli",
-      "metin": "A Haber canlı yayına başladı: “2027'de Asgari Ücret ve Emekli Aylığı Ne Kadar Olacak? 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle | A Haber”",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "bERWd1K32Pw",
-      "baslik": "2027'de Asgari Ücret ve Emekli Aylığı Ne Kadar Olacak? 🔴 #Canlı Yayın ᴴᴰ - Canlı TV İzle | A Haber",
-      "kanal": "A Haber",
-      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
-      "resim": "https://i.ytimg.com/vi/bERWd1K32Pw/mqdefault.jpg?v=6b199424"
-    },
-    {
-      "id": "plan-TT0j3oY_CB0",
-      "tur": "plan",
-      "metin": "Habertürk TV, Çarşamba 23:00 için canlı yayın planladı: “#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV”",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "TT0j3oY_CB0",
-      "baslik": "#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/TT0j3oY_CB0/mqdefault.jpg?v=6b199131"
-    },
-    {
-      "id": "canli-E1da1nEq6Ow",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Sena Alkan ile Açık ve Net - #HabertürkTV”",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "E1da1nEq6Ow",
-      "baslik": "#CANLI - Sena Alkan ile Açık ve Net - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/E1da1nEq6Ow/mqdefault.jpg?v=6b1990bf"
-    },
-    {
-      "id": "canli-m5WutceBqVA",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Manisa AK Parti'ye Mi Geçecek? | CANLI HABER”",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "m5WutceBqVA",
-      "baslik": "Manisa AK Parti'ye Mi Geçecek? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/m5WutceBqVA/mqdefault.jpg?v=6b198d8d"
-    },
-    {
-      "id": "canli-itPELosu-_w",
-      "tur": "canli",
-      "metin": "ShiftDelete.Net canlı yayına başladı: “BİLGİ YARIŞMASI - (Hediyeler çok iyi 😍)”",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "itPELosu-_w",
-      "baslik": "BİLGİ YARIŞMASI - (Hediyeler çok iyi 😍)",
-      "kanal": "ShiftDelete.Net",
-      "kanalId": "UCzNu79N8Lq1wUY52MkhWKSA",
-      "resim": "https://i.ytimg.com/vi/itPELosu-_w/mqdefault.jpg?v=6b1940cf"
-    },
-    {
-      "id": "canli-_-pvvZRGBbY",
-      "tur": "canli",
-      "metin": "Beşiktaş JK canlı yayına başladı: “Bayer 04 Leverkusen- Beşiktaş Maçı Öncesi Basın Toplantısı | Bay Arena”",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "_-pvvZRGBbY",
-      "baslik": "Bayer 04 Leverkusen- Beşiktaş Maçı Öncesi Basın Toplantısı | Bay Arena",
-      "kanal": "Beşiktaş JK",
-      "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
-      "resim": "https://i.ytimg.com/vi/_-pvvZRGBbY/mqdefault.jpg?v=6b191363"
-    },
-    {
-      "id": "esik-100000-IbsjMuY5O_o",
-      "tur": "esik",
-      "metin": "Enis Kirazoglu kanalının “GTA 6 100 SAAT OYNADIM! BİTTİ” videosu 3 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "IbsjMuY5O_o",
-      "baslik": "GTA 6 100 SAAT OYNADIM! BİTTİ",
-      "kanal": "Enis Kirazoglu",
-      "kanalId": "UCXin0u5SrVEBjn5LhOoG97A",
-      "resim": "https://i.ytimg.com/vi/IbsjMuY5O_o/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-7rS4kNqe0q8",
-      "tur": "esik",
-      "metin": "Nevşin Mengü kanalının “Foncu Vekiller Kim? Cezaevinde İtirafçı mı Var? | Bugün Ne Oldu? Nevşin Mengü” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "7rS4kNqe0q8",
-      "baslik": "Foncu Vekiller Kim? Cezaevinde İtirafçı mı Var? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/7rS4kNqe0q8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000--mGmlT6EMkw",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "-mGmlT6EMkw",
-      "baslik": "GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/-mGmlT6EMkw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-3EpKpxh1V3w",
-      "tur": "esik",
-      "metin": "Atik Ailesi kanalının “2 KATLI ÇADIR EVİMİZ🏡” videosu 1 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-09T18:10:34.634Z",
-      "videoId": "3EpKpxh1V3w",
-      "baslik": "2 KATLI ÇADIR EVİMİZ🏡",
-      "kanal": "Atik Ailesi",
-      "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
-      "resim": "https://i.ytimg.com/vi/3EpKpxh1V3w/mqdefault.jpg"
     }
   ]
 }
