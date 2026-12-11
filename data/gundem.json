@@ -1,6 +1,105 @@
 {
-  "guncelleme": "2026-12-11T05:05:51.733Z",
+  "guncelleme": "2026-12-11T07:05:08.086Z",
   "olaylar": [
+    {
+      "id": "trend-U1spxl_wfek",
+      "tur": "trend",
+      "metin": "Ahiyan - Topic kanalının “İyiyim Diyelim” videosu trendlere 4. sıradan girdi.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "U1spxl_wfek",
+      "baslik": "İyiyim Diyelim",
+      "kanal": "Ahiyan - Topic",
+      "kanalId": "UCyxevwlFyqVLuQekVCUXwXg",
+      "resim": "https://i.ytimg.com/vi/U1spxl_wfek/mqdefault.jpg"
+    },
+    {
+      "id": "canli-LQwQwLysG2c",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “A Haber Canlı TV | Son Dakika! 🔴 #Haberler - Gündemde Neler Oluyor? | #Canlı Haber İzle”",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "LQwQwLysG2c",
+      "baslik": "A Haber Canlı TV | Son Dakika! 🔴 #Haberler - Gündemde Neler Oluyor? | #Canlı Haber İzle",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/LQwQwLysG2c/mqdefault.jpg?v=6b1b9f89"
+    },
+    {
+      "id": "canli-Afn9zfXG53M",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Faiz Kararında Jeopolitik Risk Vurgusu! | CANLI HABER”",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "Afn9zfXG53M",
+      "baslik": "Faiz Kararında Jeopolitik Risk Vurgusu! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/Afn9zfXG53M/mqdefault.jpg?v=6b1b915e"
+    },
+    {
+      "id": "esik-100000-3p04n8P1mjY",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 10.12.2026 @masterchefturkiye​” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "3p04n8P1mjY",
+      "baslik": "MasterChef Türkiye | 10.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/3p04n8P1mjY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-qJ6aBdb3m8w",
+      "tur": "esik",
+      "metin": "Mantra  kanalının “Ayakta kupon taklidi🎟️ Misli | #Reklam” videosu 17 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "qJ6aBdb3m8w",
+      "baslik": "Ayakta kupon taklidi🎟️ Misli | #Reklam",
+      "kanal": "Mantra ",
+      "kanalId": "UC28kupTc-n580PhgT1KT2uw",
+      "resim": "https://i.ytimg.com/vi/qJ6aBdb3m8w/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-hydFHWrFWYY",
+      "tur": "esik",
+      "metin": "Saba Tümer kanalının “Helin Kandemir: \"Kırılmamak İçin Esnek Olmak Gerekiyor\" #SabaTümer #short” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "hydFHWrFWYY",
+      "baslik": "Helin Kandemir: \"Kırılmamak İçin Esnek Olmak Gerekiyor\" #SabaTümer #short",
+      "kanal": "Saba Tümer",
+      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
+      "resim": "https://i.ytimg.com/vi/hydFHWrFWYY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000--98iY1V__Dk",
+      "tur": "esik",
+      "metin": "IGN kanalının “The Witcher 4 - Official Story Trailer | The Game Awards 2026” videosu 6 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "-98iY1V__Dk",
+      "baslik": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+      "kanal": "IGN",
+      "kanalId": "UCKy1dAqELo0zrOtPkf0eTMw",
+      "resim": "https://i.ytimg.com/vi/-98iY1V__Dk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-wtjGNj3tBtg",
+      "tur": "esik",
+      "metin": "PlayStation kanalının “God of War Laufey - Story Trailer | PS5 Games” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "wtjGNj3tBtg",
+      "baslik": "God of War Laufey - Story Trailer | PS5 Games",
+      "kanal": "PlayStation",
+      "kanalId": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+      "resim": "https://i.ytimg.com/vi/wtjGNj3tBtg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000-M34P44nuRRc",
+      "tur": "esik",
+      "metin": "Universal Pictures kanalının “How To Train Your Dragon 2 | Official Trailer” videosu 15 saatte 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-11T07:05:08.086Z",
+      "videoId": "M34P44nuRRc",
+      "baslik": "How To Train Your Dragon 2 | Official Trailer",
+      "kanal": "Universal Pictures",
+      "kanalId": "UCq0OueAsdxH6b8nyAspwViw",
+      "resim": "https://i.ytimg.com/vi/M34P44nuRRc/mqdefault.jpg"
+    },
     {
       "id": "zirve-ciyAYVLc6IU",
       "tur": "zirve",
