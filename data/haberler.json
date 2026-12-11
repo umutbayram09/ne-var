@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-12-11T20:48:44.492Z",
+  "guncelleme": "2026-12-11T22:09:19.622Z",
   "haberler": [
-    {
-      "baslik": "Onlar TV’nin erişim engeline itiraz edildi: 'Sansür niteliğinde'",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/onlar-tv-nin-erisim-engeline-itiraz-edildi-sansur-niteliginde-2564061",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-11T12:43:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/b4f7c208-a695-4e83-a1c4-e98b8675dd1e.jpg",
-      "ozet": "Avukat Hüseyin Ersöz, Onlar TV’nin YouTube ve X hesaplarına getirilen erişim engeli kararlarına itiraz ettiklerini açıkladı. Ersöz, kararların yüzlerce içeriğin yanı sıra gelecekte yapılacak yayınları da kapsadığına dikk",
-      "eslesen": "youtube"
-    },
     {
       "baslik": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
       "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-55-milyondan-fazla-izlendi-966250.html",
@@ -29,16 +19,6 @@
       "tarih": "2026-12-11T07:41:55.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/11/youtube-premium-yeni-uygulama-simgeleri-kapak.jpg",
       "ozet": "YouTube, Android ve iPhone uygulamasına simge değiştirme özelliğini getirdi. Premium üyeler eski TV simgesi ve klasik logo dahil 7 yeni tasarım arasından seçim yapabiliyor.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube sesli kitap dönemini başlattı",
-      "link": "https://shiftdelete.net/youtube-sesli-kitap-books-sayfasi",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-11T06:38:55.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/11/youtube-books-sesli-kitap-kapak.jpg",
-      "ozet": "YouTube sesli kitap ve kitap videolarını Books sayfasında topladı. ABD'de açılan sayfada INaudio ve Podium gibi yayıncılardan gelen tam sesli kitaplar ücretsiz dinlenebiliyor.",
       "eslesen": "youtube"
     },
     {
@@ -67,9 +47,9 @@
       "kaynak": "Anadolu Ajansı",
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
-      "durum": "OK",
-      "okunan": 30,
-      "adet": 0
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "fetch failed"
     },
     {
       "kaynak": "TRT Haber",
@@ -100,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 65,
       "adet": 1
     },
     {
@@ -125,7 +105,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "BBC Türkçe",
@@ -173,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
