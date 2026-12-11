@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-11T04:10:11.985Z",
+  "guncelleme": "2026-12-11T05:47:07.778Z",
   "haberler": [
+    {
+      "baslik": "Aytaç Şaşmaz: Aşıksam dibine kadar severim",
+      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/aytac-sasmaz-asiksam-dibine-kadar-severim-43409940",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-11T04:52:03.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1b81710b0ee21195c6a51e.jpg",
+      "ozet": "AYTAÇ Şaşmaz, Saba Tümer’in YouTube programına konuk oldu.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Claude'un yazdığı Winamp klonu Spotify çalıyor",
       "link": "https://shiftdelete.net/claude-code-winamp-klonu-soranix-spotify",
@@ -70,8 +80,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 63,
-      "adet": 2
+      "okunan": 67,
+      "adet": 1
     },
     {
       "kaynak": "Habertürk",
@@ -167,7 +177,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
