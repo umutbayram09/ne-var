@@ -1,6 +1,105 @@
 {
-  "guncelleme": "2026-12-12T08:09:47.471Z",
+  "guncelleme": "2026-12-12T09:50:13.504Z",
   "olaylar": [
+    {
+      "id": "plan-a_xOnSay4nI",
+      "tur": "plan",
+      "metin": "Socrates Dergi, Cumartesi 17:00 için canlı yayın planladı: “🔴 CANLI | Kuzguncuk FK'nın Gidişatı, Liverpool - Leeds, 2027 Yılının Rengi, Rooney | Gol Yağmuru #13”",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "a_xOnSay4nI",
+      "baslik": "🔴 CANLI | Kuzguncuk FK'nın Gidişatı, Liverpool - Leeds, 2027 Yılının Rengi, Rooney | Gol Yağmuru #13",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/a_xOnSay4nI/mqdefault.jpg?v=6b1d1157"
+    },
+    {
+      "id": "canli-KSCG2NMnFno",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “Binlerce kişi \"Halk İçin Bütçe, Demokratik Türkiye\" mitingi için Tandoğan Meydanı’na yürüyor #CANLI”",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "KSCG2NMnFno",
+      "baslik": "Binlerce kişi \"Halk İçin Bütçe, Demokratik Türkiye\" mitingi için Tandoğan Meydanı’na yürüyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/KSCG2NMnFno/mqdefault.jpg?v=6b1d0dfc"
+    },
+    {
+      "id": "canli-vF8ZHzseV-I",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de 2027 bütçe görüşmeleri altıncı gününde devam ediyor #CANLI”",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "vF8ZHzseV-I",
+      "baslik": "TBMM'de 2027 bütçe görüşmeleri altıncı gününde devam ediyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/vF8ZHzseV-I/mqdefault.jpg?v=6b1d0b4e"
+    },
+    {
+      "id": "canli-Wr_h8gKT1HM",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “ABD'de Cami Saldırısının Perde Arkası! | CANLI HABER”",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "Wr_h8gKT1HM",
+      "baslik": "ABD'de Cami Saldırısının Perde Arkası! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/Wr_h8gKT1HM/mqdefault.jpg?v=6b1d0bf1"
+    },
+    {
+      "id": "esik-100000-Cw3CtSVkwT4",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 11.12.2026 @masterchefturkiye​” videosu 12 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "Cw3CtSVkwT4",
+      "baslik": "MasterChef Türkiye | 11.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/Cw3CtSVkwT4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-4vx870IMEcE",
+      "tur": "esik",
+      "metin": "Atik Ailesi kanalının “SABAH UYANDIĞIMIZDA HER ŞEY KARA GÖMÜLMÜŞTÜ” videosu 18 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "4vx870IMEcE",
+      "baslik": "SABAH UYANDIĞIMIZDA HER ŞEY KARA GÖMÜLMÜŞTÜ",
+      "kanal": "Atik Ailesi",
+      "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
+      "resim": "https://i.ytimg.com/vi/4vx870IMEcE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-P9X2FfajGEU",
+      "tur": "esik",
+      "metin": "Ferited kanalının “Verity Topları Buldum - Minecraft” videosu 18 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "P9X2FfajGEU",
+      "baslik": "Verity Topları Buldum - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/P9X2FfajGEU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-XuwwtNKJxyc",
+      "tur": "esik",
+      "metin": "Socrates Dergi kanalının “Bayer Leverkusen 4-0 Beşiktaş & Trabzonspor 2-0 Jablonec Maç Sonu | Avrupa Lokali #06” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "XuwwtNKJxyc",
+      "baslik": "Bayer Leverkusen 4-0 Beşiktaş & Trabzonspor 2-0 Jablonec Maç Sonu | Avrupa Lokali #06",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/XuwwtNKJxyc/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-vaRgPK7ZuRs",
+      "tur": "esik",
+      "metin": "Resident Evil kanalının “Resident Evil Requiem - Echoes of Spencer - Reveal Trailer” videosu 1 günde 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-12T09:50:13.504Z",
+      "videoId": "vaRgPK7ZuRs",
+      "baslik": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
+      "kanal": "Resident Evil",
+      "kanalId": "UCS2iGSouOopNHXFBcWtBQiA",
+      "resim": "https://i.ytimg.com/vi/vaRgPK7ZuRs/mqdefault.jpg"
+    },
     {
       "id": "canli-Q7xYze-lcG0",
       "tur": "canli",
@@ -2376,83 +2475,6 @@
       "kanal": "Kibariye",
       "kanalId": "UC1F17LKl2wlzXIwbr3jYbWQ",
       "resim": "https://i.ytimg.com/vi/5DKJK6Ts5oE/mqdefault.jpg"
-    },
-    {
-      "id": "canli-VfhYKxykN-E",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Gözler asgari ücrete çevrildi! 2027 asgari ücret ne kadar olacak?”",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "VfhYKxykN-E",
-      "baslik": "#CANLI - Gözler asgari ücrete çevrildi! 2027 asgari ücret ne kadar olacak?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/VfhYKxykN-E/mqdefault.jpg?v=1"
-    },
-    {
-      "id": "canli-ZLLOzjeXI-I",
-      "tur": "canli",
-      "metin": "Cüneyt Özdemir canlı yayına başladı: “İÇİŞLERİ BAKANI LÜKS MERAKLISI VALİLERİ NASIL TOGGLADI?”",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "ZLLOzjeXI-I",
-      "baslik": "İÇİŞLERİ BAKANI LÜKS MERAKLISI VALİLERİ NASIL TOGGLADI?",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/ZLLOzjeXI-I/mqdefault.jpg?v=6b1a6431"
-    },
-    {
-      "id": "canli-Sw7FSz61byY",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de 2027 bütçe görüşmeleri dördüncü gününde devam ediyor #CANLI”",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "Sw7FSz61byY",
-      "baslik": "TBMM'de 2027 bütçe görüşmeleri dördüncü gününde devam ediyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/Sw7FSz61byY/mqdefault.jpg?v=6b1a4cb1"
-    },
-    {
-      "id": "esik-100000-9R7H9wrcZFI",
-      "tur": "esik",
-      "metin": "TRT SPOR kanalının “Şampiyonlar Ligi 6. Hafta | Stuttgart - Lille (Özet)” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "9R7H9wrcZFI",
-      "baslik": "Şampiyonlar Ligi 6. Hafta | Stuttgart - Lille (Özet)",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/9R7H9wrcZFI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-bdmom3Ef0FI",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 09.12.2026 @masterchefturkiye​” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "bdmom3Ef0FI",
-      "baslik": "MasterChef Türkiye | 09.12.2026 @masterchefturkiye​",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/bdmom3Ef0FI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-qGID5fZxkdU",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Romantik süpriz faciayla bitmişti, ifadeler ortaya çıktı” videosu 20 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "qGID5fZxkdU",
-      "baslik": "Romantik süpriz faciayla bitmişti, ifadeler ortaya çıktı",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/qGID5fZxkdU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-6kuLLxHTRto",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Ambulans Murat 🚑 😂 #hayrettin #kaosshow” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T09:01:26.101Z",
-      "videoId": "6kuLLxHTRto",
-      "baslik": "Ambulans Murat 🚑 😂 #hayrettin #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/6kuLLxHTRto/mqdefault.jpg"
     }
   ]
 }
