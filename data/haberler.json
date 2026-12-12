@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-12T04:04:16.917Z",
+  "guncelleme": "2026-12-12T05:27:52.400Z",
   "haberler": [
+    {
+      "baslik": "YouTube Music şarkı sözleri ekranı yenilendi",
+      "link": "https://shiftdelete.net/youtube-music-sarki-sozleri-bolunmus-gorunum",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-12T05:02:59.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/12/youtube-music-uygulamasi-kapak-1212.jpg",
+      "ozet": "YouTube Music'in Android uygulamasında Şu An Çalıyor ekranı değişti. Şarkı sözleri artık oynatma kontrolleriyle aynı ekranda bölünmüş görünümde açılıyor.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
       "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-55-milyondan-fazla-izlendi-966250.html",
@@ -80,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 65,
+      "okunan": 68,
       "adet": 1
     },
     {
@@ -153,7 +163,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
@@ -177,7 +187,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
