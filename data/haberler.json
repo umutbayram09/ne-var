@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T19:52:43.129Z",
+  "guncelleme": "2026-12-12T21:02:48.948Z",
   "haberler": [
     {
       "baslik": "Katil İsrail'in Gazze'de yaptığı soykırımı anlatan 'NAZA' belgeseli 6,2 milyon izlendi",
@@ -9,16 +9,6 @@
       "tarih": "2026-12-12T15:17:00.000Z",
       "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2488000/naza-2488738.jpg",
       "ozet": "Soykırımcı İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 6,2 milyondan fazla görüntülenme sayısına ulaştı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 6,2 milyondan fazla izlendi",
-      "link": "https://www.aa.com.tr/tr/kultur/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-6-2-milyondan-fazla-izlendi/4156919",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-12T15:11:47.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_b85342b17db1ace5acaa1f387b67c7ae.jpg",
-      "ozet": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 6,2 milyondan fazla görüntülenme sayısına ulaştı.",
       "eslesen": "youtube"
     },
     {
@@ -59,7 +49,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -90,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 68,
       "adet": 1
     },
     {
