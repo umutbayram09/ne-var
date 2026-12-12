@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-12T04:31:54.132Z",
+  "guncelleme": "2026-12-12T06:18:45.271Z",
   "olaylar": [
+    {
+      "id": "canli-62QVuR824K8",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Yurdun Dört Bir Yanından Kar Manzaraları! | CANLI HABER”",
+      "tarih": "2026-12-12T06:18:45.271Z",
+      "videoId": "62QVuR824K8",
+      "baslik": "Yurdun Dört Bir Yanından Kar Manzaraları! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/62QVuR824K8/mqdefault.jpg?v=6b1ce3b9"
+    },
+    {
+      "id": "canli-QZ_r6o0R0n0",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Gülinay Selçuk ile Haber Bülteni”",
+      "tarih": "2026-12-12T06:18:45.271Z",
+      "videoId": "QZ_r6o0R0n0",
+      "baslik": "#CANLI Gülinay Selçuk ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/QZ_r6o0R0n0/mqdefault.jpg?v=6b1c3e5e"
+    },
     {
       "id": "esik-100000-zKjE5r5pRws",
       "tur": "esik",
