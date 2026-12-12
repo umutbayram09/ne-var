@@ -1,6 +1,94 @@
 {
-  "guncelleme": "2026-12-12T18:51:31.858Z",
+  "guncelleme": "2026-12-12T20:12:01.540Z",
   "olaylar": [
+    {
+      "id": "plan-qH23WRcL-x0",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazar 19:50 için canlı yayın planladı: “Nedim Bayhan ile Haber Bülteni”",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "qH23WRcL-x0",
+      "baslik": "Nedim Bayhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/qH23WRcL-x0/mqdefault.jpg?v=6b1da57f"
+    },
+    {
+      "id": "plan-j1pREEZuNI4",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazar 14:50 için canlı yayın planladı: “Nagihan Turhan ile Haber Bülteni”",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "j1pREEZuNI4",
+      "baslik": "Nagihan Turhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/j1pREEZuNI4/mqdefault.jpg?v=6b1da1b6"
+    },
+    {
+      "id": "plan-y9s3TT1NNWg",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazar 08:50 için canlı yayın planladı: “Gülinay Selçuk ile Haber Bülteni”",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "y9s3TT1NNWg",
+      "baslik": "Gülinay Selçuk ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/y9s3TT1NNWg/mqdefault.jpg?v=6b1da188"
+    },
+    {
+      "id": "canli-4f4rzuh2fs4",
+      "tur": "canli",
+      "metin": "TeknoSeyir canlı yayına başladı: “Bethesda'dan Anlamlı Hareket, The Game Awards 2026'da Yaşananlar/ Oyun Gündemi #48”",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "4f4rzuh2fs4",
+      "baslik": "Bethesda'dan Anlamlı Hareket, The Game Awards 2026'da Yaşananlar/ Oyun Gündemi #48",
+      "kanal": "TeknoSeyir",
+      "kanalId": "UCFIHrIGT0MBMRHzQtmzOWlQ",
+      "resim": "https://i.ytimg.com/vi/4f4rzuh2fs4/mqdefault.jpg?v=6b1d84f4"
+    },
+    {
+      "id": "esik-100000-V8JGTgEPw8Y",
+      "tur": "esik",
+      "metin": "Evrim Ağacı kanalının “Kediler Neden Mırlar?” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "V8JGTgEPw8Y",
+      "baslik": "Kediler Neden Mırlar?",
+      "kanal": "Evrim Ağacı",
+      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
+      "resim": "https://i.ytimg.com/vi/V8JGTgEPw8Y/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-yDLLDtCPMIE",
+      "tur": "esik",
+      "metin": "ScarNox - Topic kanalının “Dayı Sizi Bekliyor 2” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "yDLLDtCPMIE",
+      "baslik": "Dayı Sizi Bekliyor 2",
+      "kanal": "ScarNox - Topic",
+      "kanalId": "UCDRRSfMafziqkQptMejhsQw",
+      "resim": "https://i.ytimg.com/vi/yDLLDtCPMIE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-9OKB6xjbLoQ",
+      "tur": "esik",
+      "metin": "EmirhanCTN Roblox kanalının “1000 DERECE BIÇAK VS TEREYAĞI! 😱 | Roblox” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "9OKB6xjbLoQ",
+      "baslik": "1000 DERECE BIÇAK VS TEREYAĞI! 😱 | Roblox",
+      "kanal": "EmirhanCTN Roblox",
+      "kanalId": "UCKyasU_ct-abyrElyMt09tg",
+      "resim": "https://i.ytimg.com/vi/9OKB6xjbLoQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-C_Tx3IJFQeQ",
+      "tur": "esik",
+      "metin": "PUBG MOBILE Türkiye kanalının “TARİH YAZMAK İÇİN HAZIRLANDILAR! I 2026 PMGC I BÜYÜK FİNALLER I 2. GÜN” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T20:12:01.540Z",
+      "videoId": "C_Tx3IJFQeQ",
+      "baslik": "TARİH YAZMAK İÇİN HAZIRLANDILAR! I 2026 PMGC I BÜYÜK FİNALLER I 2. GÜN",
+      "kanal": "PUBG MOBILE Türkiye",
+      "kanalId": "UCbirTc2eA8spyfd2Y8Ak6lg",
+      "resim": "https://i.ytimg.com/vi/C_Tx3IJFQeQ/mqdefault.jpg"
+    },
     {
       "id": "esik-500000-tzyqzqAYzZM",
       "tur": "esik",
@@ -2464,149 +2552,6 @@
       "kanal": "SeeOk",
       "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
       "resim": "https://i.ytimg.com/vi/FhuRKRA0Xro/mqdefault.jpg"
-    },
-    {
-      "id": "trend-ttIIihzGVNs",
-      "tur": "trend",
-      "metin": "Elraenn kanalının “EĞLENCELİ ZİRVE YOLCULUĞU ÇİLEDEN ÇIKARDI! | DRIVE UP TOGETHER | BÖLÜM 1” videosu trendlere 9. sıradan girdi.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "ttIIihzGVNs",
-      "baslik": "EĞLENCELİ ZİRVE YOLCULUĞU ÇİLEDEN ÇIKARDI! | DRIVE UP TOGETHER | BÖLÜM 1",
-      "kanal": "Elraenn",
-      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
-      "resim": "https://i.ytimg.com/vi/ttIIihzGVNs/mqdefault.jpg"
-    },
-    {
-      "id": "trend-HEyEABkumlA",
-      "tur": "trend",
-      "metin": "TÜRKPRO kanalının “LUCIA YI TAKİP ETTİM! GÖRDÜKLERİME İNANAMADIM! – GTA 6” videosu trendlere 15. sıradan girdi.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "HEyEABkumlA",
-      "baslik": "LUCIA YI TAKİP ETTİM! GÖRDÜKLERİME İNANAMADIM! – GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/HEyEABkumlA/mqdefault.jpg"
-    },
-    {
-      "id": "trend-vYgOdneIPF0",
-      "tur": "trend",
-      "metin": "Talha 1991 kanalının “Sonic 4 Detaylı Fragman İncelemesi! En İyi Film Geliyor!” videosu trendlere 20. sıradan girdi.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "vYgOdneIPF0",
-      "baslik": "Sonic 4 Detaylı Fragman İncelemesi! En İyi Film Geliyor!",
-      "kanal": "Talha 1991",
-      "kanalId": "UCUUAblM5IxY0XFRMPTBVQRA",
-      "resim": "https://i.ytimg.com/vi/vYgOdneIPF0/mqdefault.jpg"
-    },
-    {
-      "id": "canli-B4C9gA2nneg",
-      "tur": "canli",
-      "metin": "TRT SPOR canlı yayına başladı: “🔴 CANLI | Trabzonspor - Jablonec | Konferans Ligi Maç Sonu Yayını”",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "B4C9gA2nneg",
-      "baslik": "🔴 CANLI | Trabzonspor - Jablonec | Konferans Ligi Maç Sonu Yayını",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/B4C9gA2nneg/mqdefault.jpg?v=6b1afbaa"
-    },
-    {
-      "id": "esik-100000-udCbH44HE24",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “GECE 3'te ALKIŞLAYAN KEDİNİN EVİNE GİTTİK..” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "udCbH44HE24",
-      "baslik": "GECE 3'te ALKIŞLAYAN KEDİNİN EVİNE GİTTİK..",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/udCbH44HE24/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-KBgUGM6eIV4",
-      "tur": "esik",
-      "metin": "Lia Minecraft kanalının “1 TL vs 1.000.000.000 TL SU KAYDIRAĞI! - Minecraft” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "KBgUGM6eIV4",
-      "baslik": "1 TL vs 1.000.000.000 TL SU KAYDIRAĞI! - Minecraft",
-      "kanal": "Lia Minecraft",
-      "kanalId": "UCdZLjkrowEWbUQQycBxr1SQ",
-      "resim": "https://i.ytimg.com/vi/KBgUGM6eIV4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-9VPNPXyxLgE",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “O Ses Türkiye'ye Katıldım 😂” videosu 7 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "9VPNPXyxLgE",
-      "baslik": "O Ses Türkiye'ye Katıldım 😂",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/9VPNPXyxLgE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-z6f2N_oTeHY",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Ölüm vuruşu 😊 #hayrettin #kaos #kaosshow” videosu 1 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "z6f2N_oTeHY",
-      "baslik": "Ölüm vuruşu 😊 #hayrettin #kaos #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/z6f2N_oTeHY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-GODSf5nxqGI",
-      "tur": "esik",
-      "metin": "Hayalhanem kanalının “Regaip Gecesi Bol Bol El-Hafîz Zikri Çekin Eviniz Huzur Dolsun | Fatih Koyuncu” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "GODSf5nxqGI",
-      "baslik": "Regaip Gecesi Bol Bol El-Hafîz Zikri Çekin Eviniz Huzur Dolsun | Fatih Koyuncu",
-      "kanal": "Hayalhanem",
-      "kanalId": "UCaDpCyQiDfjLJ5jTmzZz7ZA",
-      "resim": "https://i.ytimg.com/vi/GODSf5nxqGI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-TAm_mpLMW_s",
-      "tur": "esik",
-      "metin": "Mantra  kanalının “Mizahımızın uyduğu arkadaşla🤣 Head&Shoulders | #Reklam” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "TAm_mpLMW_s",
-      "baslik": "Mizahımızın uyduğu arkadaşla🤣 Head&Shoulders | #Reklam",
-      "kanal": "Mantra ",
-      "kanalId": "UC28kupTc-n580PhgT1KT2uw",
-      "resim": "https://i.ytimg.com/vi/TAm_mpLMW_s/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-rHFlscfWy5E",
-      "tur": "esik",
-      "metin": "TAMER kanalının “İLK BANKA SOYGUNU! GTA 6 TÜRKÇE DUBLAJ 20. Bölüm” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "rHFlscfWy5E",
-      "baslik": "İLK BANKA SOYGUNU! GTA 6 TÜRKÇE DUBLAJ 20. Bölüm",
-      "kanal": "TAMER",
-      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
-      "resim": "https://i.ytimg.com/vi/rHFlscfWy5E/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-HkKin06Limw",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA 24 SAAT SÜPERMARKETTE KALDIM - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "HkKin06Limw",
-      "baslik": "GTA 6 DA 24 SAAT SÜPERMARKETTE KALDIM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/HkKin06Limw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-FO7n-DOtRaQ",
-      "tur": "esik",
-      "metin": "HBO Max kanalının “A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max” videosu 4 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-10T19:57:59.921Z",
-      "videoId": "FO7n-DOtRaQ",
-      "baslik": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
-      "kanal": "HBO Max",
-      "kanalId": "UCx-KWLTKlB83hDI6UKECtJQ",
-      "resim": "https://i.ytimg.com/vi/FO7n-DOtRaQ/mqdefault.jpg"
     }
   ]
 }
