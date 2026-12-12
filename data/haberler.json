@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-12T17:12:17.066Z",
+  "guncelleme": "2026-12-12T18:26:37.901Z",
   "haberler": [
+    {
+      "baslik": "Katil İsrail'in Gazze'de yaptığı soykırımı anlatan 'NAZA' belgeseli 6,2 milyon izlendi",
+      "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzede-yaptigi-soykirimi-anlatan-naza-belgeseli-62-milyon-izlendi-966363.html",
+      "kaynak": "TRT Haber",
+      "konu": "Gündem",
+      "tarih": "2026-12-12T15:17:00.000Z",
+      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2488000/naza-2488738.jpg",
+      "ozet": "Soykırımcı İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 6,2 milyondan fazla görüntülenme sayısına ulaştı.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 6,2 milyondan fazla izlendi",
       "link": "https://www.aa.com.tr/tr/kultur/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-6-2-milyondan-fazla-izlendi/4156919",
@@ -57,7 +67,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sabah",
@@ -80,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 67,
       "adet": 1
     },
     {
