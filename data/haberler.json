@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-12T06:57:13.415Z",
+  "guncelleme": "2026-12-12T08:50:33.867Z",
   "haberler": [
+    {
+      "baslik": "Ecem Erkek: Âşık olursam ayarım bozulur",
+      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/ecem-erkek-asik-olursam-ayarim-bozulur-43411213",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-12T07:02:20.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1cf17a0b0ee21195c6a902.jpg",
+      "ozet": "ECEM Erkek, hakkında bilinmeyenleri Melis İşiten’in sunduğu YouTube programı “Zaten Şov”da anlattı.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube Music şarkı sözleri ekranı yenilendi",
       "link": "https://shiftdelete.net/youtube-music-sarki-sozleri-bolunmus-gorunum",
@@ -12,16 +22,6 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-55-milyondan-fazla-izlendi-966250.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-11T11:28:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/gazze-cenaze-a-2495141.jpg",
-      "ozet": "Katil İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "Aytaç Şaşmaz: Aşıksam dibine kadar severim",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/aytac-sasmaz-asiksam-dibine-kadar-severim-43409940",
       "kaynak": "Hürriyet Kelebek",
@@ -30,16 +30,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1b81710b0ee21195c6a51e.jpg",
       "ozet": "AYTAÇ Şaşmaz, Saba Tümer’in YouTube programına konuk oldu.",
       "eslesen": "youtube"
-    },
-    {
-      "baslik": "Danla Bilic’i ölümle tehdit... Eski sevgilisine 1 yıl hapis cezası",
-      "link": "https://www.hurriyet.com.tr/kelebek/hayat/danla-bilici-olumle-tehdit-eski-sevgilisine-1-yil-hapis-cezasi-43408533",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-10T04:43:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1a2d989a08a601f67d0e49.jpg",
-      "ozet": "Sosyal medya fenomeni Danla Bilic’i ölümle tehdit ettiği iddiasıyla yargılanan eski sevgilisi Berk Çetin hapis cezasına çarptırıldı.",
-      "eslesen": "sosyal medya fenomeni"
     }
   ],
   "kaynaklar": [
@@ -57,7 +47,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 68,
       "adet": 1
     },
     {
@@ -112,7 +102,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 16,
+      "okunan": 17,
       "adet": 0
     },
     {
@@ -177,7 +167,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
