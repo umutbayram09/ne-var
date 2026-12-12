@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-12T11:56:06.645Z",
+  "guncelleme": "2026-12-12T12:54:43.545Z",
   "olaylar": [
+    {
+      "id": "plan-iBElDoZURNc",
+      "tur": "plan",
+      "metin": "CNN TÜRK, Cumartesi 16:00 için canlı yayın planladı: “Balkanları Sarsan Patlama: Sebebi Ne? | CANLI HABER”",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "iBElDoZURNc",
+      "baslik": "Balkanları Sarsan Patlama: Sebebi Ne? | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/iBElDoZURNc/mqdefault.jpg?v=6b1d43c2"
+    },
+    {
+      "id": "canli-IUbNChHmFBM",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Nagihan Turhan ile Haber Bülteni”",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "IUbNChHmFBM",
+      "baslik": "#CANLI Nagihan Turhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/IUbNChHmFBM/mqdefault.jpg?v=6b1d4129"
+    },
+    {
+      "id": "esik-100000-v-jJ4wGbhMw",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Halay time 😊 #hayrettin #kaos #kaosshow” videosu 21 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "v-jJ4wGbhMw",
+      "baslik": "Halay time 😊 #hayrettin #kaos #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/v-jJ4wGbhMw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-w9KdBsjg5j8",
+      "tur": "esik",
+      "metin": "Saba Tümer kanalının “Helin Kandemir: \"Güzel Bir Yuvam Olsun İsterim Ama...\" #SabaTümer #short” videosu 23 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "w9KdBsjg5j8",
+      "baslik": "Helin Kandemir: \"Güzel Bir Yuvam Olsun İsterim Ama...\" #SabaTümer #short",
+      "kanal": "Saba Tümer",
+      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
+      "resim": "https://i.ytimg.com/vi/w9KdBsjg5j8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000-BQmJMrhHOK0",
+      "tur": "esik",
+      "metin": "Brawl Stars kanalının “Ruby and Rey Love Story! (Brawl Stars Animation)” videosu 5 saatte 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "BQmJMrhHOK0",
+      "baslik": "Ruby and Rey Love Story! (Brawl Stars Animation)",
+      "kanal": "Brawl Stars",
+      "kanalId": "UCooVYzDxdwTtGYAkcPmOgOw",
+      "resim": "https://i.ytimg.com/vi/BQmJMrhHOK0/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-kaKkxmZOK_0",
+      "tur": "esik",
+      "metin": "Ersay Üner kanalının “Ersay Üner - Vurgun (Official Video)” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "kaKkxmZOK_0",
+      "baslik": "Ersay Üner - Vurgun (Official Video)",
+      "kanal": "Ersay Üner",
+      "kanalId": "UCsMxUb-IZ_wZ1B7eViNVSXg",
+      "resim": "https://i.ytimg.com/vi/kaKkxmZOK_0/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-P62C-V_D5so",
+      "tur": "esik",
+      "metin": "Kayzer kanalının “Okyanusun Tamamını İçmeye Çalıştım!” videosu 23 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-12T12:54:43.545Z",
+      "videoId": "P62C-V_D5so",
+      "baslik": "Okyanusun Tamamını İçmeye Çalıştım!",
+      "kanal": "Kayzer",
+      "kanalId": "UCYzuISvgZ22qS31wE3IkpXw",
+      "resim": "https://i.ytimg.com/vi/P62C-V_D5so/mqdefault.jpg"
+    },
     {
       "id": "canli-2z9RA3hpCPc",
       "tur": "canli",
