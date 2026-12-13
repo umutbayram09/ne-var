@@ -1,6 +1,61 @@
 {
-  "guncelleme": "2026-12-13T13:56:43.180Z",
+  "guncelleme": "2026-12-13T14:57:36.731Z",
   "olaylar": [
+    {
+      "id": "plan-ccYSTmRWswg",
+      "tur": "plan",
+      "metin": "Habertürk TV, Pazar 20:30 için canlı yayın planladı: “#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV”",
+      "tarih": "2026-12-13T14:57:36.731Z",
+      "videoId": "ccYSTmRWswg",
+      "baslik": "#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/ccYSTmRWswg/mqdefault.jpg?v=6b1ea654"
+    },
+    {
+      "id": "canli-8Uo5GhFQUEA",
+      "tur": "canli",
+      "metin": "Fenerbahçe SK canlı yayına başladı: “🔵 CANLI | Fenerbahçe - Trabzonspor”",
+      "tarih": "2026-12-13T14:57:36.731Z",
+      "videoId": "8Uo5GhFQUEA",
+      "baslik": "🔵 CANLI | Fenerbahçe - Trabzonspor",
+      "kanal": "Fenerbahçe SK",
+      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
+      "resim": "https://i.ytimg.com/vi/8Uo5GhFQUEA/mqdefault.jpg?v=6b1eaaab"
+    },
+    {
+      "id": "esik-100000-j3kaumZbbSE",
+      "tur": "esik",
+      "metin": "Beyaz Kurt kanalının “1281 OYUNA ERİŞİM ENGELİ KARARI!” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-13T14:57:36.731Z",
+      "videoId": "j3kaumZbbSE",
+      "baslik": "1281 OYUNA ERİŞİM ENGELİ KARARI!",
+      "kanal": "Beyaz Kurt",
+      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
+      "resim": "https://i.ytimg.com/vi/j3kaumZbbSE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-EebknMx0SMM",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Aldatmayı Affetmeyin I Seda Sayan İle Bacıların Bacısı” videosu 21 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-13T14:57:36.731Z",
+      "videoId": "EebknMx0SMM",
+      "baslik": "Aldatmayı Affetmeyin I Seda Sayan İle Bacıların Bacısı",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/EebknMx0SMM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000--Hi8eywg9cE",
+      "tur": "esik",
+      "metin": "Justice - Topic kanalının “Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)” videosu 2 günde 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-13T14:57:36.731Z",
+      "videoId": "-Hi8eywg9cE",
+      "baslik": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+      "kanal": "Justice - Topic",
+      "kanalId": "UCcJLC91v0A0iD-CMUWdZkig",
+      "resim": "https://i.ytimg.com/vi/-Hi8eywg9cE/mqdefault.jpg"
+    },
     {
       "id": "plan-OC04ah2wnFI",
       "tur": "plan",
@@ -2167,127 +2222,6 @@
       "kanal": "Saba Tümer",
       "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
       "resim": "https://i.ytimg.com/vi/Uy7VM_22G74/mqdefault.jpg"
-    },
-    {
-      "id": "trend-XQ7apm5fd5o",
-      "tur": "trend",
-      "metin": "Khontkar kanalının “Khontkar - GELMEZ ft. Keskin (Prod. by Tuby & Soni) (Music Video)” videosu trendlere 16. sıradan girdi.",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "XQ7apm5fd5o",
-      "baslik": "Khontkar - GELMEZ ft. Keskin (Prod. by Tuby & Soni) (Music Video)",
-      "kanal": "Khontkar",
-      "kanalId": "UCxN-Xhv3fYop_OHxKMh9OzQ",
-      "resim": "https://i.ytimg.com/vi/XQ7apm5fd5o/mqdefault.jpg"
-    },
-    {
-      "id": "canli-DrdbnGA2FRQ",
-      "tur": "canli",
-      "metin": "Bora Kontaş canlı yayına başladı: “GECE 3'te ALKIŞLAYAN KEDİ AİLESİ EVİMİZİ ELE GEÇİRDİ”",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "DrdbnGA2FRQ",
-      "baslik": "GECE 3'te ALKIŞLAYAN KEDİ AİLESİ EVİMİZİ ELE GEÇİRDİ",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/DrdbnGA2FRQ/mqdefault.jpg"
-    },
-    {
-      "id": "canli-1ku5QLHHjpA",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Habertürk Manşet Başladı”",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "1ku5QLHHjpA",
-      "baslik": "#CANLI - Habertürk Manşet Başladı",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/1ku5QLHHjpA/mqdefault.jpg?v=8"
-    },
-    {
-      "id": "plan-t4YeWAZjx_U",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Cuma 17:50 için canlı yayın planladı: “Pınar Erbaş ile Haber Bülteni”",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "t4YeWAZjx_U",
-      "baslik": "Pınar Erbaş ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/t4YeWAZjx_U/mqdefault.jpg?v=6b1c0973"
-    },
-    {
-      "id": "canli-leJ6Ja7wNYw",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Burak Tatari ile Dünyanın Sesi”",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "leJ6Ja7wNYw",
-      "baslik": "#CANLI Burak Tatari ile Dünyanın Sesi",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/leJ6Ja7wNYw/mqdefault.jpg?v=6b1bf811"
-    },
-    {
-      "id": "canli-3GdwWmKi-gU",
-      "tur": "canli",
-      "metin": "A Haber canlı yayına başladı: “Katil Netanyahu Devrildi! İsrail'in Yeni Başbakanı Eisenkot | Gece Ajansı”",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "3GdwWmKi-gU",
-      "baslik": "Katil Netanyahu Devrildi! İsrail'in Yeni Başbakanı Eisenkot | Gece Ajansı",
-      "kanal": "A Haber",
-      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
-      "resim": "https://i.ytimg.com/vi/3GdwWmKi-gU/mqdefault.jpg"
-    },
-    {
-      "id": "canli-vImWX2jOBCw",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Hükümet Değişti, İsrail Değişir Mi? | CANLI HABER”",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "vImWX2jOBCw",
-      "baslik": "Hükümet Değişti, İsrail Değişir Mi? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/vImWX2jOBCw/mqdefault.jpg?v=6b1bf25a"
-    },
-    {
-      "id": "esik-500000-4X1piJUW81c",
-      "tur": "esik",
-      "metin": "Ferited kanalının “Herkes Ferited'le EVLENMEK İSTİYOR - Minecraft” videosu 23 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "4X1piJUW81c",
-      "baslik": "Herkes Ferited'le EVLENMEK İSTİYOR - Minecraft",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/4X1piJUW81c/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-PR5uEmSKWMk",
-      "tur": "esik",
-      "metin": "netd müzik kanalının “Şevket Biber - Bize Uzak” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "PR5uEmSKWMk",
-      "baslik": "Şevket Biber - Bize Uzak",
-      "kanal": "netd müzik",
-      "kanalId": "UCR5wZcXtOUka8jTA57flzMg",
-      "resim": "https://i.ytimg.com/vi/PR5uEmSKWMk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-OtEpPJTBTVQ",
-      "tur": "esik",
-      "metin": "GameSpot kanalının “The Best Game Awards 2026 Trailers” videosu 10 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "OtEpPJTBTVQ",
-      "baslik": "The Best Game Awards 2026 Trailers",
-      "kanal": "GameSpot",
-      "kanalId": "UCbu2SsF-Or3Rsn3NxqODImw",
-      "resim": "https://i.ytimg.com/vi/OtEpPJTBTVQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-vaRgPK7ZuRs",
-      "tur": "esik",
-      "metin": "Resident Evil kanalının “Resident Evil Requiem - Echoes of Spencer - Reveal Trailer” videosu 10 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T14:38:54.009Z",
-      "videoId": "vaRgPK7ZuRs",
-      "baslik": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
-      "kanal": "Resident Evil",
-      "kanalId": "UCS2iGSouOopNHXFBcWtBQiA",
-      "resim": "https://i.ytimg.com/vi/vaRgPK7ZuRs/mqdefault.jpg"
     }
   ]
 }
