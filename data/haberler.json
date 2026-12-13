@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-12-13T10:30:38.904Z",
+  "guncelleme": "2026-12-13T11:49:28.935Z",
   "haberler": [
-    {
-      "baslik": "‘Aydınlığın bekçiliği’ faşistlere mi kaldı?",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/nilgun-cerrahoglu/aydinligin-bekciligi-fasistlere-mi-kaldi-2564416",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-13T01:00:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/yazarlar/sabit/yazar65_cover.jpeg",
-      "ozet": "Augsburg. Köklü bir geçmişi var. Roma İmparatorluğu döneminde Augustus’un emriyle kurulmuş. Bavyera’nın bugün üçüncü büyük kenti. Kent merkezinde çekilmiş YouTube görüntülerini izliyorum: Kepenk indirmiş dükkanlar, terk ",
-      "eslesen": "youtube"
-    },
     {
       "baslik": "Katil İsrail'in Gazze'de yaptığı soykırımı anlatan 'NAZA' belgeseli 6,2 milyon izlendi",
       "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzede-yaptigi-soykirimi-anlatan-naza-belgeseli-62-milyon-izlendi-966363.html",
@@ -70,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -95,7 +85,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "BBC Türkçe",
@@ -134,7 +124,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 48,
+      "okunan": 43,
       "adet": 0
     },
     {
