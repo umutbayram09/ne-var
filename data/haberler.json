@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T02:23:46.073Z",
+  "guncelleme": "2026-12-13T04:21:26.328Z",
   "haberler": [
     {
       "baslik": "‘Aydınlığın bekçiliği’ faşistlere mi kaldı?",
@@ -39,16 +39,6 @@
       "tarih": "2026-12-12T05:02:59.000Z",
       "resim": "https://ares.shiftdelete.net/static/img/content/26-12/12/youtube-music-uygulamasi-kapak-1212.jpg",
       "ozet": "YouTube Music'in Android uygulamasında Şu An Çalıyor ekranı değişti. Şarkı sözleri artık oynatma kontrolleriyle aynı ekranda bölünmüş görünümde açılıyor.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Aytaç Şaşmaz: Aşıksam dibine kadar severim",
-      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/aytac-sasmaz-asiksam-dibine-kadar-severim-43409940",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-11T04:52:03.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1b81710b0ee21195c6a51e.jpg",
-      "ozet": "AYTAÇ Şaşmaz, Saba Tümer’in YouTube programına konuk oldu.",
       "eslesen": "youtube"
     }
   ],
@@ -90,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 53,
       "adet": 1
     },
     {
@@ -187,7 +177,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
