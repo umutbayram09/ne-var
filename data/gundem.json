@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-13T20:12:26.120Z",
+  "guncelleme": "2026-12-13T21:29:08.358Z",
   "olaylar": [
+    {
+      "id": "plan-RxHTkgqcWwQ",
+      "tur": "plan",
+      "metin": "Habertürk TV, Pazartesi 01:15 için canlı yayın planladı: “YENİ Parti'de Kriz Çözüldü Mü? | Karşıt Görüş - 13 Aralık 2026”",
+      "tarih": "2026-12-13T21:29:08.358Z",
+      "videoId": "RxHTkgqcWwQ",
+      "baslik": "YENİ Parti'de Kriz Çözüldü Mü? | Karşıt Görüş - 13 Aralık 2026",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/RxHTkgqcWwQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-r-SXQEGNmxw",
+      "tur": "esik",
+      "metin": "Danla Bilic kanalının “DanlaCast - Biran Damla Yılmaz” videosu 2 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-13T21:29:08.358Z",
+      "videoId": "r-SXQEGNmxw",
+      "baslik": "DanlaCast - Biran Damla Yılmaz",
+      "kanal": "Danla Bilic",
+      "kanalId": "UCJXKKGzjjqnHAEkJsdC7ZKw",
+      "resim": "https://i.ytimg.com/vi/r-SXQEGNmxw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000--98iY1V__Dk",
+      "tur": "esik",
+      "metin": "IGN kanalının “The Witcher 4 - Official Story Trailer | The Game Awards 2026” videosu 3 günde 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-13T21:29:08.358Z",
+      "videoId": "-98iY1V__Dk",
+      "baslik": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+      "kanal": "IGN",
+      "kanalId": "UCKy1dAqELo0zrOtPkf0eTMw",
+      "resim": "https://i.ytimg.com/vi/-98iY1V__Dk/mqdefault.jpg"
+    },
     {
       "id": "trend-qXVqm2xKhpo",
       "tur": "trend",
@@ -2167,83 +2200,6 @@
       "kanal": "BoraLo",
       "kanalId": "UClSRQHOTv8551MUhNrtah2A",
       "resim": "https://i.ytimg.com/vi/K4xWSKNNwVI/mqdefault.jpg"
-    },
-    {
-      "id": "canli-vggSEFv3qy0",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Putin 'Şeytan'ı Devreye Soktu! \"En Çok Atom Bombası Bende\" | CANLI HABER”",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "vggSEFv3qy0",
-      "baslik": "Putin 'Şeytan'ı Devreye Soktu! \"En Çok Atom Bombası Bende\" | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/vggSEFv3qy0/mqdefault.jpg?v=6b1c4dcf"
-    },
-    {
-      "id": "plan-_Vl-zMVBQ1g",
-      "tur": "plan",
-      "metin": "Nevşin Mengü, Cumartesi 10:00 için canlı yayın planladı: “Galata'daki Dev Martı Neden Kaldırıldı? Sanat mı, Reklam mı, Siyaset mi? | Cansu Şimşek”",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "_Vl-zMVBQ1g",
-      "baslik": "Galata'daki Dev Martı Neden Kaldırıldı? Sanat mı, Reklam mı, Siyaset mi? | Cansu Şimşek",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/_Vl-zMVBQ1g/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-r-SXQEGNmxw",
-      "tur": "esik",
-      "metin": "Danla Bilic kanalının “DanlaCast - Biran Damla Yılmaz” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "r-SXQEGNmxw",
-      "baslik": "DanlaCast - Biran Damla Yılmaz",
-      "kanal": "Danla Bilic",
-      "kanalId": "UCJXKKGzjjqnHAEkJsdC7ZKw",
-      "resim": "https://i.ytimg.com/vi/r-SXQEGNmxw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-ikAKcO_MhuU",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Erbakan'dan Erdoğan'a: \"Bir aydır biliyorum...\"” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "ikAKcO_MhuU",
-      "baslik": "Erbakan'dan Erdoğan'a: \"Bir aydır biliyorum...\"",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/ikAKcO_MhuU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-dEirsNzsVqI",
-      "tur": "esik",
-      "metin": "TepkiKolik kanalının “SADECE EVLİ OLANLARIN ANLADIĞI VİDEOLAR!” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "dEirsNzsVqI",
-      "baslik": "SADECE EVLİ OLANLARIN ANLADIĞI VİDEOLAR!",
-      "kanal": "TepkiKolik",
-      "kanalId": "UC49if6153NFe5lUNFSmIDxw",
-      "resim": "https://i.ytimg.com/vi/dEirsNzsVqI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000--mGmlT6EMkw",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "-mGmlT6EMkw",
-      "baslik": "GTA 6 DA CHOPUN YENI HAYATINI BULDUM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/-mGmlT6EMkw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-xYaDDbzozz0",
-      "tur": "esik",
-      "metin": "emrcl1k - Topic kanalının “ESMER SARIDAN TEHLİKELİ” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-11T20:24:01.959Z",
-      "videoId": "xYaDDbzozz0",
-      "baslik": "ESMER SARIDAN TEHLİKELİ",
-      "kanal": "emrcl1k - Topic",
-      "kanalId": "UCX5v_ANc8F5n0zpWG0ZuYNg",
-      "resim": "https://i.ytimg.com/vi/xYaDDbzozz0/mqdefault.jpg"
     }
   ]
 }
