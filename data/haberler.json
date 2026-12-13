@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-12-13T13:21:01.917Z",
+  "guncelleme": "2026-12-13T14:47:41.877Z",
   "haberler": [
-    {
-      "baslik": "Katil İsrail'in Gazze'de yaptığı soykırımı anlatan 'NAZA' belgeseli 6,2 milyon izlendi",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzede-yaptigi-soykirimi-anlatan-naza-belgeseli-62-milyon-izlendi-966363.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-12T15:17:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2488000/naza-2488738.jpg",
-      "ozet": "Soykırımcı İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 6,2 milyondan fazla görüntülenme sayısına ulaştı.",
-      "eslesen": "youtube"
-    },
     {
       "baslik": "Ecem Erkek: Âşık olursam ayarım bozulur",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/ecem-erkek-asik-olursam-ayarim-bozulur-43411213",
@@ -37,7 +27,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -60,7 +50,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 65,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -124,7 +114,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 39,
+      "okunan": 33,
       "adet": 0
     },
     {
