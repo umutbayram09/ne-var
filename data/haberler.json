@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T08:59:01.149Z",
+  "guncelleme": "2026-12-13T10:30:38.904Z",
   "haberler": [
     {
       "baslik": "‘Aydınlığın bekçiliği’ faşistlere mi kaldı?",
@@ -24,8 +24,8 @@
     {
       "baslik": "Ecem Erkek: Âşık olursam ayarım bozulur",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/ecem-erkek-asik-olursam-ayarim-bozulur-43411213",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
       "tarih": "2026-12-12T07:02:20.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1cf17a0b0ee21195c6a902.jpg",
       "ozet": "ECEM Erkek, hakkında bilinmeyenleri Melis İşiten’in sunduğu YouTube programı “Zaten Şov”da anlattı.",
@@ -70,8 +70,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 68,
-      "adet": 1
+      "okunan": 67,
+      "adet": 0
     },
     {
       "kaynak": "Habertürk",
@@ -134,7 +134,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 50,
+      "okunan": 48,
       "adet": 0
     },
     {
