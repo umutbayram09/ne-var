@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T06:44:07.659Z",
+  "guncelleme": "2026-12-13T08:59:01.149Z",
   "haberler": [
     {
       "baslik": "‘Aydınlığın bekçiliği’ faşistlere mi kaldı?",
@@ -29,16 +29,6 @@
       "tarih": "2026-12-12T07:02:20.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1cf17a0b0ee21195c6a902.jpg",
       "ozet": "ECEM Erkek, hakkında bilinmeyenleri Melis İşiten’in sunduğu YouTube programı “Zaten Şov”da anlattı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube Music şarkı sözleri ekranı yenilendi",
-      "link": "https://shiftdelete.net/youtube-music-sarki-sozleri-bolunmus-gorunum",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-12T05:02:59.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/12/youtube-music-uygulamasi-kapak-1212.jpg",
-      "ozet": "YouTube Music'in Android uygulamasında Şu An Çalıyor ekranı değişti. Şarkı sözleri artık oynatma kontrolleriyle aynı ekranda bölünmüş görünümde açılıyor.",
       "eslesen": "youtube"
     }
   ],
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 68,
       "adet": 1
     },
     {
@@ -112,7 +102,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 16,
+      "okunan": 15,
       "adet": 0
     },
     {
@@ -153,7 +143,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Webrazzi",
