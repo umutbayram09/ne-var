@@ -1,6 +1,36 @@
 {
-  "guncelleme": "2026-12-14T07:35:44.094Z",
+  "guncelleme": "2026-12-14T09:59:55.378Z",
   "haberler": [
+    {
+      "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
+      "link": "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
+      "kaynak": "TRT Haber",
+      "konu": "Gündem",
+      "tarih": "2026-12-14T09:33:00.000Z",
+      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/telegram-ru-flag-a-2481589.jpg",
+      "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para ceza",
+      "link": "https://www.bloomberght.com/rusya-da-telegram-ve-youtube-da-reklam-verenlere-para-ceza-3797592",
+      "kaynak": "Bloomberg HT",
+      "konu": "Ekonomi",
+      "tarih": "2026-12-14T09:32:49.000Z",
+      "resim": "https://geoim.bloomberght.com/l/2026/12/14/ver1797240826/3797592/jpg/1280x720",
+      "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak/4158104",
+      "kaynak": "Anadolu Ajansı",
+      "konu": "Gündem",
+      "tarih": "2026-12-14T09:28:56.000Z",
+      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/14/thumbs_b_c_91b15ee5dc6abda9a145baca19dfa21e.jpg",
+      "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Ecem Erkek: Âşık olursam ayarım bozulur",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/ecem-erkek-asik-olursam-ayarim-bozulur-43411213",
@@ -19,7 +49,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "TRT Haber",
@@ -27,7 +57,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sabah",
@@ -50,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 69,
       "adet": 0
     },
     {
@@ -99,7 +129,7 @@
       "url": "https://www.bloomberght.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Anadolu Ajansı Spor",
@@ -114,7 +144,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 33,
+      "okunan": 27,
       "adet": 0
     },
     {
