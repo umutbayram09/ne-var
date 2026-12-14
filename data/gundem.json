@@ -1,6 +1,116 @@
 {
-  "guncelleme": "2026-12-14T13:32:57.393Z",
+  "guncelleme": "2026-12-14T15:43:45.744Z",
   "olaylar": [
+    {
+      "id": "canli--vPlOqYLgAs",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Cumhurbaşkanı Erdoğan ve ABD Başkanı Trump Görüşecek: S-400 ve F-35 Düğümü Çözülüyor Mu?”",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "-vPlOqYLgAs",
+      "baslik": "#CANLI - Cumhurbaşkanı Erdoğan ve ABD Başkanı Trump Görüşecek: S-400 ve F-35 Düğümü Çözülüyor Mu?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/-vPlOqYLgAs/mqdefault.jpg?v=6b2006ea"
+    },
+    {
+      "id": "canli-iprfIuhUKeM",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Erdoğan ABD'de! G20 Zirvesi Başlıyor | CANLI HABER”",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "iprfIuhUKeM",
+      "baslik": "Erdoğan ABD'de! G20 Zirvesi Başlıyor | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/iprfIuhUKeM/mqdefault.jpg?v=6b2002f6"
+    },
+    {
+      "id": "canli-1ZPEqR96bmo",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Sinem Fıstıkoğlu ile Haber Bülteni”",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "1ZPEqR96bmo",
+      "baslik": "#CANLI Sinem Fıstıkoğlu ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/1ZPEqR96bmo/mqdefault.jpg?v=6b1eee5e"
+    },
+    {
+      "id": "esik-100000-DHThE_fWONU",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “FON, BELEDİYE, BORSA YETMEDİ.... TOPLUMSAL ÇÜRÜMEDE SON DURAK; 13 BİN TON BUĞDAYI DA ÇALMIŞLAR!” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "DHThE_fWONU",
+      "baslik": "FON, BELEDİYE, BORSA YETMEDİ.... TOPLUMSAL ÇÜRÜMEDE SON DURAK; 13 BİN TON BUĞDAYI DA ÇALMIŞLAR!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/DHThE_fWONU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-sku_dZHQ9Pg",
+      "tur": "esik",
+      "metin": "DW Türkçe kanalının “Önce Erdoğan'ın uçağını aldılar. Şimdi Türkiye'den ne istiyorlar?” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "sku_dZHQ9Pg",
+      "baslik": "Önce Erdoğan'ın uçağını aldılar. Şimdi Türkiye'den ne istiyorlar?",
+      "kanal": "DW Türkçe",
+      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
+      "resim": "https://i.ytimg.com/vi/sku_dZHQ9Pg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-pUHqpZSmPbg",
+      "tur": "esik",
+      "metin": "TÜRKPRO kanalının “GTA 6 DA BU GİZLİ ARABAYI KİMSE AÇAMADI - GTA 6” videosu 2 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "pUHqpZSmPbg",
+      "baslik": "GTA 6 DA BU GİZLİ ARABAYI KİMSE AÇAMADI - GTA 6",
+      "kanal": "TÜRKPRO",
+      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
+      "resim": "https://i.ytimg.com/vi/pUHqpZSmPbg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-v-jJ4wGbhMw",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Halay time 😊 #hayrettin #kaos #kaosshow” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "v-jJ4wGbhMw",
+      "baslik": "Halay time 😊 #hayrettin #kaos #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/v-jJ4wGbhMw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000-BQmJMrhHOK0",
+      "tur": "esik",
+      "metin": "Brawl Stars kanalının “Ruby and Rey Love Story! (Brawl Stars Animation)” videosu 2 günde 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "BQmJMrhHOK0",
+      "baslik": "Ruby and Rey Love Story! (Brawl Stars Animation)",
+      "kanal": "Brawl Stars",
+      "kanalId": "UCooVYzDxdwTtGYAkcPmOgOw",
+      "resim": "https://i.ytimg.com/vi/BQmJMrhHOK0/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-tw1nGAG2UqY",
+      "tur": "esik",
+      "metin": "BoraLo kanalının “Minecraft'ın EN DUYGUSAL VİDEOSU 😭 (ağlamamak imkansız)” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "tw1nGAG2UqY",
+      "baslik": "Minecraft'ın EN DUYGUSAL VİDEOSU 😭 (ağlamamak imkansız)",
+      "kanal": "BoraLo",
+      "kanalId": "UClSRQHOTv8551MUhNrtah2A",
+      "resim": "https://i.ytimg.com/vi/tw1nGAG2UqY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-5urZDBTiXpw",
+      "tur": "esik",
+      "metin": "MINEGREEN kanalının “KÖPEK BALIKLARINA YEM OLDUK!” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T15:43:45.744Z",
+      "videoId": "5urZDBTiXpw",
+      "baslik": "KÖPEK BALIKLARINA YEM OLDUK!",
+      "kanal": "MINEGREEN",
+      "kanalId": "UCHz00jWJCKoUhetxfeq60mw",
+      "resim": "https://i.ytimg.com/vi/5urZDBTiXpw/mqdefault.jpg"
+    },
     {
       "id": "trend-VmlndoikuWY",
       "tur": "trend",
@@ -1892,116 +2002,6 @@
       "kanal": "Fatih Altaylı",
       "kanalId": "UCdS7OE5qbJQc7AG4SwlTzKg",
       "resim": "https://i.ytimg.com/vi/XZA3CcUpApQ/mqdefault.jpg"
-    },
-    {
-      "id": "canli-sPSbQq1CGgU",
-      "tur": "canli",
-      "metin": "Galatasaray canlı yayına başladı: “🔴 Galatasaray - Primorje Rijeka (European Aquatics Conference Cup 2. Eleme Turu F Grubu 2. Maç)”",
-      "tarih": "2026-12-12T15:32:07.601Z",
-      "videoId": "sPSbQq1CGgU",
-      "baslik": "🔴 Galatasaray - Primorje Rijeka (European Aquatics Conference Cup 2. Eleme Turu F Grubu 2. Maç)",
-      "kanal": "Galatasaray",
-      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
-      "resim": "https://i.ytimg.com/vi/sPSbQq1CGgU/mqdefault.jpg?v=6b1d522a"
-    },
-    {
-      "id": "esik-100000-UM-IA1yuuLM",
-      "tur": "esik",
-      "metin": "Galatasaray kanalının “🔴 Eyüpspor U19 - Galatasaray U19 (U19 PAF Ligi 15. Hafta)” videosu 2 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T15:32:07.601Z",
-      "videoId": "UM-IA1yuuLM",
-      "baslik": "🔴 Eyüpspor U19 - Galatasaray U19 (U19 PAF Ligi 15. Hafta)",
-      "kanal": "Galatasaray",
-      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
-      "resim": "https://i.ytimg.com/vi/UM-IA1yuuLM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-W_nNtKjIcuw",
-      "tur": "esik",
-      "metin": "Minecraft Parodileri kanalının “Arda ve Rüzgar Gece 3 Dönercisi Oldu - Minecraft” videosu 8 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T15:32:07.601Z",
-      "videoId": "W_nNtKjIcuw",
-      "baslik": "Arda ve Rüzgar Gece 3 Dönercisi Oldu - Minecraft",
-      "kanal": "Minecraft Parodileri",
-      "kanalId": "UC2XbMXD6jSrixkpgs7vHFUA",
-      "resim": "https://i.ytimg.com/vi/W_nNtKjIcuw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-edAg5q94fiY",
-      "tur": "esik",
-      "metin": "Noluyo Ya ¿ kanalının “Kulun Köln Olayım Almanya !” videosu 8 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T15:32:07.601Z",
-      "videoId": "edAg5q94fiY",
-      "baslik": "Kulun Köln Olayım Almanya !",
-      "kanal": "Noluyo Ya ¿",
-      "kanalId": "UC4-bGrwiQOCVpvQwEGWaqGA",
-      "resim": "https://i.ytimg.com/vi/edAg5q94fiY/mqdefault.jpg"
-    },
-    {
-      "id": "canli-H8Gv9Sa1sUs",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Nagihan Turhan ile Haber Bülteni”",
-      "tarih": "2026-12-12T14:18:22.231Z",
-      "videoId": "H8Gv9Sa1sUs",
-      "baslik": "#CANLI Nagihan Turhan ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/H8Gv9Sa1sUs/mqdefault.jpg?v=6b1d4fd5"
-    },
-    {
-      "id": "canli-iBElDoZURNc",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Balkanları Sarsan Patlama: Sebebi Ne? | CANLI HABER”",
-      "tarih": "2026-12-12T14:18:22.231Z",
-      "videoId": "iBElDoZURNc",
-      "baslik": "Balkanları Sarsan Patlama: Sebebi Ne? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/iBElDoZURNc/mqdefault.jpg?v=6b1d43c2"
-    },
-    {
-      "id": "canli-a_xOnSay4nI",
-      "tur": "canli",
-      "metin": "Socrates Dergi canlı yayına başladı: “🔴 CANLI | Kuzguncuk FK'nın Gidişatı, Liverpool - Leeds, 2027 Yılının Rengi, Rooney | Gol Yağmuru #13”",
-      "tarih": "2026-12-12T14:18:22.231Z",
-      "videoId": "a_xOnSay4nI",
-      "baslik": "🔴 CANLI | Kuzguncuk FK'nın Gidişatı, Liverpool - Leeds, 2027 Yılının Rengi, Rooney | Gol Yağmuru #13",
-      "kanal": "Socrates Dergi",
-      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "resim": "https://i.ytimg.com/vi/a_xOnSay4nI/mqdefault.jpg?v=6b1d1157"
-    },
-    {
-      "id": "esik-100000-lePruT1A0yk",
-      "tur": "esik",
-      "metin": "TRT SPOR kanalının “Konferans Ligi 5. Hafta | Brighton - Monaco (Özet)” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T14:18:22.231Z",
-      "videoId": "lePruT1A0yk",
-      "baslik": "Konferans Ligi 5. Hafta | Brighton - Monaco (Özet)",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/lePruT1A0yk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-4wyemz_-Yf0",
-      "tur": "esik",
-      "metin": "Eva Records kanalının “Semicenk - Gözlerin Yabancı” videosu 22 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T14:18:22.231Z",
-      "videoId": "4wyemz_-Yf0",
-      "baslik": "Semicenk - Gözlerin Yabancı",
-      "kanal": "Eva Records",
-      "kanalId": "UCcSC5SQ7WeTZbSLEdPcgPAg",
-      "resim": "https://i.ytimg.com/vi/4wyemz_-Yf0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-oOkk8T1WoEk",
-      "tur": "esik",
-      "metin": "Dua Lipa - Topic kanalının “Go Easy” videosu 2 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-12T14:18:22.231Z",
-      "videoId": "oOkk8T1WoEk",
-      "baslik": "Go Easy",
-      "kanal": "Dua Lipa - Topic",
-      "kanalId": "UCzVb0SIXp9q9PeKCcFjsBtA",
-      "resim": "https://i.ytimg.com/vi/oOkk8T1WoEk/mqdefault.jpg"
     }
   ]
 }
