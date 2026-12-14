@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-14T20:07:02.935Z",
+  "guncelleme": "2026-12-14T21:30:37.857Z",
   "olaylar": [
+    {
+      "id": "canli-8dF0BGNvBkc",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “\"Türkiye ile F-35'te Anlaştık\" | G20 LİDERLER ZİRVESİ CANLI YAYIN | SON DAKİKA HABER”",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "8dF0BGNvBkc",
+      "baslik": "\"Türkiye ile F-35'te Anlaştık\" | G20 LİDERLER ZİRVESİ CANLI YAYIN | SON DAKİKA HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/8dF0BGNvBkc/mqdefault.jpg?v=6b205d97"
+    },
+    {
+      "id": "plan-hf2EDwJq8CA",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Salı 20:50 için canlı yayın planladı: “Pınar Erbaş ile Haber Bülteni”",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "hf2EDwJq8CA",
+      "baslik": "Pınar Erbaş ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/hf2EDwJq8CA/mqdefault.jpg?v=6b205b3c"
+    },
+    {
+      "id": "plan-qluDyg3FC3k",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Salı 17:50 için canlı yayın planladı: “Sinem Fıstıkoğlu ile Haber Bülteni”",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "qluDyg3FC3k",
+      "baslik": "Sinem Fıstıkoğlu ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/qluDyg3FC3k/mqdefault.jpg?v=6b205390"
+    },
+    {
+      "id": "plan-nDBMNciSRsw",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Salı 16:50 için canlı yayın planladı: “Burak Tatari ile Dünyanın Sesi”",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "nDBMNciSRsw",
+      "baslik": "Burak Tatari ile Dünyanın Sesi",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/nDBMNciSRsw/mqdefault.jpg?v=6b2052f3"
+    },
+    {
+      "id": "plan-qvvz0Y17E_g",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Salı 10:50 için canlı yayın planladı: “Can Coşkun ile Gündem Masası”",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "qvvz0Y17E_g",
+      "baslik": "Can Coşkun ile Gündem Masası",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/qvvz0Y17E_g/mqdefault.jpg?v=6b20520d"
+    },
+    {
+      "id": "esik-100000-yPp44Rcd364",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Evden Çıkarken İç Çamaşırınıza Dikkat Edin I Seda Sayan ile Bacıların Bacısı” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "yPp44Rcd364",
+      "baslik": "Evden Çıkarken İç Çamaşırınıza Dikkat Edin I Seda Sayan ile Bacıların Bacısı",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/yPp44Rcd364/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-FO4XyuBConc",
+      "tur": "esik",
+      "metin": "İsmail Özbey - Topic kanalının “Tekamül 2” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T21:30:37.857Z",
+      "videoId": "FO4XyuBConc",
+      "baslik": "Tekamül 2",
+      "kanal": "İsmail Özbey - Topic",
+      "kanalId": "UCd6xTOvEX7FX6YSNvvSwMtA",
+      "resim": "https://i.ytimg.com/vi/FO4XyuBConc/mqdefault.jpg"
+    },
     {
       "id": "trend-_D2J1tvjhXc",
       "tur": "trend",
@@ -1936,94 +2013,6 @@
       "kanal": "Justin Toca",
       "kanalId": "UCsyZfWnp9dHdbWnOmDWqkIA",
       "resim": "https://i.ytimg.com/vi/jRhGToku0mM/mqdefault.jpg"
-    },
-    {
-      "id": "plan-qH23WRcL-x0",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Pazar 19:50 için canlı yayın planladı: “Nedim Bayhan ile Haber Bülteni”",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "qH23WRcL-x0",
-      "baslik": "Nedim Bayhan ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/qH23WRcL-x0/mqdefault.jpg?v=6b1da57f"
-    },
-    {
-      "id": "plan-j1pREEZuNI4",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Pazar 14:50 için canlı yayın planladı: “Nagihan Turhan ile Haber Bülteni”",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "j1pREEZuNI4",
-      "baslik": "Nagihan Turhan ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/j1pREEZuNI4/mqdefault.jpg?v=6b1da1b6"
-    },
-    {
-      "id": "plan-y9s3TT1NNWg",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Pazar 08:50 için canlı yayın planladı: “Gülinay Selçuk ile Haber Bülteni”",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "y9s3TT1NNWg",
-      "baslik": "Gülinay Selçuk ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/y9s3TT1NNWg/mqdefault.jpg?v=6b1da188"
-    },
-    {
-      "id": "canli-4f4rzuh2fs4",
-      "tur": "canli",
-      "metin": "TeknoSeyir canlı yayına başladı: “Bethesda'dan Anlamlı Hareket, The Game Awards 2026'da Yaşananlar/ Oyun Gündemi #48”",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "4f4rzuh2fs4",
-      "baslik": "Bethesda'dan Anlamlı Hareket, The Game Awards 2026'da Yaşananlar/ Oyun Gündemi #48",
-      "kanal": "TeknoSeyir",
-      "kanalId": "UCFIHrIGT0MBMRHzQtmzOWlQ",
-      "resim": "https://i.ytimg.com/vi/4f4rzuh2fs4/mqdefault.jpg?v=6b1d84f4"
-    },
-    {
-      "id": "esik-100000-V8JGTgEPw8Y",
-      "tur": "esik",
-      "metin": "Evrim Ağacı kanalının “Kediler Neden Mırlar?” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "V8JGTgEPw8Y",
-      "baslik": "Kediler Neden Mırlar?",
-      "kanal": "Evrim Ağacı",
-      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
-      "resim": "https://i.ytimg.com/vi/V8JGTgEPw8Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-yDLLDtCPMIE",
-      "tur": "esik",
-      "metin": "ScarNox - Topic kanalının “Dayı Sizi Bekliyor 2” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "yDLLDtCPMIE",
-      "baslik": "Dayı Sizi Bekliyor 2",
-      "kanal": "ScarNox - Topic",
-      "kanalId": "UCDRRSfMafziqkQptMejhsQw",
-      "resim": "https://i.ytimg.com/vi/yDLLDtCPMIE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-9OKB6xjbLoQ",
-      "tur": "esik",
-      "metin": "EmirhanCTN Roblox kanalının “1000 DERECE BIÇAK VS TEREYAĞI! 😱 | Roblox” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "9OKB6xjbLoQ",
-      "baslik": "1000 DERECE BIÇAK VS TEREYAĞI! 😱 | Roblox",
-      "kanal": "EmirhanCTN Roblox",
-      "kanalId": "UCKyasU_ct-abyrElyMt09tg",
-      "resim": "https://i.ytimg.com/vi/9OKB6xjbLoQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-C_Tx3IJFQeQ",
-      "tur": "esik",
-      "metin": "PUBG MOBILE Türkiye kanalının “TARİH YAZMAK İÇİN HAZIRLANDILAR! I 2026 PMGC I BÜYÜK FİNALLER I 2. GÜN” videosu 3 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T20:12:01.540Z",
-      "videoId": "C_Tx3IJFQeQ",
-      "baslik": "TARİH YAZMAK İÇİN HAZIRLANDILAR! I 2026 PMGC I BÜYÜK FİNALLER I 2. GÜN",
-      "kanal": "PUBG MOBILE Türkiye",
-      "kanalId": "UCbirTc2eA8spyfd2Y8Ak6lg",
-      "resim": "https://i.ytimg.com/vi/C_Tx3IJFQeQ/mqdefault.jpg"
     }
   ]
 }
