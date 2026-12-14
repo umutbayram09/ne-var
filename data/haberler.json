@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-14T13:55:36.787Z",
+  "guncelleme": "2026-12-14T15:56:06.048Z",
   "haberler": [
+    {
+      "baslik": "ShiftDelete.Net’in ekran yüzü olmak ister misin? Yeni çalışma arkadaşları arıyoruz",
+      "link": "https://shiftdelete.net/shiftdelete-netin-ekran-yuzu-olmak-ister-misin-yeni-calisma-arkadaslari-ariyoruz",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-14T14:07:00.000Z",
+      "resim": "https://ares.shiftdelete.net/2026/06/video-yuzu-shiftdelete.webp",
+      "ozet": "ShiftDelete.Net olarak WEB tarafında ayda 5 milyonu aşan tekil ziyaretçisi, yaklaşık 2.3 milyon YouTube abonesi ve ayda 20 milyonlara varan izlenme rakamları ile Türkiye’nin en büyük teknoloji yayını. ShiftDelete.Net eki",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Beni o evlilikten kurtardı",
       "link": "https://www.hurriyet.com.tr/kelebek/stil/beni-o-evlilikten-kurtardi-43413929",
@@ -70,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 73,
       "adet": 0
     },
     {
@@ -134,7 +144,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 18,
+      "okunan": 22,
       "adet": 0
     },
     {
@@ -143,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
