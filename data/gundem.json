@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-14T03:07:19.068Z",
+  "guncelleme": "2026-12-14T05:16:12.257Z",
   "olaylar": [
+    {
+      "id": "canli-F0jx0AkGEYA",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Haber Bülteni”",
+      "tarih": "2026-12-14T05:16:12.257Z",
+      "videoId": "F0jx0AkGEYA",
+      "baslik": "#CANLI Merve Ekinci ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/F0jx0AkGEYA/mqdefault.jpg?v=6b1eed2b"
+    },
     {
       "id": "esik-100000-0TPEzWaMNa4",
       "tur": "esik",
@@ -2046,17 +2057,6 @@
       "kanal": "SÖZCÜ Televizyonu",
       "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
       "resim": "https://i.ytimg.com/vi/QZ_r6o0R0n0/mqdefault.jpg?v=6b1c3e5e"
-    },
-    {
-      "id": "esik-100000-zKjE5r5pRws",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 12.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 7 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-12T04:31:54.132Z",
-      "videoId": "zKjE5r5pRws",
-      "baslik": "MasterChef Türkiye 12.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/zKjE5r5pRws/mqdefault.jpg"
     }
   ]
 }
