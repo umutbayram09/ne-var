@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-14T09:59:55.378Z",
+  "guncelleme": "2026-12-14T11:56:38.453Z",
   "haberler": [
+    {
+      "baslik": "Beni o evlilikten kurtardı",
+      "link": "https://www.hurriyet.com.tr/kelebek/stil/beni-o-evlilikten-kurtardi-43413929",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-14T11:24:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1fd1f4052c311acfb5d65a.jpg",
+      "ozet": "Almula Merter’in YouTube programı “Almula Merter’le Ne Var Ne Yok?”a Esin Övet konuk oldu.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
       "link": "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
@@ -29,16 +39,6 @@
       "tarih": "2026-12-14T09:28:56.000Z",
       "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/14/thumbs_b_c_91b15ee5dc6abda9a145baca19dfa21e.jpg",
       "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Ecem Erkek: Âşık olursam ayarım bozulur",
-      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/ecem-erkek-asik-olursam-ayarim-bozulur-43411213",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-12T07:02:20.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1cf17a0b0ee21195c6a902.jpg",
-      "ozet": "ECEM Erkek, hakkında bilinmeyenleri Melis İşiten’in sunduğu YouTube programı “Zaten Şov”da anlattı.",
       "eslesen": "youtube"
     }
   ],
@@ -80,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 71,
       "adet": 0
     },
     {
@@ -144,7 +144,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 27,
+      "okunan": 25,
       "adet": 0
     },
     {
