@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14T15:56:06.048Z",
+  "guncelleme": "2026-12-14T17:40:07.085Z",
   "haberler": [
     {
       "baslik": "ShiftDelete.Net’in ekran yüzü olmak ister misin? Yeni çalışma arkadaşları arıyoruz",
@@ -12,32 +12,12 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "Beni o evlilikten kurtardı",
-      "link": "https://www.hurriyet.com.tr/kelebek/stil/beni-o-evlilikten-kurtardi-43413929",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-14T11:24:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1fd1f4052c311acfb5d65a.jpg",
-      "ozet": "Almula Merter’in YouTube programı “Almula Merter’le Ne Var Ne Yok?”a Esin Övet konuk oldu.",
-      "eslesen": "youtube"
-    },
-    {
       "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
       "link": "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
       "kaynak": "TRT Haber",
       "konu": "Gündem",
       "tarih": "2026-12-14T09:33:00.000Z",
       "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/telegram-ru-flag-a-2481589.jpg",
-      "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası",
-      "link": "https://www.bloomberght.com/rusya-da-telegram-ve-youtube-da-reklam-verenlere-para-cezasi-3797592",
-      "kaynak": "Bloomberg HT",
-      "konu": "Ekonomi",
-      "tarih": "2026-12-14T09:32:49.000Z",
-      "resim": "https://geoim.bloomberght.com/l/2026/12/14/ver1797240826/3797592/jpg/1280x720",
       "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
       "eslesen": "youtube"
     }
@@ -79,17 +59,17 @@
       "kaynak": "Hürriyet",
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
-      "durum": "OK",
-      "okunan": 73,
-      "adet": 0
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "fetch failed"
     },
     {
       "kaynak": "Habertürk",
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
-      "durum": "OK",
-      "okunan": 100,
-      "adet": 0
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "fetch failed"
     },
     {
       "kaynak": "Sözcü",
@@ -127,9 +107,9 @@
       "kaynak": "Bloomberg HT",
       "konu": "Ekonomi",
       "url": "https://www.bloomberght.com/rss",
-      "durum": "OK",
-      "okunan": 50,
-      "adet": 1
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "fetch failed"
     },
     {
       "kaynak": "Anadolu Ajansı Spor",
@@ -175,9 +155,9 @@
       "kaynak": "Hürriyet Kelebek",
       "konu": "Magazin",
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
-      "durum": "OK",
-      "okunan": 100,
-      "adet": 1
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "fetch failed"
     },
     {
       "kaynak": "Beyazperde",
