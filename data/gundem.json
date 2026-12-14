@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-14T05:16:12.257Z",
+  "guncelleme": "2026-12-14T07:27:28.869Z",
   "olaylar": [
+    {
+      "id": "plan-t-pxtATl66w",
+      "tur": "plan",
+      "metin": "Medyascope TV, Pazartesi 11:00 için canlı yayın planladı: “TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI”",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "t-pxtATl66w",
+      "baslik": "TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg?v=6b1f8a77"
+    },
+    {
+      "id": "canli-A086NteuDrY",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - WhatsApp, Instagram ve Facebook'ta Erişim Sorunu! | Meta Platformlarında Küresel Kesinti”",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "A086NteuDrY",
+      "baslik": "#CANLI - WhatsApp, Instagram ve Facebook'ta Erişim Sorunu! | Meta Platformlarında Küresel Kesinti",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/A086NteuDrY/mqdefault.jpg?v=6b1f9218"
+    },
+    {
+      "id": "canli-tEFBVjZpZ2E",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨İstanbul'da 10 Katlı Binada Yangın Çıktı! Mahsur Kalanların Olduğu Bildirildi|CANLI HABER”",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "tEFBVjZpZ2E",
+      "baslik": "SON DAKİKA🚨İstanbul'da 10 Katlı Binada Yangın Çıktı! Mahsur Kalanların Olduğu Bildirildi|CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/tEFBVjZpZ2E/mqdefault.jpg?v=6b1f89a6"
+    },
+    {
+      "id": "esik-100000-q_1hrBbRMZA",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 13.12.2026 @masterchefturkiye​” videosu 9 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "q_1hrBbRMZA",
+      "baslik": "MasterChef Türkiye | 13.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/q_1hrBbRMZA/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-X3S_hX-VJUQ",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 2026 4. Kısım | 13.12.2026 @masterchefturkiye​” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "X3S_hX-VJUQ",
+      "baslik": "MasterChef Türkiye 2026 4. Kısım | 13.12.2026 @masterchefturkiye​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/X3S_hX-VJUQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-DCDs1eWPFpE",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 14.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "DCDs1eWPFpE",
+      "baslik": "MasterChef Türkiye 14.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/DCDs1eWPFpE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-WyMyAOR1v_I",
+      "tur": "esik",
+      "metin": "beIN SPORTS Türkiye kanalının “🤕 Maç içerisinde kafasından yaralanan N’Golo Kante, mücadeleyi başı sarılı şekilde tamamladı” videosu 12 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-14T07:27:28.869Z",
+      "videoId": "WyMyAOR1v_I",
+      "baslik": "🤕 Maç içerisinde kafasından yaralanan N’Golo Kante, mücadeleyi başı sarılı şekilde tamamladı",
+      "kanal": "beIN SPORTS Türkiye",
+      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "resim": "https://i.ytimg.com/vi/WyMyAOR1v_I/mqdefault.jpg"
+    },
     {
       "id": "canli-F0jx0AkGEYA",
       "tur": "canli",
@@ -2035,28 +2112,6 @@
       "kanal": "YED SHOW",
       "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
       "resim": "https://i.ytimg.com/vi/12_OALma7zQ/mqdefault.jpg"
-    },
-    {
-      "id": "canli-62QVuR824K8",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Yurdun Dört Bir Yanından Kar Manzaraları! | CANLI HABER”",
-      "tarih": "2026-12-12T06:18:45.271Z",
-      "videoId": "62QVuR824K8",
-      "baslik": "Yurdun Dört Bir Yanından Kar Manzaraları! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/62QVuR824K8/mqdefault.jpg?v=6b1ce3b9"
-    },
-    {
-      "id": "canli-QZ_r6o0R0n0",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Gülinay Selçuk ile Haber Bülteni”",
-      "tarih": "2026-12-12T06:18:45.271Z",
-      "videoId": "QZ_r6o0R0n0",
-      "baslik": "#CANLI Gülinay Selçuk ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/QZ_r6o0R0n0/mqdefault.jpg?v=6b1c3e5e"
     }
   ]
 }
