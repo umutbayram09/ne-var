@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-14T03:18:15.604Z",
+  "guncelleme": "2026-12-14T05:25:28.170Z",
   "haberler": [
+    {
+      "baslik": "NAZA belgeseli 6.2 milyon izlenmeyi aştı",
+      "link": "https://www.hurriyet.com.tr/dunya/naza-belgeseli-6-2-milyon-izlenmeyi-asti-43413254",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-14T04:00:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1f02d19a7be0d9c9fa9f4d.jpg",
+      "ozet": "The Guardian’ın hazırladığı, Yuval Abraham ve Rachel Szor’un yönettiği, yapımcılığını gazete ile Jonathan Glazer’ın üstlendiği “NAZA” belgeseli, 7 Aralık’ta YouTube ve gazete sitesinde ücretsiz gösterime girmesinin ardın",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Ecem Erkek: Âşık olursam ayarım bozulur",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/ecem-erkek-asik-olursam-ayarim-bozulur-43411213",
@@ -50,8 +60,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
-      "adet": 0
+      "okunan": 67,
+      "adet": 1
     },
     {
       "kaynak": "Habertürk",
