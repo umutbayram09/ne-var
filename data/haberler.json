@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T05:48:43.172Z",
+  "guncelleme": "2026-12-15T07:55:28.513Z",
   "haberler": [
     {
       "baslik": "ShiftDelete.Net’in ekran yüzü olmak ister misin? Yeni çalışma arkadaşları arıyoruz",
@@ -19,16 +19,6 @@
       "tarih": "2026-12-14T11:24:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1fd1f4052c311acfb5d65a.jpg",
       "ozet": "Almula Merter’in YouTube programı “Almula Merter’le Ne Var Ne Yok?”a Esin Övet konuk oldu.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası",
-      "link": "https://www.bloomberght.com/rusya-da-telegram-ve-youtube-da-reklam-verenlere-para-cezasi-3797592",
-      "kaynak": "Bloomberg HT",
-      "konu": "Ekonomi",
-      "tarih": "2026-12-14T09:32:49.000Z",
-      "resim": "https://geoim.bloomberght.com/l/2026/12/14/ver1797240826/3797592/jpg/1280x720",
-      "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
       "eslesen": "youtube"
     }
   ],
@@ -70,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 65,
       "adet": 0
     },
     {
@@ -102,7 +92,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 16,
+      "okunan": 15,
       "adet": 0
     },
     {
@@ -119,7 +109,7 @@
       "url": "https://www.bloomberght.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Anadolu Ajansı Spor",
@@ -134,7 +124,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 23,
+      "okunan": 29,
       "adet": 0
     },
     {
