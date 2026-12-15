@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-15T03:08:14.856Z",
+  "guncelleme": "2026-12-15T05:09:40.981Z",
   "olaylar": [
+    {
+      "id": "canli-HHS6e3yYsUE",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Haber Bülteni”",
+      "tarih": "2026-12-15T05:09:40.981Z",
+      "videoId": "HHS6e3yYsUE",
+      "baslik": "#CANLI Merve Ekinci ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/HHS6e3yYsUE/mqdefault.jpg?v=6b2051b4"
+    },
+    {
+      "id": "esik-100000-mWdzI_ae2Ak",
+      "tur": "esik",
+      "metin": "beIN SPORTS Türkiye kanalının “Hull City - Tottenham | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-15T05:09:40.981Z",
+      "videoId": "mWdzI_ae2Ak",
+      "baslik": "Hull City - Tottenham | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "kanal": "beIN SPORTS Türkiye",
+      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "resim": "https://i.ytimg.com/vi/mWdzI_ae2Ak/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-p0YoMSsIU1g",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 15.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-15T05:09:40.981Z",
+      "videoId": "p0YoMSsIU1g",
+      "baslik": "MasterChef Türkiye 15.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/p0YoMSsIU1g/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-mPw7h5GSyMQ",
       "tur": "esik",
@@ -1969,39 +2002,6 @@
       "kanal": "Eva Records",
       "kanalId": "UCcSC5SQ7WeTZbSLEdPcgPAg",
       "resim": "https://i.ytimg.com/vi/4wyemz_-Yf0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-edAg5q94fiY",
-      "tur": "esik",
-      "metin": "Noluyo Ya ¿ kanalının “Kulun Köln Olayım Almanya !” videosu 20 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-13T03:14:05.257Z",
-      "videoId": "edAg5q94fiY",
-      "baslik": "Kulun Köln Olayım Almanya !",
-      "kanal": "Noluyo Ya ¿",
-      "kanalId": "UC4-bGrwiQOCVpvQwEGWaqGA",
-      "resim": "https://i.ytimg.com/vi/edAg5q94fiY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-uIbIC-9K7HA",
-      "tur": "esik",
-      "metin": "TepkiKolik kanalının “Tepkikolik Ekibinin Tuvalet ile İmtihanı!” videosu 3 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-13T03:14:05.257Z",
-      "videoId": "uIbIC-9K7HA",
-      "baslik": "Tepkikolik Ekibinin Tuvalet ile İmtihanı!",
-      "kanal": "TepkiKolik",
-      "kanalId": "UC49if6153NFe5lUNFSmIDxw",
-      "resim": "https://i.ytimg.com/vi/uIbIC-9K7HA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-xLrmIE0yAWY",
-      "tur": "esik",
-      "metin": "Remzi Kamalak kanalının “Köyferans Ligi 4.Maç! OHAA! AS Kadro'dan OYUNCU GİTTİ!! 😱😱 Bu Maçı İzlereken KAFAYI YİCEKSİNİZ!” videosu 15 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-13T03:14:05.257Z",
-      "videoId": "xLrmIE0yAWY",
-      "baslik": "Köyferans Ligi 4.Maç! OHAA! AS Kadro'dan OYUNCU GİTTİ!! 😱😱 Bu Maçı İzlereken KAFAYI YİCEKSİNİZ!",
-      "kanal": "Remzi Kamalak",
-      "kanalId": "UCbaLwi1xl2wUNNZycbfQdIg",
-      "resim": "https://i.ytimg.com/vi/xLrmIE0yAWY/mqdefault.jpg"
     }
   ]
 }
