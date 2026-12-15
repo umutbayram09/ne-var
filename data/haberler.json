@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-15T18:20:15.937Z",
+  "guncelleme": "2026-12-15T19:58:35.838Z",
   "haberler": [
+    {
+      "baslik": "Fenerbahçe-Trabzonspor maçının VAR kayıtları açıklandı: 'Kontrolsüz müdahale!'",
+      "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macinin-var-kayitlari-aciklandi-kontrolsuz-mudahale-43415463",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-15T17:52:03.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b217d80052c311acfb5dc9a.jpg",
+      "ozet": "Trendyol Süper Lig'de 15. haftanın VAR kayıtları yayınlandı. Türkiye Futbol Federasyonu Merkez Hakem Kurulu, kayıtları YouTube üzerinden yayına verdi.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Patreon nedir, nasıl kullanılır? Türkiye rehberi",
       "link": "https://shiftdelete.net/patreon-nedir-nasil-kullanilir",
@@ -29,16 +39,6 @@
       "tarih": "2026-12-15T08:08:10.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b20f5520b0ee21195c6b402.jpg",
       "ozet": "Onur Büyüktopçu, Jülide Ateş’in YouTube programına katıldı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "ShiftDelete.Net’in ekran yüzü olmak ister misin? Yeni çalışma arkadaşları arıyoruz",
-      "link": "https://shiftdelete.net/shiftdelete-netin-ekran-yuzu-olmak-ister-misin-yeni-calisma-arkadaslari-ariyoruz",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-14T14:07:00.000Z",
-      "resim": "https://ares.shiftdelete.net/2026/06/video-yuzu-shiftdelete.webp",
-      "ozet": "ShiftDelete.Net olarak WEB tarafında ayda 5 milyonu aşan tekil ziyaretçisi, yaklaşık 2.3 milyon YouTube abonesi ve ayda 20 milyonlara varan izlenme rakamları ile Türkiye’nin en büyük teknoloji yayını. ShiftDelete.Net eki",
       "eslesen": "youtube"
     },
     {
@@ -91,7 +91,7 @@
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
       "okunan": 70,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Habertürk",
@@ -163,7 +163,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 3
+      "adet": 2
     },
     {
       "kaynak": "Webrazzi",
