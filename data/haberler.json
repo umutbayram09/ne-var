@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T02:15:57.546Z",
+  "guncelleme": "2026-12-15T04:09:13.303Z",
   "haberler": [
     {
       "baslik": "ShiftDelete.Net’in ekran yüzü olmak ister misin? Yeni çalışma arkadaşları arıyoruz",
@@ -19,16 +19,6 @@
       "tarih": "2026-12-14T11:24:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1fd1f4052c311acfb5d65a.jpg",
       "ozet": "Almula Merter’in YouTube programı “Almula Merter’le Ne Var Ne Yok?”a Esin Övet konuk oldu.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
-      "link": "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-14T09:33:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/telegram-ru-flag-a-2481589.jpg",
-      "ozet": "Rusya Federal Anti-Tekel Servisi (FAS), 1 Ocak 2027'den itibaren Telegram ve YouTube'da reklam yayımlayanlara ve reklam verenlere para cezası uygulanacağını bildirdi.",
       "eslesen": "youtube"
     },
     {
@@ -57,7 +47,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 72,
+      "okunan": 71,
       "adet": 0
     },
     {
