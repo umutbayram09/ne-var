@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-16T04:45:08.270Z",
+  "guncelleme": "2026-12-16T05:42:50.923Z",
   "haberler": [
     {
       "baslik": "'Yüzümü yıkamam sprey sıkarım'",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/yuzumu-yikamam-sprey-sikarim-43415541",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
       "tarih": "2026-12-16T04:00:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2190bf052c311acfb5ddb4.jpg",
       "ozet": "SEDA Sayan, Kafa TV’de programında ünlülerin hijyen alışkanlıklarıyla ilgili çarpıcı açıklamalar yaptı.",
@@ -44,8 +44,8 @@
     {
       "baslik": "Onur Büyüktopçu: Reyting savaşlarından yoruldum",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/onur-buyuktopcu-reyting-savaslarindan-yoruldum-43414702",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
       "tarih": "2026-12-15T08:08:10.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b20f5520b0ee21195c6b402.jpg",
       "ozet": "Onur Büyüktopçu, Jülide Ateş’in YouTube programına katıldı.",
@@ -100,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 72,
       "adet": 2
     },
     {
