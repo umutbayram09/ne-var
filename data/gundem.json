@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-16T13:28:18.667Z",
+  "guncelleme": "2026-12-16T14:19:19.263Z",
   "olaylar": [
+    {
+      "id": "canli-yQz4_GKpZxQ",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen anlatıyor”",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "yQz4_GKpZxQ",
+      "baslik": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen anlatıyor",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/yQz4_GKpZxQ/mqdefault.jpg"
+    },
+    {
+      "id": "canli-o9cxY2IShPE",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "o9cxY2IShPE",
+      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/o9cxY2IShPE/mqdefault.jpg?v=6b229862"
+    },
+    {
+      "id": "plan-F0sHnnUnsxc",
+      "tur": "plan",
+      "metin": "Habertürk TV, Çarşamba 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "F0sHnnUnsxc",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/F0sHnnUnsxc/mqdefault.jpg?v=6b229622"
+    },
+    {
+      "id": "canli-OovWN5aaNd8",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Burak Tatari ile Dünyanın Sesi”",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "OovWN5aaNd8",
+      "baslik": "#CANLI Burak Tatari ile Dünyanın Sesi",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/OovWN5aaNd8/mqdefault.jpg?v=6b21a8f5"
+    },
+    {
+      "id": "esik-100000-HaCUrAuVaKg",
+      "tur": "esik",
+      "metin": "Galatasaray kanalının “🎥 Günün Antrenmanı - 15.12.2026” videosu 17 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "HaCUrAuVaKg",
+      "baslik": "🎥 Günün Antrenmanı - 15.12.2026",
+      "kanal": "Galatasaray",
+      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
+      "resim": "https://i.ytimg.com/vi/HaCUrAuVaKg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-6Xy4E0T8Z_E",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “ㅤ” videosu 21 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "6Xy4E0T8Z_E",
+      "baslik": "ㅤ",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/6Xy4E0T8Z_E/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-9iIlA_FSfUA",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Yeni bölüm Cuma yayında 😊 #hayrettin #kaos #kaosshow” videosu 22 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T14:19:19.263Z",
+      "videoId": "9iIlA_FSfUA",
+      "baslik": "Yeni bölüm Cuma yayında 😊 #hayrettin #kaos #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/9iIlA_FSfUA/mqdefault.jpg"
+    },
     {
       "id": "canli-kHfaNbGOxjk",
       "tur": "canli",
@@ -2211,61 +2288,6 @@
       "kanal": "MINEGREEN",
       "kanalId": "UCHz00jWJCKoUhetxfeq60mw",
       "resim": "https://i.ytimg.com/vi/5urZDBTiXpw/mqdefault.jpg"
-    },
-    {
-      "id": "trend-VmlndoikuWY",
-      "tur": "trend",
-      "metin": "Ferited kanalının “OYUNUMUZ BOZULDU (son)” videosu trendlere 9. sıradan girdi.",
-      "tarih": "2026-12-14T13:32:57.393Z",
-      "videoId": "VmlndoikuWY",
-      "baslik": "OYUNUMUZ BOZULDU (son)",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/VmlndoikuWY/mqdefault.jpg"
-    },
-    {
-      "id": "canli-C1KnavZqaEs",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari ücret için gözler yarına çevrildi”",
-      "tarih": "2026-12-14T13:32:57.393Z",
-      "videoId": "C1KnavZqaEs",
-      "baslik": "#CANLI - Asgari ücret için gözler yarına çevrildi",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/C1KnavZqaEs/mqdefault.jpg?v=11"
-    },
-    {
-      "id": "plan-ktZfiCq8WPI",
-      "tur": "plan",
-      "metin": "Medyascope TV, Pazartesi 17:00 için canlı yayın planladı: “Kadir İnanır: Yeşilçam’ın ötesinde bir hayat | Filmleri, fikirleri ve mücadelesi | Zeytin Dalı”",
-      "tarih": "2026-12-14T13:32:57.393Z",
-      "videoId": "ktZfiCq8WPI",
-      "baslik": "Kadir İnanır: Yeşilçam’ın ötesinde bir hayat | Filmleri, fikirleri ve mücadelesi | Zeytin Dalı",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/ktZfiCq8WPI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-L5c8HBuOFyE",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “👏 Fenerbahçe taraftarları, N'Golo Kante'nin performansının hakkını teslim ediyor!” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T13:32:57.393Z",
-      "videoId": "L5c8HBuOFyE",
-      "baslik": "👏 Fenerbahçe taraftarları, N'Golo Kante'nin performansının hakkını teslim ediyor!",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/L5c8HBuOFyE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-upRxGHIK0XM",
-      "tur": "esik",
-      "metin": "Socrates Dergi kanalının “Tarihin En İyileri ve En Kötüleri I NBA Mitleri S2B8” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T13:32:57.393Z",
-      "videoId": "upRxGHIK0XM",
-      "baslik": "Tarihin En İyileri ve En Kötüleri I NBA Mitleri S2B8",
-      "kanal": "Socrates Dergi",
-      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "resim": "https://i.ytimg.com/vi/upRxGHIK0XM/mqdefault.jpg"
     }
   ]
 }
