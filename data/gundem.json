@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-16T21:09:57.068Z",
+  "guncelleme": "2026-12-16T22:02:44.079Z",
   "olaylar": [
+    {
+      "id": "plan-INpX-4mVjGM",
+      "tur": "plan",
+      "metin": "Habertürk TV, Perşembe 02:00 için canlı yayın planladı: “F-35 İle Türk Hava Gücü Nasıl Güçlenecek? | Açık Ve Net - 16 Aralık 2026”",
+      "tarih": "2026-12-16T22:02:44.079Z",
+      "videoId": "INpX-4mVjGM",
+      "baslik": "F-35 İle Türk Hava Gücü Nasıl Güçlenecek? | Açık Ve Net - 16 Aralık 2026",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/INpX-4mVjGM/mqdefault.jpg"
+    },
     {
       "id": "trend-M1FhYdg9qvA",
       "tur": "trend",
@@ -2354,83 +2365,6 @@
       "kanal": "EmirhanCTN Roblox",
       "kanalId": "UCKyasU_ct-abyrElyMt09tg",
       "resim": "https://i.ytimg.com/vi/9OKB6xjbLoQ/mqdefault.jpg"
-    },
-    {
-      "id": "canli-8dF0BGNvBkc",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “\"Türkiye ile F-35'te Anlaştık\" | G20 LİDERLER ZİRVESİ CANLI YAYIN | SON DAKİKA HABER”",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "8dF0BGNvBkc",
-      "baslik": "\"Türkiye ile F-35'te Anlaştık\" | G20 LİDERLER ZİRVESİ CANLI YAYIN | SON DAKİKA HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/8dF0BGNvBkc/mqdefault.jpg?v=6b205d97"
-    },
-    {
-      "id": "plan-hf2EDwJq8CA",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Salı 20:50 için canlı yayın planladı: “Pınar Erbaş ile Haber Bülteni”",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "hf2EDwJq8CA",
-      "baslik": "Pınar Erbaş ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/hf2EDwJq8CA/mqdefault.jpg?v=6b205b3c"
-    },
-    {
-      "id": "plan-qluDyg3FC3k",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Salı 17:50 için canlı yayın planladı: “Sinem Fıstıkoğlu ile Haber Bülteni”",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "qluDyg3FC3k",
-      "baslik": "Sinem Fıstıkoğlu ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/qluDyg3FC3k/mqdefault.jpg?v=6b205390"
-    },
-    {
-      "id": "plan-nDBMNciSRsw",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Salı 16:50 için canlı yayın planladı: “Burak Tatari ile Dünyanın Sesi”",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "nDBMNciSRsw",
-      "baslik": "Burak Tatari ile Dünyanın Sesi",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/nDBMNciSRsw/mqdefault.jpg?v=6b2052f3"
-    },
-    {
-      "id": "plan-qvvz0Y17E_g",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Salı 10:50 için canlı yayın planladı: “Can Coşkun ile Gündem Masası”",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "qvvz0Y17E_g",
-      "baslik": "Can Coşkun ile Gündem Masası",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/qvvz0Y17E_g/mqdefault.jpg?v=6b20520d"
-    },
-    {
-      "id": "esik-100000-yPp44Rcd364",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “Evden Çıkarken İç Çamaşırınıza Dikkat Edin I Seda Sayan ile Bacıların Bacısı” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "yPp44Rcd364",
-      "baslik": "Evden Çıkarken İç Çamaşırınıza Dikkat Edin I Seda Sayan ile Bacıların Bacısı",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/yPp44Rcd364/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-FO4XyuBConc",
-      "tur": "esik",
-      "metin": "İsmail Özbey - Topic kanalının “Tekamül 2” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T21:30:37.857Z",
-      "videoId": "FO4XyuBConc",
-      "baslik": "Tekamül 2",
-      "kanal": "İsmail Özbey - Topic",
-      "kanalId": "UCd6xTOvEX7FX6YSNvvSwMtA",
-      "resim": "https://i.ytimg.com/vi/FO4XyuBConc/mqdefault.jpg"
     }
   ]
 }
