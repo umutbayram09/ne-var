@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-16T05:07:36.034Z",
+  "guncelleme": "2026-12-16T06:02:44.720Z",
   "olaylar": [
+    {
+      "id": "canli-RiamID0RwBI",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Meteoroloji'den sağanak yağmur, kar yağışı ve fırtına uyarısı”",
+      "tarih": "2026-12-16T06:02:44.720Z",
+      "videoId": "RiamID0RwBI",
+      "baslik": "#CANLI - Meteoroloji'den sağanak yağmur, kar yağışı ve fırtına uyarısı",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/RiamID0RwBI/mqdefault.jpg?v=1"
+    },
+    {
+      "id": "canli-fMZYx9kBEtg",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Altın Yatırımcısı Ne Yapmalı? Almak İçin Tam Zamanı Mı? I CANLI HABER”",
+      "tarih": "2026-12-16T06:02:44.720Z",
+      "videoId": "fMZYx9kBEtg",
+      "baslik": "Altın Yatırımcısı Ne Yapmalı? Almak İçin Tam Zamanı Mı? I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/fMZYx9kBEtg/mqdefault.jpg?v=6b222758"
+    },
+    {
+      "id": "canli-IPlZFT5-3JI",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “G20 Zirvesi'nde Neler Yaşandı? I CANLI HABER”",
+      "tarih": "2026-12-16T06:02:44.720Z",
+      "videoId": "IPlZFT5-3JI",
+      "baslik": "G20 Zirvesi'nde Neler Yaşandı? I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/IPlZFT5-3JI/mqdefault.jpg?v=6b2226ae"
+    },
+    {
+      "id": "esik-100000-oA_0TzVMRjg",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 16.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 9 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T06:02:44.720Z",
+      "videoId": "oA_0TzVMRjg",
+      "baslik": "MasterChef Türkiye 16.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/oA_0TzVMRjg/mqdefault.jpg"
+    },
     {
       "id": "canli-E5izQ7UUDIQ",
       "tur": "canli",
@@ -2134,17 +2178,6 @@
       "kanal": "beIN SPORTS Türkiye",
       "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "resim": "https://i.ytimg.com/vi/WyMyAOR1v_I/mqdefault.jpg"
-    },
-    {
-      "id": "canli-F0jx0AkGEYA",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Haber Bülteni”",
-      "tarih": "2026-12-14T05:16:12.257Z",
-      "videoId": "F0jx0AkGEYA",
-      "baslik": "#CANLI Merve Ekinci ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/F0jx0AkGEYA/mqdefault.jpg?v=6b1eed2b"
     }
   ]
 }
