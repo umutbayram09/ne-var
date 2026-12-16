@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T09:53:01.730Z",
+  "guncelleme": "2026-12-16T10:51:01.540Z",
   "haberler": [
     {
       "baslik": "'Yüzümü yıkamam sprey sıkarım'",
@@ -10,26 +10,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2190bf052c311acfb5ddb4.jpg",
       "ozet": "SEDA Sayan, Kafa TV’de programında ünlülerin hijyen alışkanlıklarıyla ilgili çarpıcı açıklamalar yaptı.",
       "eslesen": "kafa tv"
-    },
-    {
-      "baslik": "Patreon nedir, nasıl kullanılır? Türkiye rehberi",
-      "link": "https://shiftdelete.net/patreon-nedir-nasil-kullanilir",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-15T09:41:48.000Z",
-      "resim": "https://shiftdelete.net/static/img/content/26-12/15/4a8e8bc4-abd6-4a50-b61d-8982dccc2fac.jpg",
-      "ozet": "Sevdiğiniz bir YouTuber'ı ya da çizeri desteklemek veya kendi takipçilerinizden düzenli gelir elde etmek istiyorsanız, Türk kartıyla ödeme adımlarını, güncel komisyon oranlarını ve kazancı TL hesaba çekme yollarını bu re",
-      "eslesen": "youtuber"
-    },
-    {
-      "baslik": "Yeni Nvidia Shield TV, YouTube kodunda göründü",
-      "link": "https://shiftdelete.net/nvidia-shield-2-youtube-kodu-android-16",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-15T08:08:53.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/15/nvidia-shield-tv-2-kapak-1512.jpg",
-      "ozet": "YouTube'un açık kaynak kodunda darcy_nova kod adlı ve Android 16 çalıştıran yeni bir Nvidia cihazı ortaya çıktı. Kod, cihazın şirket içi testte olduğunu gösteriyor.",
-      "eslesen": "youtube"
     },
     {
       "baslik": "Onur Büyüktopçu: Reyting savaşlarından yoruldum",
@@ -90,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 69,
       "adet": 1
     },
     {
@@ -163,7 +143,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 2
+      "adet": 0
     },
     {
       "kaynak": "Webrazzi",
