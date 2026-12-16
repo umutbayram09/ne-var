@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-16T09:22:01.916Z",
+  "guncelleme": "2026-12-16T10:18:33.897Z",
   "olaylar": [
+    {
+      "id": "canli-qZzNv47L6Ws",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Rus Yolcu Uçağına Havada Bomba İhbarı! I CANLI HABER”",
+      "tarih": "2026-12-16T10:18:33.897Z",
+      "videoId": "qZzNv47L6Ws",
+      "baslik": "Rus Yolcu Uçağına Havada Bomba İhbarı! I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/qZzNv47L6Ws/mqdefault.jpg?v=6b22620a"
+    },
+    {
+      "id": "esik-500000-2pzEapoZYJQ",
+      "tur": "esik",
+      "metin": "Ferited kanalının “SADECE KIZLARIN ADASINA SIZDIM - Minecraft” videosu 19 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T10:18:33.897Z",
+      "videoId": "2pzEapoZYJQ",
+      "baslik": "SADECE KIZLARIN ADASINA SIZDIM - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/2pzEapoZYJQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-MQaNLpgebgw",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “🌍 G20 Zirvesi renkli ve hareketli anlara sahne oldu!” videosu 20 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T10:18:33.897Z",
+      "videoId": "MQaNLpgebgw",
+      "baslik": "🌍 G20 Zirvesi renkli ve hareketli anlara sahne oldu!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/MQaNLpgebgw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-estOAZr-b1E",
+      "tur": "esik",
+      "metin": "Gürol Çalışkan kanalının “RUH EŞİMİ BULDUM - Minecraft” videosu 19 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-16T10:18:33.897Z",
+      "videoId": "estOAZr-b1E",
+      "baslik": "RUH EŞİMİ BULDUM - Minecraft",
+      "kanal": "Gürol Çalışkan",
+      "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
+      "resim": "https://i.ytimg.com/vi/estOAZr-b1E/mqdefault.jpg"
+    },
     {
       "id": "canli-21jMl1vXY0A",
       "tur": "canli",
@@ -2123,127 +2167,6 @@
       "kanal": "Kozmik Karınca",
       "kanalId": "UCkFVj7d9rRFuGANSNCaTsfg",
       "resim": "https://i.ytimg.com/vi/NLH2xObz-IU/mqdefault.jpg"
-    },
-    {
-      "id": "trend-M6lSfnEW7dU",
-      "tur": "trend",
-      "metin": "Ahiyan kanalının “Ahiyan - İyiyim Diyelim (Official Video)” videosu trendlere 10. sıradan girdi.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "M6lSfnEW7dU",
-      "baslik": "Ahiyan - İyiyim Diyelim (Official Video)",
-      "kanal": "Ahiyan",
-      "kanalId": "UCAiIoGma3y6xKbh777BmjYQ",
-      "resim": "https://i.ytimg.com/vi/M6lSfnEW7dU/mqdefault.jpg"
-    },
-    {
-      "id": "canli-a8q1vz4UuoE",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨Erdoğan-Trump Görüşmesine Saatler Kaldı! Masada F-35 ve S-400 Dosyası Var | CANLI HABER”",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "a8q1vz4UuoE",
-      "baslik": "SON DAKİKA🚨Erdoğan-Trump Görüşmesine Saatler Kaldı! Masada F-35 ve S-400 Dosyası Var | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/a8q1vz4UuoE/mqdefault.jpg?v=6b1faecf"
-    },
-    {
-      "id": "canli-DHThE_fWONU",
-      "tur": "canli",
-      "metin": "Cüneyt Özdemir canlı yayına başladı: “FON, BELEDİYE, BORSA YETMEDİ.... TOPLUMSAL ÇÜRÜMEDE SON DURAK; 13 BİN TON BUĞDAYI DA ÇALMIŞLAR!”",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "DHThE_fWONU",
-      "baslik": "FON, BELEDİYE, BORSA YETMEDİ.... TOPLUMSAL ÇÜRÜMEDE SON DURAK; 13 BİN TON BUĞDAYI DA ÇALMIŞLAR!",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/DHThE_fWONU/mqdefault.jpg?v=6b1fac70"
-    },
-    {
-      "id": "canli-t-pxtATl66w",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI”",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "t-pxtATl66w",
-      "baslik": "TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg?v=6b1f8a77"
-    },
-    {
-      "id": "canli-TCcB6FKmcjw",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Can Coşkun ile Gündem Masası”",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "TCcB6FKmcjw",
-      "baslik": "#CANLI Can Coşkun ile Gündem Masası",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/TCcB6FKmcjw/mqdefault.jpg?v=6b1eed89"
-    },
-    {
-      "id": "esik-500000-VmlndoikuWY",
-      "tur": "esik",
-      "metin": "Ferited kanalının “OYUNUMUZ BOZULDU (son)” videosu 19 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "VmlndoikuWY",
-      "baslik": "OYUNUMUZ BOZULDU (son)",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/VmlndoikuWY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-vhgLjIDMjHM",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “Japon İle Türk Selamlaşırsa Ne Olur? En Komik Yorumlar 😂” videosu 22 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "vhgLjIDMjHM",
-      "baslik": "Japon İle Türk Selamlaşırsa Ne Olur? En Komik Yorumlar 😂",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/vhgLjIDMjHM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-EFOxsAtIbyI",
-      "tur": "esik",
-      "metin": "Cüneyt Özdemir kanalının “ALMANYA'YI ZENGİN EDEN MODEL ÇÖKÜYOR MU? TÜRKİYE'Yİ NE BEKLİYOR?” videosu 22 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "EFOxsAtIbyI",
-      "baslik": "ALMANYA'YI ZENGİN EDEN MODEL ÇÖKÜYOR MU? TÜRKİYE'Yİ NE BEKLİYOR?",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/EFOxsAtIbyI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-4XmOAULZj4A",
-      "tur": "esik",
-      "metin": "Saba Tümer kanalının “Çekimi Durduran Gülme Krizi! #SevdiğimSensin” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "4XmOAULZj4A",
-      "baslik": "Çekimi Durduran Gülme Krizi! #SevdiğimSensin",
-      "kanal": "Saba Tümer",
-      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
-      "resim": "https://i.ytimg.com/vi/4XmOAULZj4A/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-q8sffn7NHCE",
-      "tur": "esik",
-      "metin": "Beşiktaş JK kanalının “Gaziantep FK Maçı Hazırlıklarına Başladık 🦅 | 12 Aralık” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "q8sffn7NHCE",
-      "baslik": "Gaziantep FK Maçı Hazırlıklarına Başladık 🦅 | 12 Aralık",
-      "kanal": "Beşiktaş JK",
-      "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
-      "resim": "https://i.ytimg.com/vi/q8sffn7NHCE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-_Niy-QZipPs",
-      "tur": "esik",
-      "metin": "Baturay Anar kanalının “GTA 6 EN PROFESYONEL BANKA SOYGUNU!” videosu 16 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-14T09:56:29.016Z",
-      "videoId": "_Niy-QZipPs",
-      "baslik": "GTA 6 EN PROFESYONEL BANKA SOYGUNU!",
-      "kanal": "Baturay Anar",
-      "kanalId": "UCkdGGvq9Ac7QZ5nb-Ek308g",
-      "resim": "https://i.ytimg.com/vi/_Niy-QZipPs/mqdefault.jpg"
     }
   ]
 }
