@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-16T11:46:42.538Z",
+  "guncelleme": "2026-12-16T12:53:09.402Z",
   "haberler": [
+    {
+      "baslik": "Telefon ödüllü canlı bilgi yarışması bu akşam başlıyor",
+      "link": "https://shiftdelete.net/telefon-odullu-canli-bilgi-yarismasi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-16T11:54:48.000Z",
+      "resim": "https://shiftdelete.net/static/img/content/26-12/16/3a84d44a-5ec3-4b47-b868-1e13b1caa940.jpeg",
+      "ozet": "ShiftDelete.Net'in hediyeli canlı bilgi yarışması bu akşam saat 20.00'de YouTube'da. Üç turda 24 kişi ödül kazanacak; büyük ödüller arasında HONOR X7d akıllı telefon, HiFuture APEX akıllı saat ve Atari Gamestation Go var",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "'Yüzümü yıkamam sprey sıkarım'",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/yuzumu-yikamam-sprey-sikarim-43415541",
@@ -70,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 68,
       "adet": 1
     },
     {
@@ -143,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
