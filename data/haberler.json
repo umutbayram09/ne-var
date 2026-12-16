@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-16T03:42:16.382Z",
+  "guncelleme": "2026-12-16T04:45:08.270Z",
   "haberler": [
+    {
+      "baslik": "'Yüzümü yıkamam sprey sıkarım'",
+      "link": "https://www.hurriyet.com.tr/kelebek/hayat/yuzumu-yikamam-sprey-sikarim-43415541",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-16T04:00:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2190bf052c311acfb5ddb4.jpg",
+      "ozet": "SEDA Sayan, Kafa TV’de programında ünlülerin hijyen alışkanlıklarıyla ilgili çarpıcı açıklamalar yaptı.",
+      "eslesen": "kafa tv"
+    },
     {
       "baslik": "Fenerbahçe-Trabzonspor maçının VAR kayıtları açıklandı: 'Kontrolsüz müdahale!'",
       "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macinin-var-kayitlari-aciklandi-kontrolsuz-mudahale-43415463",
@@ -90,7 +100,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 72,
+      "okunan": 70,
       "adet": 2
     },
     {
@@ -187,7 +197,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 3
     },
     {
       "kaynak": "Beyazperde",
