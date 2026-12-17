@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-12-17T10:44:20.871Z",
+  "guncelleme": "2026-12-17T11:39:31.811Z",
   "haberler": [
-    {
-      "baslik": "TİHEK'ten Filistin'e yönelik soykırımla ilgili içerik üreten kanalı kapatan YouTube'a \"ayrımcılık\" cezası",
-      "link": "https://www.aa.com.tr/tr/gundem/tihekten-filistine-yonelik-soykirimla-ilgili-icerik-ureten-kanali-kapatan-youtubea-ayrimcilik-cezasi/4162372",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-17T09:04:05.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/17/thumbs_b_c_452b421d6e4c6e1653df443f4e1bec7d.jpg",
-      "ozet": "TİHEK, İsrail'in Filistinlilere yönelik soykırımını duyurmak amacıyla içerik üreten bir kişinin kanalını kapatan YouTube'a, \"ayrımcılık yasağını\" ihlal ettiği gerekçesiyle üst sınırdan 256 bin 357 lira idari para cezası ",
-      "eslesen": "youtube"
-    },
     {
       "baslik": "Telefon ödüllü canlı bilgi yarışması başladı",
       "link": "https://shiftdelete.net/telefon-odullu-canli-bilgi-yarismasi",
@@ -49,7 +39,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 65,
+      "okunan": 62,
       "adet": 1
     },
     {
