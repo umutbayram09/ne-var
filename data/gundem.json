@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-17T05:11:13.286Z",
+  "guncelleme": "2026-12-17T06:04:04.057Z",
   "olaylar": [
+    {
+      "id": "canli-U4mDZV9CBHY",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Altın alacaklar dikkat! Gram altın ve çeyrek altın ne kadar?”",
+      "tarih": "2026-12-17T06:04:04.057Z",
+      "videoId": "U4mDZV9CBHY",
+      "baslik": "#CANLI - Altın alacaklar dikkat! Gram altın ve çeyrek altın ne kadar?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/U4mDZV9CBHY/mqdefault.jpg?v=2"
+    },
+    {
+      "id": "canli--UWRIIDajNs",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “65 Yıl Sonra İlk: BM Kilitlendi |  CANLI HABER”",
+      "tarih": "2026-12-17T06:04:04.057Z",
+      "videoId": "-UWRIIDajNs",
+      "baslik": "65 Yıl Sonra İlk: BM Kilitlendi |  CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/-UWRIIDajNs/mqdefault.jpg?v=6b237238"
+    },
     {
       "id": "canli-hSA2GVK9xPY",
       "tur": "canli",
