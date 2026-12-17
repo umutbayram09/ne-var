@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-17T15:09:01.495Z",
+  "guncelleme": "2026-12-17T16:01:08.790Z",
   "olaylar": [
+    {
+      "id": "canli-f-L8qkPP8r4",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz”",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "f-L8qkPP8r4",
+      "baslik": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/f-L8qkPP8r4/mqdefault.jpg"
+    },
+    {
+      "id": "plan-KKLcm7xO1X0",
+      "tur": "plan",
+      "metin": "Socrates Dergi, Cuma 00:45 için canlı yayın planladı: “🔴 CANLI | Kızılyıldız - Trabzonspor Maç Sonu, İlk 8 Yolu, Dju Döndü, İlk 11'ler | Avrupa Lokali #07”",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "KKLcm7xO1X0",
+      "baslik": "🔴 CANLI | Kızılyıldız - Trabzonspor Maç Sonu, İlk 8 Yolu, Dju Döndü, İlk 11'ler | Avrupa Lokali #07",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg?v=6b240476"
+    },
+    {
+      "id": "canli-vGBlXuEpXU0",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "vGBlXuEpXU0",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/vGBlXuEpXU0/mqdefault.jpg?v=6b23f12a"
+    },
+    {
+      "id": "canli-YKhM0DKkTS8",
+      "tur": "canli",
+      "metin": "TRT SPOR canlı yayına başladı: “🔴 CANLI | VakıfBank - Opole \"CEV Kadınlar Şampiyonlar Ligi\"”",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "YKhM0DKkTS8",
+      "baslik": "🔴 CANLI | VakıfBank - Opole \"CEV Kadınlar Şampiyonlar Ligi\"",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/YKhM0DKkTS8/mqdefault.jpg?v=6b23f7cb"
+    },
+    {
+      "id": "esik-1000000-IeWvl417tEA",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Dua Lipa'nın Kocası Nesrin Cavadzade'ye Yazdı Mı? I Enis Arıkan İle Boş Ders” videosu 23 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "IeWvl417tEA",
+      "baslik": "Dua Lipa'nın Kocası Nesrin Cavadzade'ye Yazdı Mı? I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/IeWvl417tEA/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-dfoj8qHKb1U",
+      "tur": "esik",
+      "metin": "Socrates Dergi kanalının “Fenerbahçe Seriyi Bitirdi, Transfer Gündemi, Arda Güler Resitali, Şampiyon Celtics | Oyna Devam #17” videosu 24 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "dfoj8qHKb1U",
+      "baslik": "Fenerbahçe Seriyi Bitirdi, Transfer Gündemi, Arda Güler Resitali, Şampiyon Celtics | Oyna Devam #17",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/dfoj8qHKb1U/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-KlAh0c0a4CI",
+      "tur": "esik",
+      "metin": "Ayçin Asan kanalının “Ayçin Asan - Unutamam Seni” videosu 3 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T16:01:08.790Z",
+      "videoId": "KlAh0c0a4CI",
+      "baslik": "Ayçin Asan - Unutamam Seni",
+      "kanal": "Ayçin Asan",
+      "kanalId": "UClvjGouWW3x-9pEvbDUEEsw",
+      "resim": "https://i.ytimg.com/vi/KlAh0c0a4CI/mqdefault.jpg"
+    },
     {
       "id": "canli-EfSDhA2Fk0Q",
       "tur": "canli",
