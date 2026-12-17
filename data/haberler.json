@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T22:40:16.774Z",
+  "guncelleme": "2026-12-17T23:06:50.073Z",
   "haberler": [
     {
       "baslik": "YouTube Premium'a 6 yeni özellik geldi",
@@ -80,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 65,
+      "okunan": 63,
       "adet": 0
     },
     {
@@ -135,9 +135,9 @@
       "kaynak": "Anadolu Ajansı Spor",
       "konu": "Spor",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "The operation was aborted due to timeout"
+      "durum": "OK",
+      "okunan": 30,
+      "adet": 0
     },
     {
       "kaynak": "Webtekno",
