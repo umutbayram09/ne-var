@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T04:46:27.972Z",
+  "guncelleme": "2026-12-17T05:44:05.033Z",
   "haberler": [
     {
       "baslik": "Telefon ödüllü canlı bilgi yarışması başladı",
@@ -29,16 +29,6 @@
       "tarih": "2026-12-15T08:08:10.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b20f5520b0ee21195c6b402.jpg",
       "ozet": "Onur Büyüktopçu, Jülide Ateş’in YouTube programına katıldı.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Beni o evlilikten kurtardı",
-      "link": "https://www.hurriyet.com.tr/kelebek/stil/beni-o-evlilikten-kurtardi-43413929",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-14T11:24:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1fd1f4052c311acfb5d65a.jpg",
-      "ozet": "Almula Merter’in YouTube programı “Almula Merter’le Ne Var Ne Yok?”a Esin Övet konuk oldu.",
       "eslesen": "youtube"
     }
   ],
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 69,
       "adet": 1
     },
     {
@@ -177,7 +167,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 3
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
