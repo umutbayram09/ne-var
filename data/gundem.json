@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-17T04:12:08.162Z",
+  "guncelleme": "2026-12-17T05:11:13.286Z",
   "olaylar": [
+    {
+      "id": "canli-hSA2GVK9xPY",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Doğu'dan Batı'ya Deprem Alarmı! Türkiye'nin Deprem Haritasında Neler Oluyor? | CANLI HABER”",
+      "tarih": "2026-12-17T05:11:13.286Z",
+      "videoId": "hSA2GVK9xPY",
+      "baslik": "Doğu'dan Batı'ya Deprem Alarmı! Türkiye'nin Deprem Haritasında Neler Oluyor? | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/hSA2GVK9xPY/mqdefault.jpg?v=6b236d71"
+    },
+    {
+      "id": "canli-W3uzsm2GFgs",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Uyanma Vakti”",
+      "tarih": "2026-12-17T05:11:13.286Z",
+      "videoId": "W3uzsm2GFgs",
+      "baslik": "#CANLI Merve Ekinci ile Uyanma Vakti",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/W3uzsm2GFgs/mqdefault.jpg?v=6b22f568"
+    },
+    {
+      "id": "esik-100000-j1ikFiGNtnM",
+      "tur": "esik",
+      "metin": "BBC News Türkçe kanalının “1971 BBC arşivinden: 'Kadınlar da erkeklerle aynı işleri yapabilir!'” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T05:11:13.286Z",
+      "videoId": "j1ikFiGNtnM",
+      "baslik": "1971 BBC arşivinden: 'Kadınlar da erkeklerle aynı işleri yapabilir!'",
+      "kanal": "BBC News Türkçe",
+      "kanalId": "UCeMQiXmFNTtN3OHlNJxnnUw",
+      "resim": "https://i.ytimg.com/vi/j1ikFiGNtnM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000--AMksBevpmQ",
+      "tur": "esik",
+      "metin": "SeeOk kanalının “OYUN NASIL OYNAYACAĞIMI SÖYLEDİ...” videosu 14 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T05:11:13.286Z",
+      "videoId": "-AMksBevpmQ",
+      "baslik": "OYUN NASIL OYNAYACAĞIMI SÖYLEDİ...",
+      "kanal": "SeeOk",
+      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
+      "resim": "https://i.ytimg.com/vi/-AMksBevpmQ/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-t81yF2uZy7k",
       "tur": "esik",
@@ -2277,39 +2321,6 @@
       "kanal": "VURAL",
       "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
       "resim": "https://i.ytimg.com/vi/yaZsaK6iY0k/mqdefault.jpg"
-    },
-    {
-      "id": "canli-HHS6e3yYsUE",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Haber Bülteni”",
-      "tarih": "2026-12-15T05:09:40.981Z",
-      "videoId": "HHS6e3yYsUE",
-      "baslik": "#CANLI Merve Ekinci ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/HHS6e3yYsUE/mqdefault.jpg?v=6b2051b4"
-    },
-    {
-      "id": "esik-100000-mWdzI_ae2Ak",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “Hull City - Tottenham | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T05:09:40.981Z",
-      "videoId": "mWdzI_ae2Ak",
-      "baslik": "Hull City - Tottenham | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/mWdzI_ae2Ak/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-p0YoMSsIU1g",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 15.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T05:09:40.981Z",
-      "videoId": "p0YoMSsIU1g",
-      "baslik": "MasterChef Türkiye 15.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/p0YoMSsIU1g/mqdefault.jpg"
     }
   ]
 }
