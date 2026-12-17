@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-17T21:05:58.060Z",
+  "guncelleme": "2026-12-17T21:58:42.473Z",
   "olaylar": [
+    {
+      "id": "canli-05ZqibGY5-I",
+      "tur": "canli",
+      "metin": "TRT SPOR canlı yayına başladı: “🔴 CANLI | Kızılyıldız - Trabzonspor | Maç Sonu | Konferans Ligi Özel”",
+      "tarih": "2026-12-17T21:58:42.473Z",
+      "videoId": "05ZqibGY5-I",
+      "baslik": "🔴 CANLI | Kızılyıldız - Trabzonspor | Maç Sonu | Konferans Ligi Özel",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/05ZqibGY5-I/mqdefault.jpg?v=6b245818"
+    },
+    {
+      "id": "canli-KKLcm7xO1X0",
+      "tur": "canli",
+      "metin": "Socrates Dergi canlı yayına başladı: “🔴 CANLI | Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Avrupa'da Yola Devam, Onuachu | Avrupa Lokali #07”",
+      "tarih": "2026-12-17T21:58:42.473Z",
+      "videoId": "KKLcm7xO1X0",
+      "baslik": "🔴 CANLI | Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Avrupa'da Yola Devam, Onuachu | Avrupa Lokali #07",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg?v=6b245a4f"
+    },
+    {
+      "id": "esik-100000-EgmgByHfL-8",
+      "tur": "esik",
+      "metin": "Evrim Ağacı kanalının “Neden Kekemelik Var?” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T21:58:42.473Z",
+      "videoId": "EgmgByHfL-8",
+      "baslik": "Neden Kekemelik Var?",
+      "kanal": "Evrim Ağacı",
+      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
+      "resim": "https://i.ytimg.com/vi/EgmgByHfL-8/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-BG9cs6TmL80",
+      "tur": "esik",
+      "metin": "TepkiKolik kanalının “Doktorlar Kurtlar Vadisi'ndeki Ameliyat Sahnesini Yorumluyor!” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T21:58:42.473Z",
+      "videoId": "BG9cs6TmL80",
+      "baslik": "Doktorlar Kurtlar Vadisi'ndeki Ameliyat Sahnesini Yorumluyor!",
+      "kanal": "TepkiKolik",
+      "kanalId": "UC49if6153NFe5lUNFSmIDxw",
+      "resim": "https://i.ytimg.com/vi/BG9cs6TmL80/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-5JZyIE1lt3I",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “SEVGİLİM GECE 3'te MUTANT OLDU ?!  (çok güçlü)” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T21:58:42.473Z",
+      "videoId": "5JZyIE1lt3I",
+      "baslik": "SEVGİLİM GECE 3'te MUTANT OLDU ?!  (çok güçlü)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/5JZyIE1lt3I/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-zEu2fXlNk2M",
+      "tur": "esik",
+      "metin": "Barış G kanalının “S2G MİLLİ TAKIMIYLA DÜNYA E-SPOR ŞAMPİYONASI 1. GÜNDE LİDER OLDUK!!  - PUBG Mobile” videosu 7 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T21:58:42.473Z",
+      "videoId": "zEu2fXlNk2M",
+      "baslik": "S2G MİLLİ TAKIMIYLA DÜNYA E-SPOR ŞAMPİYONASI 1. GÜNDE LİDER OLDUK!!  - PUBG Mobile",
+      "kanal": "Barış G",
+      "kanalId": "UCCmDxZyqH2pdVQ7HkHnjD3Q",
+      "resim": "https://i.ytimg.com/vi/zEu2fXlNk2M/mqdefault.jpg"
+    },
     {
       "id": "plan-Use82xPBhqc",
       "tur": "plan",
@@ -2354,127 +2420,6 @@
       "kanal": "Yüzüklerin Efendisi - Orta Dünya",
       "kanalId": "UCcRRXESaUXNdNJSdJDRCvWA",
       "resim": "https://i.ytimg.com/vi/wZITFzkrxVU/mqdefault.jpg"
-    },
-    {
-      "id": "trend-KlAh0c0a4CI",
-      "tur": "trend",
-      "metin": "Ayçin Asan kanalının “Ayçin Asan - Unutamam Seni” videosu trendlere 7. sıradan girdi.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "KlAh0c0a4CI",
-      "baslik": "Ayçin Asan - Unutamam Seni",
-      "kanal": "Ayçin Asan",
-      "kanalId": "UClvjGouWW3x-9pEvbDUEEsw",
-      "resim": "https://i.ytimg.com/vi/KlAh0c0a4CI/mqdefault.jpg"
-    },
-    {
-      "id": "plan-gY-sSsZ5U_s",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Çarşamba 20:50 için canlı yayın planladı: “Nagihan Turhan ile Haber Bülteni”",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "gY-sSsZ5U_s",
-      "baslik": "Nagihan Turhan ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/gY-sSsZ5U_s/mqdefault.jpg?v=6b21aaac"
-    },
-    {
-      "id": "plan-WYKP8pWpzro",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Çarşamba 17:50 için canlı yayın planladı: “Pınar Erbaş ile Haber Bülteni”",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "WYKP8pWpzro",
-      "baslik": "Pınar Erbaş ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/WYKP8pWpzro/mqdefault.jpg?v=6b21a966"
-    },
-    {
-      "id": "plan-OovWN5aaNd8",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Çarşamba 16:50 için canlı yayın planladı: “Burak Tatari ile Dünyanın Sesi”",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "OovWN5aaNd8",
-      "baslik": "Burak Tatari ile Dünyanın Sesi",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/OovWN5aaNd8/mqdefault.jpg?v=6b21a8f5"
-    },
-    {
-      "id": "esik-100000-ZZJzYMZwn-U",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “🧤 İrfan Can Eğribayat, yediği golün ardından zemine tepkili...” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "ZZJzYMZwn-U",
-      "baslik": "🧤 İrfan Can Eğribayat, yediği golün ardından zemine tepkili...",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/ZZJzYMZwn-U/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-yjUiHiejkKM",
-      "tur": "esik",
-      "metin": "BBC News Türkçe kanalının “Geçinemeyenler: \"Yönetenler ekonominin farkında değil\"” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "yjUiHiejkKM",
-      "baslik": "Geçinemeyenler: \"Yönetenler ekonominin farkında değil\"",
-      "kanal": "BBC News Türkçe",
-      "kanalId": "UCeMQiXmFNTtN3OHlNJxnnUw",
-      "resim": "https://i.ytimg.com/vi/yjUiHiejkKM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-8Uo5GhFQUEA",
-      "tur": "esik",
-      "metin": "Fenerbahçe SK kanalının “🔵 Fenerbahçe 3-1 Trabzonspor” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "8Uo5GhFQUEA",
-      "baslik": "🔵 Fenerbahçe 3-1 Trabzonspor",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/8Uo5GhFQUEA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-KlAh0c0a4CI",
-      "tur": "esik",
-      "metin": "Ayçin Asan kanalının “Ayçin Asan - Unutamam Seni” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "KlAh0c0a4CI",
-      "baslik": "Ayçin Asan - Unutamam Seni",
-      "kanal": "Ayçin Asan",
-      "kanalId": "UClvjGouWW3x-9pEvbDUEEsw",
-      "resim": "https://i.ytimg.com/vi/KlAh0c0a4CI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-08uH2C7mg-Q",
-      "tur": "esik",
-      "metin": "Disney+ Türkiye kanalının “Pera: Gör Beni | Teaser Fragman | Disney+” videosu 14 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "08uH2C7mg-Q",
-      "baslik": "Pera: Gör Beni | Teaser Fragman | Disney+",
-      "kanal": "Disney+ Türkiye",
-      "kanalId": "UCFQ3Joj8PuZD5gWU-mgbEoQ",
-      "resim": "https://i.ytimg.com/vi/08uH2C7mg-Q/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-KiUxX0JQxto",
-      "tur": "esik",
-      "metin": "SeeOk kanalının “YENİ EN İYİ DESTELERİ TEST ETTİM!” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "KiUxX0JQxto",
-      "baslik": "YENİ EN İYİ DESTELERİ TEST ETTİM!",
-      "kanal": "SeeOk",
-      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
-      "resim": "https://i.ytimg.com/vi/KiUxX0JQxto/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-qXVqm2xKhpo",
-      "tur": "esik",
-      "metin": "Barış G kanalının “🔴 S2G E-SPOR PUBG MOBILE DÜNYA ŞAMPİYONASI BÜYÜK FİNAL! - PUBG Mobile” videosu 2 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T21:58:17.631Z",
-      "videoId": "qXVqm2xKhpo",
-      "baslik": "🔴 S2G E-SPOR PUBG MOBILE DÜNYA ŞAMPİYONASI BÜYÜK FİNAL! - PUBG Mobile",
-      "kanal": "Barış G",
-      "kanalId": "UCCmDxZyqH2pdVQ7HkHnjD3Q",
-      "resim": "https://i.ytimg.com/vi/qXVqm2xKhpo/mqdefault.jpg"
     }
   ]
 }
