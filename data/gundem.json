@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-17T17:58:29.673Z",
+  "guncelleme": "2026-12-17T18:31:03.548Z",
   "olaylar": [
+    {
+      "id": "plan-AS5BjOphMv4",
+      "tur": "plan",
+      "metin": "Habertürk TV, Perşembe 23:00 için canlı yayın planladı: “#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV”",
+      "tarih": "2026-12-17T18:31:03.548Z",
+      "videoId": "AS5BjOphMv4",
+      "baslik": "#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/AS5BjOphMv4/mqdefault.jpg?v=6b242325"
+    },
+    {
+      "id": "canli-ZnRWth8z0Do",
+      "tur": "canli",
+      "metin": "Fenerbahçe SK canlı yayına başladı: “🏀 CANLI | Fenerbahçe Tarfin - Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta”",
+      "tarih": "2026-12-17T18:31:03.548Z",
+      "videoId": "ZnRWth8z0Do",
+      "baslik": "🏀 CANLI | Fenerbahçe Tarfin - Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta",
+      "kanal": "Fenerbahçe SK",
+      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
+      "resim": "https://i.ytimg.com/vi/ZnRWth8z0Do/mqdefault.jpg?v=6b24209b"
+    },
     {
       "id": "trend-eLEn-rDAgRc",
       "tur": "trend",
