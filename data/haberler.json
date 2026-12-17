@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-17T18:07:07.381Z",
+  "guncelleme": "2026-12-17T18:45:57.131Z",
   "haberler": [
+    {
+      "baslik": "YouTube Premium'a 6 yeni özellik geldi",
+      "link": "https://shiftdelete.net/youtube-premium-yeni-ozellikler-uygulama-simgesi-ask-music",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-17T18:20:30.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/17/youtube-premium-yeni-ozellikler-kapak-1712.jpg",
+      "ozet": "YouTube Premium yeni özellikler paketiyle ana ekrandaki simgeyi değiştirebiliyor, televizyonda video sırası oluşturabiliyorsunuz. Özel akış sınırı da 3'ten 8'e çıkıyor.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
       "link": "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
@@ -70,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -143,7 +153,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
