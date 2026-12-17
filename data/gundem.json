@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-17T20:28:52.387Z",
+  "guncelleme": "2026-12-17T21:05:58.060Z",
   "olaylar": [
+    {
+      "id": "plan-Use82xPBhqc",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cuma 17:50 için canlı yayın planladı: “Pınar Erbaş ile Haber Bülteni”",
+      "tarih": "2026-12-17T21:05:58.060Z",
+      "videoId": "Use82xPBhqc",
+      "baslik": "Pınar Erbaş ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/Use82xPBhqc/mqdefault.jpg?v=6b244ac0"
+    },
+    {
+      "id": "plan-du9n0ppLagk",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cuma 16:50 için canlı yayın planladı: “Burak Tatari ile Dünyanın Sesi”",
+      "tarih": "2026-12-17T21:05:58.060Z",
+      "videoId": "du9n0ppLagk",
+      "baslik": "Burak Tatari ile Dünyanın Sesi",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/du9n0ppLagk/mqdefault.jpg?v=6b244a82"
+    },
+    {
+      "id": "plan-hjwGzW12LuQ",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cuma 10:50 için canlı yayın planladı: “Sinem Fıstıkoğlu ile Gündem Masası”",
+      "tarih": "2026-12-17T21:05:58.060Z",
+      "videoId": "hjwGzW12LuQ",
+      "baslik": "Sinem Fıstıkoğlu ile Gündem Masası",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/hjwGzW12LuQ/mqdefault.jpg?v=6b2449e3"
+    },
+    {
+      "id": "esik-100000-G-v5qhqG4eU",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Nesrin Cavadzade'nin En Büyük Travması I Enis Arıkan İle Boş Ders” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T21:05:58.060Z",
+      "videoId": "G-v5qhqG4eU",
+      "baslik": "Nesrin Cavadzade'nin En Büyük Travması I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/G-v5qhqG4eU/mqdefault.jpg"
+    },
     {
       "id": "canli-AS5BjOphMv4",
       "tur": "canli",
@@ -2431,105 +2475,6 @@
       "kanal": "Barış G",
       "kanalId": "UCCmDxZyqH2pdVQ7HkHnjD3Q",
       "resim": "https://i.ytimg.com/vi/qXVqm2xKhpo/mqdefault.jpg"
-    },
-    {
-      "id": "canli-D2qcoh1IJXY",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “CANLI HABER - Ankara, F-35 Programında Hangi Şartlarla Tekrar Yer Alacak?”",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "D2qcoh1IJXY",
-      "baslik": "CANLI HABER - Ankara, F-35 Programında Hangi Şartlarla Tekrar Yer Alacak?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/D2qcoh1IJXY/mqdefault.jpg?v=6b219bb7"
-    },
-    {
-      "id": "canli-gvcLTqgSSOE",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “CANLI HABER - Trump: F-35/F-16'lar Hazır. Uçakları Türkiye'ye En Kısa Sürede Teslim Edeceğiz”",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "gvcLTqgSSOE",
-      "baslik": "CANLI HABER - Trump: F-35/F-16'lar Hazır. Uçakları Türkiye'ye En Kısa Sürede Teslim Edeceğiz",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/gvcLTqgSSOE/mqdefault.jpg?v=6b2197d9"
-    },
-    {
-      "id": "esik-100000-9iIlA_FSfUA",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Yeni bölüm Cuma yayında 😊 #hayrettin #kaos #kaosshow” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "9iIlA_FSfUA",
-      "baslik": "Yeni bölüm Cuma yayında 😊 #hayrettin #kaos #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/9iIlA_FSfUA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-5JZyIE1lt3I",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “SEVGİLİM GECE 3'te MUTANT OLDU ?!  (çok güçlü)” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "5JZyIE1lt3I",
-      "baslik": "SEVGİLİM GECE 3'te MUTANT OLDU ?!  (çok güçlü)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/5JZyIE1lt3I/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-kOTXivKbnL4",
-      "tur": "esik",
-      "metin": "Evrim Ağacı kanalının “Donarak Ölen İnsanlar Neden Kıyafetlerini Çıkarıyorlar?” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "kOTXivKbnL4",
-      "baslik": "Donarak Ölen İnsanlar Neden Kıyafetlerini Çıkarıyorlar?",
-      "kanal": "Evrim Ağacı",
-      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
-      "resim": "https://i.ytimg.com/vi/kOTXivKbnL4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-UVpL246-ekQ",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Warren Buffett'ın vasiyeti açıklandı, çalışanlarının her birine...” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "UVpL246-ekQ",
-      "baslik": "Warren Buffett'ın vasiyeti açıklandı, çalışanlarının her birine...",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/UVpL246-ekQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-0fBESq0EV0Y",
-      "tur": "esik",
-      "metin": "TAMER kanalının “EN BÜYÜK BANKA SOYGUNU! GTA6 TÜRKÇE 25. Bölüm” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "0fBESq0EV0Y",
-      "baslik": "EN BÜYÜK BANKA SOYGUNU! GTA6 TÜRKÇE 25. Bölüm",
-      "kanal": "TAMER",
-      "kanalId": "UCu-OwDLiQfgYPHk2d8AwMdQ",
-      "resim": "https://i.ytimg.com/vi/0fBESq0EV0Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-e501lz7D4TU",
-      "tur": "esik",
-      "metin": "Remzi Kamalak kanalının “11 TAKİPÇİMDEN 11 FUTBOLCU Çaldım! 5 Epik/Show-Time Cezalı! eFootball Mobile 2027” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "e501lz7D4TU",
-      "baslik": "11 TAKİPÇİMDEN 11 FUTBOLCU Çaldım! 5 Epik/Show-Time Cezalı! eFootball Mobile 2027",
-      "kanal": "Remzi Kamalak",
-      "kanalId": "UCbaLwi1xl2wUNNZycbfQdIg",
-      "resim": "https://i.ytimg.com/vi/e501lz7D4TU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-jBIUA_39xBY",
-      "tur": "esik",
-      "metin": "SeseGel kanalının “ALEX DE SOUZA HASTANELİK OLDU! 30 METRE BOMBA GOL! İLGİNÇ ÇALIM GOL GETİRDİ! SESEGEL VS ÜMİDİ” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-15T20:41:28.192Z",
-      "videoId": "jBIUA_39xBY",
-      "baslik": "ALEX DE SOUZA HASTANELİK OLDU! 30 METRE BOMBA GOL! İLGİNÇ ÇALIM GOL GETİRDİ! SESEGEL VS ÜMİDİ",
-      "kanal": "SeseGel",
-      "kanalId": "UCazpvRS7wM8k1ItMd-EgCKw",
-      "resim": "https://i.ytimg.com/vi/jBIUA_39xBY/mqdefault.jpg"
     }
   ]
 }
