@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-17T07:31:00.524Z",
+  "guncelleme": "2026-12-17T08:39:18.734Z",
   "olaylar": [
+    {
+      "id": "canli-0ueng3JbHsA",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Kaşif Kozinoğlu Soruşturması: Kurtlar Vadisi Pusu Dizisinin 2 Oyuncusu Serbest |  CANLI HABER”",
+      "tarih": "2026-12-17T08:39:18.734Z",
+      "videoId": "0ueng3JbHsA",
+      "baslik": "Kaşif Kozinoğlu Soruşturması: Kurtlar Vadisi Pusu Dizisinin 2 Oyuncusu Serbest |  CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/0ueng3JbHsA/mqdefault.jpg?v=6b239f41"
+    },
+    {
+      "id": "canli-sRBKAAoWEeU",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Çağla Tuğaltay Soruşturması: Anne Gülnur Tuğaltay CNN TÜRK'te | CANLI HABER”",
+      "tarih": "2026-12-17T08:39:18.734Z",
+      "videoId": "sRBKAAoWEeU",
+      "baslik": "Çağla Tuğaltay Soruşturması: Anne Gülnur Tuğaltay CNN TÜRK'te | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/sRBKAAoWEeU/mqdefault.jpg?v=6b239a97"
+    },
+    {
+      "id": "plan-0-NbviHTvPA",
+      "tur": "plan",
+      "metin": "Cüneyt Özdemir, Perşembe 12:00 için canlı yayın planladı: “FAKİRLER SOSYETE İLE NASIL BULUŞUYOR? ÜÇ HARFLİ MARKETLERDEN VATANDAŞA DEV HİZMET!”",
+      "tarih": "2026-12-17T08:39:18.734Z",
+      "videoId": "0-NbviHTvPA",
+      "baslik": "FAKİRLER SOSYETE İLE NASIL BULUŞUYOR? ÜÇ HARFLİ MARKETLERDEN VATANDAŞA DEV HİZMET!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/0-NbviHTvPA/mqdefault.jpg?v=6b239dbc"
+    },
+    {
+      "id": "canli-HcPLi8iGMc0",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de kritik bütçe mesaisi devam ediyor #CANLI”",
+      "tarih": "2026-12-17T08:39:18.734Z",
+      "videoId": "HcPLi8iGMc0",
+      "baslik": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg?v=6b2391b1"
+    },
+    {
+      "id": "canli-BYxugkRQ7mE",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Can Coşkun ile Gündem Masası”",
+      "tarih": "2026-12-17T08:39:18.734Z",
+      "videoId": "BYxugkRQ7mE",
+      "baslik": "#CANLI Can Coşkun ile Gündem Masası",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/BYxugkRQ7mE/mqdefault.jpg?v=6b22f5a5"
+    },
+    {
+      "id": "esik-100000-7Ym9rAnxj4g",
+      "tur": "esik",
+      "metin": "Turancan kanalının “FM 27 S2B3 - OLACAK MI YOKSA?” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-17T08:39:18.734Z",
+      "videoId": "7Ym9rAnxj4g",
+      "baslik": "FM 27 S2B3 - OLACAK MI YOKSA?",
+      "kanal": "Turancan",
+      "kanalId": "UCQ9qcvNuitjpJEwNKeRE3Ig",
+      "resim": "https://i.ytimg.com/vi/7Ym9rAnxj4g/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-gOFy9UUe7Nw",
       "tur": "esik",
