@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-17T12:13:23.267Z",
+  "guncelleme": "2026-12-17T13:36:41.986Z",
   "haberler": [
+    {
+      "baslik": "Katil İsrail'in Gazze soykırımını anlatan kanalı kapatan YouTube'a 256 bin TL ceza",
+      "link": "https://www.trthaber.com/haber/gundem/katil-israilin-gazze-soykirimini-anlatan-kanali-kapatan-youtubea-256-bin-tl-ceza-966959.html",
+      "kaynak": "TRT Haber",
+      "konu": "Gündem",
+      "tarih": "2026-12-17T12:14:00.000Z",
+      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2464000/tihek-2465295.jpg",
+      "ozet": "İsrail'in Filistin halkına yönelik soykırımını duyurmak amacıyla içerik üreten bir vatandaşın kanalını \"nefret söylemi içerdiği\" gerekçesiyle kapatan YouTube'a \"ayrımcılık yasağını\" ihlal ettiği gerekçesiyle üst sınırdan",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Telefon ödüllü canlı bilgi yarışması başladı",
       "link": "https://shiftdelete.net/telefon-odullu-canli-bilgi-yarismasi",
@@ -20,16 +30,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2190bf052c311acfb5ddb4.jpg",
       "ozet": "SEDA Sayan, Kafa TV’de programında ünlülerin hijyen alışkanlıklarıyla ilgili çarpıcı açıklamalar yaptı.",
       "eslesen": "kafa tv"
-    },
-    {
-      "baslik": "Onur Büyüktopçu: Reyting savaşlarından yoruldum",
-      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/onur-buyuktopcu-reyting-savaslarindan-yoruldum-43414702",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-15T08:08:10.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b20f5520b0ee21195c6b402.jpg",
-      "ozet": "Onur Büyüktopçu, Jülide Ateş’in YouTube programına katıldı.",
-      "eslesen": "youtube"
     }
   ],
   "kaynaklar": [
@@ -47,7 +47,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sabah",
@@ -70,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 62,
       "adet": 0
     },
     {
@@ -167,7 +167,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 99,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
