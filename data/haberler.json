@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T03:46:39.753Z",
+  "guncelleme": "2026-12-18T04:48:33.997Z",
   "haberler": [
     {
       "baslik": "YouTube Premium'a 6 yeni özellik geldi",
@@ -19,16 +19,6 @@
       "tarih": "2026-12-17T15:11:25.000Z",
       "resim": "https://imgrosetta.webtekno.com/file/703543/703543-640xauto.jpg",
       "ozet": "YouTube Premium aboneleri için altı yenilik duyuruldu. Uygulama simgesini değiştirmekten televizyonda video sırası oluşturmaya kadar pek çok yeniliğin yer aldığı güncellemeyle yapay zekâ destekli Ask Music de daha geniş ",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Katil İsrail'in Gazze soykırımını anlatan kanalı kapatan YouTube'a 256 bin TL ceza",
-      "link": "https://www.trthaber.com/haber/gundem/katil-israilin-gazze-soykirimini-anlatan-kanali-kapatan-youtubea-256-bin-tl-ceza-966959.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-17T12:14:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2464000/tihek-2465295.jpg",
-      "ozet": "İsrail'in Filistin halkına yönelik soykırımını duyurmak amacıyla içerik üreten bir vatandaşın kanalını \"nefret söylemi içerdiği\" gerekçesiyle kapatan YouTube'a \"ayrımcılık yasağını\" ihlal ettiği gerekçesiyle üst sınırdan",
       "eslesen": "youtube"
     },
     {
@@ -57,7 +47,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 63,
       "adet": 0
     },
     {
