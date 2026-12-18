@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-18T21:11:21.808Z",
+  "guncelleme": "2026-12-18T22:07:22.236Z",
   "haberler": [
+    {
+      "baslik": "Demet Akalın'ın yeni şarkısına beklenen ilgi gelmedi: İlk gösterimi YouTube'tan sadece 95 kişi izledi",
+      "link": "https://www.sozcu.com.tr/demet-akalin-yeni-sarki-cikardi-klibinin-ilk-gosterimini-sadece-95-kisi-izledi-p390731",
+      "kaynak": "Sözcü",
+      "konu": "Gündem",
+      "tarih": "2026-12-18T10:07:49.000Z",
+      "resim": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/950jpg-52__n_zehES0hNyP9tyq4Q.jpg",
+      "ozet": "Demet Akalın'ın yeni şarkısına beklenen ilgi gelmedi: İlk gösterimi YouTube'tan sadece 95 kişi izledi",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Kazandığım ilk parayla köşk kiraladım",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/kazandigim-ilk-parayla-kosk-kiraladim-43418354",
@@ -77,7 +87,7 @@
       "url": "https://www.sozcu.com.tr/feeds-haberler",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Cumhuriyet",
