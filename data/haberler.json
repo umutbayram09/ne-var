@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-18T06:56:50.602Z",
+  "guncelleme": "2026-12-18T08:01:47.049Z",
   "haberler": [
+    {
+      "baslik": "Kazandığım ilk parayla köşk kiraladım",
+      "link": "https://www.hurriyet.com.tr/kelebek/hayat/kazandigim-ilk-parayla-kosk-kiraladim-43418354",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-18T07:34:28.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24e1ff9a7be0d9c9fac704.jpg",
+      "ozet": "ENGİN Günaydın, Saba Tümer’in sunduğu ‘Kafayı Değiştir’ programına konuk oldu.",
+      "eslesen": "saba tümer"
+    },
     {
       "baslik": "YouTube Premium'a 6 yeni özellik geldi",
       "link": "https://shiftdelete.net/youtube-premium-yeni-ozellikler-uygulama-simgesi-ask-music",
@@ -60,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 67,
       "adet": 0
     },
     {
@@ -68,7 +78,7 @@
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 100,
+      "okunan": 99,
       "adet": 0
     },
     {
@@ -157,7 +167,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 99,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
