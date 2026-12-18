@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-12-18T17:11:15.343Z",
+  "guncelleme": "2026-12-18T18:02:16.878Z",
   "haberler": [
-    {
-      "baslik": "Demet Akalın'ın yeni şarkısına beklenen ilgi gelmedi: İlk gösterimi YouTube'tan sadece 95 kişi izledi",
-      "link": "https://www.sozcu.com.tr/demet-akalin-yeni-sarki-cikardi-klibinin-ilk-gosterimini-sadece-95-kisi-izledi-p390731",
-      "kaynak": "Sözcü",
-      "konu": "Gündem",
-      "tarih": "2026-12-18T10:07:49.000Z",
-      "resim": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/950jpg-52__n_zehES0hNyP9tyq4Q.jpg",
-      "ozet": "Demet Akalın'ın yeni şarkısına beklenen ilgi gelmedi: İlk gösterimi YouTube'tan sadece 95 kişi izledi",
-      "eslesen": "youtube"
-    },
     {
       "baslik": "Kazandığım ilk parayla köşk kiraladım",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/kazandigim-ilk-parayla-kosk-kiraladim-43418354",
@@ -20,16 +10,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24e1ff9a7be0d9c9fac704.jpg",
       "ozet": "ENGİN Günaydın, Saba Tümer’in sunduğu ‘Kafayı Değiştir’ programına konuk oldu.",
       "eslesen": "saba tümer"
-    },
-    {
-      "baslik": "YouTube Premium'a 6 yeni özellik geldi",
-      "link": "https://shiftdelete.net/youtube-premium-yeni-ozellikler-uygulama-simgesi-ask-music",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-17T18:20:30.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/17/youtube-premium-yeni-ozellikler-kapak-1712.jpg",
-      "ozet": "YouTube Premium yeni özellikler paketiyle ana ekrandaki simgeyi değiştirebiliyor, televizyonda video sırası oluşturabiliyorsunuz. Özel akış sınırı da 3'ten 8'e çıkıyor.",
-      "eslesen": "youtube"
     },
     {
       "baslik": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
@@ -80,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 67,
       "adet": 1
     },
     {
@@ -97,7 +77,7 @@
       "url": "https://www.sozcu.com.tr/feeds-haberler",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Cumhuriyet",
@@ -153,7 +133,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Webrazzi",
