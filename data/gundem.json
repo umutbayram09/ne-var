@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-18T06:08:49.510Z",
+  "guncelleme": "2026-12-18T07:35:49.668Z",
   "olaylar": [
+    {
+      "id": "canli-0uFNas0oy6c",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “Türkiye S-400'lerden Vazgeçiyor mu? F-35'te Yeni Dönem! Hüseyin Bağcı Arka Planı Anlattı”",
+      "tarih": "2026-12-18T07:35:49.668Z",
+      "videoId": "0uFNas0oy6c",
+      "baslik": "Türkiye S-400'lerden Vazgeçiyor mu? F-35'te Yeni Dönem! Hüseyin Bağcı Arka Planı Anlattı",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/0uFNas0oy6c/mqdefault.jpg"
+    },
+    {
+      "id": "plan-svJDmGw39QI",
+      "tur": "plan",
+      "metin": "Medyascope TV, Cuma 11:00 için canlı yayın planladı: “TBMM'de kritik bütçe mesaisi devam ediyor #CANLI”",
+      "tarih": "2026-12-18T07:35:49.668Z",
+      "videoId": "svJDmGw39QI",
+      "baslik": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg?v=6b24dfb1"
+    },
+    {
+      "id": "esik-500000-G-v5qhqG4eU",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Nesrin Cavadzade'nin En Büyük Travması I Enis Arıkan İle Boş Ders” videosu 14 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T07:35:49.668Z",
+      "videoId": "G-v5qhqG4eU",
+      "baslik": "Nesrin Cavadzade'nin En Büyük Travması I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/G-v5qhqG4eU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-qWEI1fgKMIk",
+      "tur": "esik",
+      "metin": "Gürol Çalışkan kanalının “GÜROL KÖTÜ İKİZ KARDEŞİNİ BULDU - Minecraft” videosu 16 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T07:35:49.668Z",
+      "videoId": "qWEI1fgKMIk",
+      "baslik": "GÜROL KÖTÜ İKİZ KARDEŞİNİ BULDU - Minecraft",
+      "kanal": "Gürol Çalışkan",
+      "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
+      "resim": "https://i.ytimg.com/vi/qWEI1fgKMIk/mqdefault.jpg"
+    },
     {
       "id": "canli-tksid-7GQb8",
       "tur": "canli",
@@ -2409,28 +2453,6 @@
       "kanal": "MasterChef Türkiye",
       "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
       "resim": "https://i.ytimg.com/vi/vusf6M65zpc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-OO-suh7bAyQ",
-      "tur": "esik",
-      "metin": "Cüneyt Özdemir kanalının “Erdoğan’ın G20 Zirvesi’nde Trump’ın yanında kuruyemiş yediği anlar” videosu 18 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T07:30:36.533Z",
-      "videoId": "OO-suh7bAyQ",
-      "baslik": "Erdoğan’ın G20 Zirvesi’nde Trump’ın yanında kuruyemiş yediği anlar",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/OO-suh7bAyQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-t4JmhAlUBxQ",
-      "tur": "esik",
-      "metin": "Pembe Kedi kanalının “Minecraft'ın En GERÇEKÇİ Dönüşme Moduyla Arkadaşımı Trolledim!” videosu 18 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T07:30:36.533Z",
-      "videoId": "t4JmhAlUBxQ",
-      "baslik": "Minecraft'ın En GERÇEKÇİ Dönüşme Moduyla Arkadaşımı Trolledim!",
-      "kanal": "Pembe Kedi",
-      "kanalId": "UC4PEpeFoDI5-HHyJ7ZHYZIA",
-      "resim": "https://i.ytimg.com/vi/t4JmhAlUBxQ/mqdefault.jpg"
     }
   ]
 }
