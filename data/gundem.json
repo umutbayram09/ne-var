@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-18T03:33:27.613Z",
+  "guncelleme": "2026-12-18T04:34:51.610Z",
   "olaylar": [
+    {
+      "id": "esik-100000-opYZSaabk1g",
+      "tur": "esik",
+      "metin": "Beyaz Kurt kanalının “YENİ DETAYLAR ORTAYA ÇIKTI, KONUŞMAYIN!” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T04:34:51.610Z",
+      "videoId": "opYZSaabk1g",
+      "baslik": "YENİ DETAYLAR ORTAYA ÇIKTI, KONUŞMAYIN!",
+      "kanal": "Beyaz Kurt",
+      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
+      "resim": "https://i.ytimg.com/vi/opYZSaabk1g/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-NcloNBHQrnU",
       "tur": "esik",
@@ -2431,17 +2442,6 @@
       "kanal": "SÖZCÜ Televizyonu",
       "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
       "resim": "https://i.ytimg.com/vi/E5izQ7UUDIQ/mqdefault.jpg?v=6b21a866"
-    },
-    {
-      "id": "esik-500000-kOTXivKbnL4",
-      "tur": "esik",
-      "metin": "Evrim Ağacı kanalının “Donarak Ölen İnsanlar Neden Kıyafetlerini Çıkarıyorlar?” videosu 13 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T04:13:29.158Z",
-      "videoId": "kOTXivKbnL4",
-      "baslik": "Donarak Ölen İnsanlar Neden Kıyafetlerini Çıkarıyorlar?",
-      "kanal": "Evrim Ağacı",
-      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
-      "resim": "https://i.ytimg.com/vi/kOTXivKbnL4/mqdefault.jpg"
     }
   ]
 }
