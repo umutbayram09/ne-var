@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-18T05:30:14.719Z",
+  "guncelleme": "2026-12-18T06:08:49.510Z",
   "olaylar": [
+    {
+      "id": "canli-tksid-7GQb8",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Asgari Ücret Cepleri Nasıl Etkileyecek? | CANLI HABER”",
+      "tarih": "2026-12-18T06:08:49.510Z",
+      "videoId": "tksid-7GQb8",
+      "baslik": "Asgari Ücret Cepleri Nasıl Etkileyecek? | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/tksid-7GQb8/mqdefault.jpg?v=6b24cb3c"
+    },
+    {
+      "id": "esik-1000000-lHX80nGT4EM",
+      "tur": "esik",
+      "metin": "CRUSH kanalının “CRUSH & EDIS - illüzyon | Official Music Video” videosu 9 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-18T06:08:49.510Z",
+      "videoId": "lHX80nGT4EM",
+      "baslik": "CRUSH & EDIS - illüzyon | Official Music Video",
+      "kanal": "CRUSH",
+      "kanalId": "UCdKIMZMJeZtLwitpv0O_U3Q",
+      "resim": "https://i.ytimg.com/vi/lHX80nGT4EM/mqdefault.jpg"
+    },
     {
       "id": "canli-ROv1rapPxGM",
       "tur": "canli",
@@ -2409,50 +2431,6 @@
       "kanal": "Pembe Kedi",
       "kanalId": "UC4PEpeFoDI5-HHyJ7ZHYZIA",
       "resim": "https://i.ytimg.com/vi/t4JmhAlUBxQ/mqdefault.jpg"
-    },
-    {
-      "id": "canli-RiamID0RwBI",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Meteoroloji'den sağanak yağmur, kar yağışı ve fırtına uyarısı”",
-      "tarih": "2026-12-16T06:02:44.720Z",
-      "videoId": "RiamID0RwBI",
-      "baslik": "#CANLI - Meteoroloji'den sağanak yağmur, kar yağışı ve fırtına uyarısı",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/RiamID0RwBI/mqdefault.jpg?v=1"
-    },
-    {
-      "id": "canli-fMZYx9kBEtg",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Altın Yatırımcısı Ne Yapmalı? Almak İçin Tam Zamanı Mı? I CANLI HABER”",
-      "tarih": "2026-12-16T06:02:44.720Z",
-      "videoId": "fMZYx9kBEtg",
-      "baslik": "Altın Yatırımcısı Ne Yapmalı? Almak İçin Tam Zamanı Mı? I CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/fMZYx9kBEtg/mqdefault.jpg?v=6b222758"
-    },
-    {
-      "id": "canli-IPlZFT5-3JI",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “G20 Zirvesi'nde Neler Yaşandı? I CANLI HABER”",
-      "tarih": "2026-12-16T06:02:44.720Z",
-      "videoId": "IPlZFT5-3JI",
-      "baslik": "G20 Zirvesi'nde Neler Yaşandı? I CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/IPlZFT5-3JI/mqdefault.jpg?v=6b2226ae"
-    },
-    {
-      "id": "esik-100000-oA_0TzVMRjg",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 16.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T06:02:44.720Z",
-      "videoId": "oA_0TzVMRjg",
-      "baslik": "MasterChef Türkiye 16.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/oA_0TzVMRjg/mqdefault.jpg"
     }
   ]
 }
