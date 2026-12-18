@@ -1,6 +1,94 @@
 {
-  "guncelleme": "2026-12-18T18:28:27.730Z",
+  "guncelleme": "2026-12-18T19:17:19.650Z",
   "olaylar": [
+    {
+      "id": "plan-ITZnI6HdPFU",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Cumartesi 08:50 için canlı yayın planladı: “Gülinay Selçuk ile Haber Bülteni”",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "ITZnI6HdPFU",
+      "baslik": "Gülinay Selçuk ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/ITZnI6HdPFU/mqdefault.jpg?v=6b258424"
+    },
+    {
+      "id": "canli-NsJ8blWzJlU",
+      "tur": "canli",
+      "metin": "TRT SPOR canlı yayına başladı: “🔴 CANLI | Kasımpaşa - Fenerbahçe | Stadyum”",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "NsJ8blWzJlU",
+      "baslik": "🔴 CANLI | Kasımpaşa - Fenerbahçe | Stadyum",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/NsJ8blWzJlU/mqdefault.jpg?v=6b25815a"
+    },
+    {
+      "id": "esik-100000-gWE954ZhYps",
+      "tur": "esik",
+      "metin": "Atik Ailesi kanalının “HER ŞEYİN BUZ TUTTUĞU YILBAŞI KAMPI” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "gWE954ZhYps",
+      "baslik": "HER ŞEYİN BUZ TUTTUĞU YILBAŞI KAMPI",
+      "kanal": "Atik Ailesi",
+      "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
+      "resim": "https://i.ytimg.com/vi/gWE954ZhYps/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-brxL52GvezE",
+      "tur": "esik",
+      "metin": "Orkun Işıtmak kanalının “350 TL vs 10.000 TL’LİK RESTORANDA ÇALIŞMAK!” videosu 4 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "brxL52GvezE",
+      "baslik": "350 TL vs 10.000 TL’LİK RESTORANDA ÇALIŞMAK!",
+      "kanal": "Orkun Işıtmak",
+      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
+      "resim": "https://i.ytimg.com/vi/brxL52GvezE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-yCcMBXZmyD0",
+      "tur": "esik",
+      "metin": "Elraenn kanalının “EKİBİN SAVAŞÇI RUHU ORTAYA ÇIKTI! | PATH OF EXILE 2” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "yCcMBXZmyD0",
+      "baslik": "EKİBİN SAVAŞÇI RUHU ORTAYA ÇIKTI! | PATH OF EXILE 2",
+      "kanal": "Elraenn",
+      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
+      "resim": "https://i.ytimg.com/vi/yCcMBXZmyD0/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-zUhPfxwMPtw",
+      "tur": "esik",
+      "metin": "Nevşin Mengü kanalının “Avrupa'dan Soğuk Duş. İçeride Ekonomide Alarm Zilleri | Bugün Ne Oldu? Nevşin Mengü” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "zUhPfxwMPtw",
+      "baslik": "Avrupa'dan Soğuk Duş. İçeride Ekonomide Alarm Zilleri | Bugün Ne Oldu? Nevşin Mengü",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/zUhPfxwMPtw/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-BehS9SLTtCY",
+      "tur": "esik",
+      "metin": "Tan Taşçı - Topic kanalının “Bazı Gerçekler (V.2.0)” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "BehS9SLTtCY",
+      "baslik": "Bazı Gerçekler (V.2.0)",
+      "kanal": "Tan Taşçı - Topic",
+      "kanalId": "UCWb1cSMKnn8Bj-mTYPtFqew",
+      "resim": "https://i.ytimg.com/vi/BehS9SLTtCY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-Xpp_vOWdhP0",
+      "tur": "esik",
+      "metin": "Sempatuco kanalının “O KADAR SUSAMIŞTIM Kİ OKYANUSTAKİ TÜM SUYU İÇTİM... HEM DE PİPETLE!” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T19:17:19.650Z",
+      "videoId": "Xpp_vOWdhP0",
+      "baslik": "O KADAR SUSAMIŞTIM Kİ OKYANUSTAKİ TÜM SUYU İÇTİM... HEM DE PİPETLE!",
+      "kanal": "Sempatuco",
+      "kanalId": "UCJLOwrktwJjwdJPwSTxUqZQ",
+      "resim": "https://i.ytimg.com/vi/Xpp_vOWdhP0/mqdefault.jpg"
+    },
     {
       "id": "trend-8BfdgZMwF4M",
       "tur": "trend",
@@ -2431,83 +2519,6 @@
       "kanal": "Nevşin Mengü",
       "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
       "resim": "https://i.ytimg.com/vi/wd5ydwoJ2R0/mqdefault.jpg"
-    },
-    {
-      "id": "trend-zZg9_m3oOsA",
-      "tur": "trend",
-      "metin": "Orta Dünya-Legendarium Türkiye (LOTR - Orta Dünya) kanalının “Hunt For Gollum Teaser Reaksiyon-İnceleme (LOTR)” videosu trendlere 14. sıradan girdi.",
-      "tarih": "2026-12-16T19:15:03.406Z",
-      "videoId": "zZg9_m3oOsA",
-      "baslik": "Hunt For Gollum Teaser Reaksiyon-İnceleme (LOTR)",
-      "kanal": "Orta Dünya-Legendarium Türkiye (LOTR - Orta Dünya)",
-      "kanalId": "UCK2sOR7_S-g0pgvo_kyy3-g",
-      "resim": "https://i.ytimg.com/vi/zZg9_m3oOsA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-Y9LrDbG3Sck",
-      "tur": "esik",
-      "metin": "Lia Minecraft kanalının “BEBEKLER vs BEBEK BAKICILARI! - Minecraft” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T19:15:03.406Z",
-      "videoId": "Y9LrDbG3Sck",
-      "baslik": "BEBEKLER vs BEBEK BAKICILARI! - Minecraft",
-      "kanal": "Lia Minecraft",
-      "kanalId": "UCdZLjkrowEWbUQQycBxr1SQ",
-      "resim": "https://i.ytimg.com/vi/Y9LrDbG3Sck/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-d4jpI8lD4P8",
-      "tur": "esik",
-      "metin": "Hayalhanem kanalının “Dünyada Bir İlk: Mekke Ve Medine'de Tantuni Yaptık” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T19:15:03.406Z",
-      "videoId": "d4jpI8lD4P8",
-      "baslik": "Dünyada Bir İlk: Mekke Ve Medine'de Tantuni Yaptık",
-      "kanal": "Hayalhanem",
-      "kanalId": "UCaDpCyQiDfjLJ5jTmzZz7ZA",
-      "resim": "https://i.ytimg.com/vi/d4jpI8lD4P8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-hUYP14z7zOQ",
-      "tur": "esik",
-      "metin": "MrBeast kanalının “I Recreated Video Games in Real Life” videosu 2 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-16T19:15:03.406Z",
-      "videoId": "hUYP14z7zOQ",
-      "baslik": "I Recreated Video Games in Real Life",
-      "kanal": "MrBeast",
-      "kanalId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-      "resim": "https://i.ytimg.com/vi/hUYP14z7zOQ/mqdefault.jpg"
-    },
-    {
-      "id": "trend-RTbA-HGEnuQ",
-      "tur": "trend",
-      "metin": "Bakirkertenkele31 kanalının “BÜTÜN OKYANUSU PİPETLE İÇMEK ! DRINK THE OCEAN” videosu trendlere 17. sıradan girdi.",
-      "tarih": "2026-12-16T18:30:01.895Z",
-      "videoId": "RTbA-HGEnuQ",
-      "baslik": "BÜTÜN OKYANUSU PİPETLE İÇMEK ! DRINK THE OCEAN",
-      "kanal": "Bakirkertenkele31",
-      "kanalId": "UC7jp2oVooQs32mLjdfPt3fw",
-      "resim": "https://i.ytimg.com/vi/RTbA-HGEnuQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-J4J1m0qKsTM",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “GTA 6 DA KÖPEGI TAKIP ETTIM BAKIN NE YAPTI - GTA 6” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T18:30:01.895Z",
-      "videoId": "J4J1m0qKsTM",
-      "baslik": "GTA 6 DA KÖPEGI TAKIP ETTIM BAKIN NE YAPTI - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/J4J1m0qKsTM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-RTbA-HGEnuQ",
-      "tur": "esik",
-      "metin": "Bakirkertenkele31 kanalının “BÜTÜN OKYANUSU PİPETLE İÇMEK ! DRINK THE OCEAN” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T18:30:01.895Z",
-      "videoId": "RTbA-HGEnuQ",
-      "baslik": "BÜTÜN OKYANUSU PİPETLE İÇMEK ! DRINK THE OCEAN",
-      "kanal": "Bakirkertenkele31",
-      "kanalId": "UC7jp2oVooQs32mLjdfPt3fw",
-      "resim": "https://i.ytimg.com/vi/RTbA-HGEnuQ/mqdefault.jpg"
     }
   ]
 }
