@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-18T23:00:03.617Z",
+  "guncelleme": "2026-12-18T23:24:37.154Z",
   "olaylar": [
+    {
+      "id": "esik-100000-VfmtjaKvrlE",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Nesrin Cavadzade: 7 Kez Aynı Ağaçtan Düştüm I Enis Arıkan İle Boş Ders” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T23:24:37.154Z",
+      "videoId": "VfmtjaKvrlE",
+      "baslik": "Nesrin Cavadzade: 7 Kez Aynı Ağaçtan Düştüm I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/VfmtjaKvrlE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-rQPbTwCFt9g",
+      "tur": "esik",
+      "metin": "Beyaz Kurt kanalının “CANLI YAYINDA KORKUNÇ OLAY” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T23:24:37.154Z",
+      "videoId": "rQPbTwCFt9g",
+      "baslik": "CANLI YAYINDA KORKUNÇ OLAY",
+      "kanal": "Beyaz Kurt",
+      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
+      "resim": "https://i.ytimg.com/vi/rQPbTwCFt9g/mqdefault.jpg"
+    },
     {
       "id": "plan-McfUfpwfx5k",
       "tur": "plan",
@@ -2541,39 +2563,6 @@
       "kanal": "Cüneyt Özdemir",
       "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
       "resim": "https://i.ytimg.com/vi/mrBU-Ahfffc/mqdefault.jpg"
-    },
-    {
-      "id": "canli-INpX-4mVjGM",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “F-35 İle Türk Hava Gücü Nasıl Güçlenecek? | Açık Ve Net - 16 Aralık 2026”",
-      "tarih": "2026-12-16T23:23:34.441Z",
-      "videoId": "INpX-4mVjGM",
-      "baslik": "F-35 İle Türk Hava Gücü Nasıl Güçlenecek? | Açık Ve Net - 16 Aralık 2026",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/INpX-4mVjGM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-FJNHDTpzjW8",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “Paris Saint-Germain - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T23:23:34.441Z",
-      "videoId": "FJNHDTpzjW8",
-      "baslik": "Paris Saint-Germain - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/FJNHDTpzjW8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-lRLvXdWl3pE",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “Seda Sayan'ın James Bond Adayları I Bacıların Bacısı” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T23:23:34.441Z",
-      "videoId": "lRLvXdWl3pE",
-      "baslik": "Seda Sayan'ın James Bond Adayları I Bacıların Bacısı",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/lRLvXdWl3pE/mqdefault.jpg"
     }
   ]
 }
