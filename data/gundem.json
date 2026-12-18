@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-18T16:00:37.023Z",
+  "guncelleme": "2026-12-18T16:30:10.961Z",
   "olaylar": [
+    {
+      "id": "esik-100000-aL8hHckrsc8",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “MADE IN EUROPE'DA İĞNEYİ AVRUPA'YA, ÇUVALDIZI KENDİMİZE BATIRMANIN TAM ZAMANI!” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-18T16:30:10.961Z",
+      "videoId": "aL8hHckrsc8",
+      "baslik": "MADE IN EUROPE'DA İĞNEYİ AVRUPA'YA, ÇUVALDIZI KENDİMİZE BATIRMANIN TAM ZAMANI!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/aL8hHckrsc8/mqdefault.jpg"
+    },
     {
       "id": "canli-yKD46Yn-A5w",
       "tur": "canli",
@@ -2530,50 +2541,6 @@
       "kanal": "kadirozkan - Topic",
       "kanalId": "UCcP-jaO7b8CeUnvj1Q1cVUg",
       "resim": "https://i.ytimg.com/vi/m_ZKXamCcME/mqdefault.jpg"
-    },
-    {
-      "id": "canli-F0sHnnUnsxc",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
-      "tarih": "2026-12-16T16:03:03.814Z",
-      "videoId": "F0sHnnUnsxc",
-      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/F0sHnnUnsxc/mqdefault.jpg?v=6b229622"
-    },
-    {
-      "id": "esik-100000-eJTVl_m5oVY",
-      "tur": "esik",
-      "metin": "Beyaz Kurt kanalının “İZLEMEN GEREKEN TEK VİDEO: Kendine Müzisyen” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T16:03:03.814Z",
-      "videoId": "eJTVl_m5oVY",
-      "baslik": "İZLEMEN GEREKEN TEK VİDEO: Kendine Müzisyen",
-      "kanal": "Beyaz Kurt",
-      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
-      "resim": "https://i.ytimg.com/vi/eJTVl_m5oVY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-MPBx94sUg3w",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “FRANKLİN İLE GİZLİCE GECE POLİS MERKEZİNDE KALDIK - GTA 5 MODS” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T16:03:03.814Z",
-      "videoId": "MPBx94sUg3w",
-      "baslik": "FRANKLİN İLE GİZLİCE GECE POLİS MERKEZİNDE KALDIK - GTA 5 MODS",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/MPBx94sUg3w/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-GwW1AzofFww",
-      "tur": "esik",
-      "metin": "Refika'nın Mutfağı kanalının “Viral Künefe Tostu Tarifi 🤩 Tost Ekmeğinden Künefe! Kaşarlı, Pekmez Ballı Künefe Tostu Tarifi” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-16T16:03:03.814Z",
-      "videoId": "GwW1AzofFww",
-      "baslik": "Viral Künefe Tostu Tarifi 🤩 Tost Ekmeğinden Künefe! Kaşarlı, Pekmez Ballı Künefe Tostu Tarifi",
-      "kanal": "Refika'nın Mutfağı",
-      "kanalId": "UCO3MaQR-Vh6cgBZRlD44jWg",
-      "resim": "https://i.ytimg.com/vi/GwW1AzofFww/mqdefault.jpg"
     }
   ]
 }
