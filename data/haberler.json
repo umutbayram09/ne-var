@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T05:43:51.522Z",
+  "guncelleme": "2026-12-18T06:56:50.602Z",
   "haberler": [
     {
       "baslik": "YouTube Premium'a 6 yeni özellik geldi",
@@ -20,16 +20,6 @@
       "resim": "https://imgrosetta.webtekno.com/file/703543/703543-640xauto.jpg",
       "ozet": "YouTube Premium aboneleri için altı yenilik duyuruldu. Uygulama simgesini değiştirmekten televizyonda video sırası oluşturmaya kadar pek çok yeniliğin yer aldığı güncellemeyle yapay zekâ destekli Ask Music de daha geniş ",
       "eslesen": "youtube"
-    },
-    {
-      "baslik": "'Yüzümü yıkamam sprey sıkarım'",
-      "link": "https://www.hurriyet.com.tr/kelebek/hayat/yuzumu-yikamam-sprey-sikarim-43415541",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-16T04:00:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2190bf052c311acfb5ddb4.jpg",
-      "ozet": "SEDA Sayan, Kafa TV’de programında ünlülerin hijyen alışkanlıklarıyla ilgili çarpıcı açıklamalar yaptı.",
-      "eslesen": "kafa tv"
     }
   ],
   "kaynaklar": [
@@ -70,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 70,
       "adet": 0
     },
     {
@@ -167,7 +157,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 99,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Beyazperde",
