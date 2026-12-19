@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-19T00:28:29.688Z",
+  "guncelleme": "2026-12-19T01:30:06.155Z",
   "olaylar": [
+    {
+      "id": "canli-McfUfpwfx5k",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “Kurultay Yapmayan CHP Seçime Girebilir Mi? | Karşıt Görüş - 18 Aralık 2026”",
+      "tarih": "2026-12-19T01:30:06.155Z",
+      "videoId": "McfUfpwfx5k",
+      "baslik": "Kurultay Yapmayan CHP Seçime Girebilir Mi? | Karşıt Görüş - 18 Aralık 2026",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/McfUfpwfx5k/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-w6vnRQsjTpI",
+      "tur": "esik",
+      "metin": "《 DS_187 》 kanalının “YA KAHRETSİN OLSAYDIN ?” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T01:30:06.155Z",
+      "videoId": "w6vnRQsjTpI",
+      "baslik": "YA KAHRETSİN OLSAYDIN ?",
+      "kanal": "《 DS_187 》",
+      "kanalId": "UC6H1K6ynL8dcItSsB3p36Dw",
+      "resim": "https://i.ytimg.com/vi/w6vnRQsjTpI/mqdefault.jpg"
+    },
     {
       "id": "esik-500000-gtKzTbXtVIk",
       "tur": "esik",
@@ -2552,28 +2574,6 @@
       "kanal": "Warner Bros.",
       "kanalId": "UCjmJDM5pRKbUlVIzDYYWb6g",
       "resim": "https://i.ytimg.com/vi/xzusELQ8lJU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-5TOBZaizsW8",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “7 Kez Evlenmeyeceğime Söz Veriyorum 😂 | Enis Arıkan İle Boş Ders” videosu 8 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T00:31:55.126Z",
-      "videoId": "5TOBZaizsW8",
-      "baslik": "7 Kez Evlenmeyeceğime Söz Veriyorum 😂 | Enis Arıkan İle Boş Ders",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/5TOBZaizsW8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-F0Os3V0t1RA",
-      "tur": "esik",
-      "metin": "Enis Kirazoglu kanalının “GTA 6'DA ASLINDA 4 ANA KARAKTER OLACAKTI! WITCHER 4 ve 15 YENİ OYUN GÖRDÜM!” videosu 10 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T00:31:55.126Z",
-      "videoId": "F0Os3V0t1RA",
-      "baslik": "GTA 6'DA ASLINDA 4 ANA KARAKTER OLACAKTI! WITCHER 4 ve 15 YENİ OYUN GÖRDÜM!",
-      "kanal": "Enis Kirazoglu",
-      "kanalId": "UCXin0u5SrVEBjn5LhOoG97A",
-      "resim": "https://i.ytimg.com/vi/F0Os3V0t1RA/mqdefault.jpg"
     }
   ]
 }
