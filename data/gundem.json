@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-19T19:05:51.132Z",
+  "guncelleme": "2026-12-19T19:54:38.182Z",
   "olaylar": [
+    {
+      "id": "plan-9a0QQ7VciwA",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazar 19:50 için canlı yayın planladı: “Nedim Bayhan ile Haber Bülteni”",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "9a0QQ7VciwA",
+      "baslik": "Nedim Bayhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/9a0QQ7VciwA/mqdefault.jpg?v=6b26deea"
+    },
+    {
+      "id": "plan-h1zFRg8us9M",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazar 14:50 için canlı yayın planladı: “Nagihan Turhan ile Haber Bülteni”",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "h1zFRg8us9M",
+      "baslik": "Nagihan Turhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/h1zFRg8us9M/mqdefault.jpg?v=6b26de77"
+    },
+    {
+      "id": "plan-n4IHM_hrd_o",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazar 08:50 için canlı yayın planladı: “Gülinay Selçuk ile Haber Bülteni”",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "n4IHM_hrd_o",
+      "baslik": "Gülinay Selçuk ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/n4IHM_hrd_o/mqdefault.jpg?v=6b26de16"
+    },
+    {
+      "id": "esik-100000-F-dhcIkY-BY",
+      "tur": "esik",
+      "metin": "Socrates Dergi kanalının “Denver-Clippers Takası, Seattle Dönüyor, Las Vegas, Chicago Bulls I Amerikan Mutfak #24” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "F-dhcIkY-BY",
+      "baslik": "Denver-Clippers Takası, Seattle Dönüyor, Las Vegas, Chicago Bulls I Amerikan Mutfak #24",
+      "kanal": "Socrates Dergi",
+      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "resim": "https://i.ytimg.com/vi/F-dhcIkY-BY/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-C6NCr51IY5Y",
+      "tur": "esik",
+      "metin": "Lia kanalının “KEYS KEYS KEYS Hapishanesinden Kaçtık! - Roblox” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "C6NCr51IY5Y",
+      "baslik": "KEYS KEYS KEYS Hapishanesinden Kaçtık! - Roblox",
+      "kanal": "Lia",
+      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
+      "resim": "https://i.ytimg.com/vi/C6NCr51IY5Y/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-TbheIlzEDrE",
+      "tur": "esik",
+      "metin": "emrcl1k - Topic kanalının “TRİPLERE BAK ALLAH ALLAH” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "TbheIlzEDrE",
+      "baslik": "TRİPLERE BAK ALLAH ALLAH",
+      "kanal": "emrcl1k - Topic",
+      "kanalId": "UCX5v_ANc8F5n0zpWG0ZuYNg",
+      "resim": "https://i.ytimg.com/vi/TbheIlzEDrE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-LSKR1NUtAM4",
+      "tur": "esik",
+      "metin": "MrBeast Gaming kanalının “$100 Every Second You Survive 6 Stars” videosu 3 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-19T19:54:38.182Z",
+      "videoId": "LSKR1NUtAM4",
+      "baslik": "$100 Every Second You Survive 6 Stars",
+      "kanal": "MrBeast Gaming",
+      "kanalId": "UCIPPMRA040LQr5QPyJEbmXA",
+      "resim": "https://i.ytimg.com/vi/LSKR1NUtAM4/mqdefault.jpg"
+    },
     {
       "id": "canli-TS5IPYjgtwQ",
       "tur": "canli",
@@ -2563,94 +2640,6 @@
       "kanal": "SeeOk",
       "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
       "resim": "https://i.ytimg.com/vi/xniGalZS8bg/mqdefault.jpg"
-    },
-    {
-      "id": "trend-zdek-95B4Vw",
-      "tur": "trend",
-      "metin": "Release - Topic kanalının “Söyle” videosu trendlere 17. sıradan girdi.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "zdek-95B4Vw",
-      "baslik": "Söyle",
-      "kanal": "Release - Topic",
-      "kanalId": "UCRYiB-cSzoBB2ZKh9VRqoEw",
-      "resim": "https://i.ytimg.com/vi/zdek-95B4Vw/mqdefault.jpg"
-    },
-    {
-      "id": "canli-I3UryO25WMU",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir? | Ceng Sağnıç”",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "I3UryO25WMU",
-      "baslik": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir? | Ceng Sağnıç",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/I3UryO25WMU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-YKhM0DKkTS8",
-      "tur": "esik",
-      "metin": "TRT SPOR kanalının “Maçın Tamamı | VakıfBank - Opole \"CEV Kadınlar Şampiyonlar Ligi\"” videosu 2 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "YKhM0DKkTS8",
-      "baslik": "Maçın Tamamı | VakıfBank - Opole \"CEV Kadınlar Şampiyonlar Ligi\"",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/YKhM0DKkTS8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-x5EGvOMbmoc",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “Oyuncak Şakası 🤣 Komik Yorumlar” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "x5EGvOMbmoc",
-      "baslik": "Oyuncak Şakası 🤣 Komik Yorumlar",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/x5EGvOMbmoc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-CkUgdFgWcBc",
-      "tur": "esik",
-      "metin": "Nevşin Mengü kanalının “Milyonluk Çanta Nasıl Satılıyor Neden Tartışıldı? | Bugün Ne Oldu? Nevşin Mengü” videosu 6 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "CkUgdFgWcBc",
-      "baslik": "Milyonluk Çanta Nasıl Satılıyor Neden Tartışıldı? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/CkUgdFgWcBc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-MPBx94sUg3w",
-      "tur": "esik",
-      "metin": "TÜRKPRO kanalının “FRANKLİN İLE GİZLİCE GECE POLİS MERKEZİNDE KALDIK - GTA 5 MODS” videosu 1 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "MPBx94sUg3w",
-      "baslik": "FRANKLİN İLE GİZLİCE GECE POLİS MERKEZİNDE KALDIK - GTA 5 MODS",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/MPBx94sUg3w/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-3aUJ-1SE4DI",
-      "tur": "esik",
-      "metin": "BoraLo kanalının “Minecraft'ta KIZIM İLE EFSANE AVCISI OLDUM” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "3aUJ-1SE4DI",
-      "baslik": "Minecraft'ta KIZIM İLE EFSANE AVCISI OLDUM",
-      "kanal": "BoraLo",
-      "kanalId": "UClSRQHOTv8551MUhNrtah2A",
-      "resim": "https://i.ytimg.com/vi/3aUJ-1SE4DI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-mKT4DFr_azk",
-      "tur": "esik",
-      "metin": "Lia kanalının “Sen EN SEVDİĞİN YOUTUBERI KAÇIRDIN! - Roblox” videosu 7 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T19:16:58.465Z",
-      "videoId": "mKT4DFr_azk",
-      "baslik": "Sen EN SEVDİĞİN YOUTUBERI KAÇIRDIN! - Roblox",
-      "kanal": "Lia",
-      "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
-      "resim": "https://i.ytimg.com/vi/mKT4DFr_azk/mqdefault.jpg"
     }
   ]
 }
