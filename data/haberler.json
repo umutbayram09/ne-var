@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-19T15:04:45.354Z",
+  "guncelleme": "2026-12-19T15:34:26.380Z",
   "haberler": [
+    {
+      "baslik": "TRT Belgesel Kanal Koordinatörü Dinçer, belgeselin gücünü anlattı",
+      "link": "https://www.aa.com.tr/tr/kultur/trt-belgesel-kanal-koordinatoru-dincer-belgeselin-gucunu-anlatti/4164674",
+      "kaynak": "Anadolu Ajansı",
+      "konu": "Gündem",
+      "tarih": "2026-12-19T14:59:50.000Z",
+      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_923f00889abed9a13e9121be3cc747e8.jpg",
+      "ozet": "TRT Belgesel Kanal Koordinatörü Nurullah Dinçer, TRT Belgesel'in varoluş amacına değinerek, \"Bizim de bir hikaye anlatıcılığımız var. Bizim de kendi anlatmamız gereken hikayeler var ve biz bunu yeni yöntemle anlatabiliri",
+      "eslesen": "trt belgesel"
+    },
     {
       "baslik": "Kazandığım ilk parayla köşk kiraladım",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/kazandigim-ilk-parayla-kosk-kiraladim-43418354",
@@ -29,7 +39,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "TRT Haber",
@@ -60,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 67,
       "adet": 0
     },
     {
