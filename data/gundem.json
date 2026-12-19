@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-19T23:16:25.727Z",
+  "guncelleme": "2026-12-19T23:50:19.258Z",
   "olaylar": [
+    {
+      "id": "canli-j-F8DEUJF9Q",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “Van'da 5,7 Büyüklüğünde Deprem! Uzmanlar O Bölge İçin Ne Diyor? Şener Üşümezsoy Habertürk'te Anlattı”",
+      "tarih": "2026-12-19T23:50:19.258Z",
+      "videoId": "j-F8DEUJF9Q",
+      "baslik": "Van'da 5,7 Büyüklüğünde Deprem! Uzmanlar O Bölge İçin Ne Diyor? Şener Üşümezsoy Habertürk'te Anlattı",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/j-F8DEUJF9Q/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-ZnRWth8z0Do",
+      "tur": "esik",
+      "metin": "Fenerbahçe SK kanalının “🏀 Fenerbahçe Tarfin 98-85 Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T23:50:19.258Z",
+      "videoId": "ZnRWth8z0Do",
+      "baslik": "🏀 Fenerbahçe Tarfin 98-85 Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta",
+      "kanal": "Fenerbahçe SK",
+      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
+      "resim": "https://i.ytimg.com/vi/ZnRWth8z0Do/mqdefault.jpg"
+    },
     {
       "id": "esik-500000-hz_Rnz_4FS8",
       "tur": "esik",
@@ -2519,17 +2541,6 @@
       "kanal": "Cüneyt Özdemir",
       "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
       "resim": "https://i.ytimg.com/vi/91YXVdAZKL4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-lHX80nGT4EM",
-      "tur": "esik",
-      "metin": "CRUSH kanalının “CRUSH & EDIS - illüzyon | Official Music Video” videosu 2 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T23:23:04.214Z",
-      "videoId": "lHX80nGT4EM",
-      "baslik": "CRUSH & EDIS - illüzyon | Official Music Video",
-      "kanal": "CRUSH",
-      "kanalId": "UCdKIMZMJeZtLwitpv0O_U3Q",
-      "resim": "https://i.ytimg.com/vi/lHX80nGT4EM/mqdefault.jpg"
     }
   ]
 }
