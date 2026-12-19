@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-19T18:20:50.778Z",
+  "guncelleme": "2026-12-19T19:05:51.132Z",
   "olaylar": [
+    {
+      "id": "canli-TS5IPYjgtwQ",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “Yapay Zeka İnsanı Geçti! Ertan Özyiğit'ten Korkutan Uyarılar! Tehlikeli Eşik Çoktan Aşıldı!”",
+      "tarih": "2026-12-19T19:05:51.132Z",
+      "videoId": "TS5IPYjgtwQ",
+      "baslik": "Yapay Zeka İnsanı Geçti! Ertan Özyiğit'ten Korkutan Uyarılar! Tehlikeli Eşik Çoktan Aşıldı!",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/TS5IPYjgtwQ/mqdefault.jpg"
+    },
+    {
+      "id": "canli-3q_ZqjpT0cY",
+      "tur": "canli",
+      "metin": "TeknoSeyir canlı yayına başladı: “Warcraft Dizisi, Halo Filmi, Star Wars: KOTOR D&D'den Kurtuluyor/ Oyun Gündemi #49”",
+      "tarih": "2026-12-19T19:05:51.132Z",
+      "videoId": "3q_ZqjpT0cY",
+      "baslik": "Warcraft Dizisi, Halo Filmi, Star Wars: KOTOR D&D'den Kurtuluyor/ Oyun Gündemi #49",
+      "kanal": "TeknoSeyir",
+      "kanalId": "UCFIHrIGT0MBMRHzQtmzOWlQ",
+      "resim": "https://i.ytimg.com/vi/3q_ZqjpT0cY/mqdefault.jpg?v=6b26bdf5"
+    },
+    {
+      "id": "esik-100000-iRgR4CP8jqA",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “Ülke Bayraklarını Bilmece” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T19:05:51.132Z",
+      "videoId": "iRgR4CP8jqA",
+      "baslik": "Ülke Bayraklarını Bilmece",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/iRgR4CP8jqA/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-dmQtoL5oZP4",
+      "tur": "esik",
+      "metin": "Oyuncu Aile kanalının “SÜPER AYI BACKROOMS GERÇEKTEN KALDIRILDI MI ? 😱🐻” videosu 12 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T19:05:51.132Z",
+      "videoId": "dmQtoL5oZP4",
+      "baslik": "SÜPER AYI BACKROOMS GERÇEKTEN KALDIRILDI MI ? 😱🐻",
+      "kanal": "Oyuncu Aile",
+      "kanalId": "UCpfvI5KMrwcNm0hmvdvWEmA",
+      "resim": "https://i.ytimg.com/vi/dmQtoL5oZP4/mqdefault.jpg"
+    },
     {
       "id": "trend-aZMhxedS8t0",
       "tur": "trend",
@@ -2607,28 +2651,6 @@
       "kanal": "Lia",
       "kanalId": "UCZFNWv60vxM8dBmGUm7-CIg",
       "resim": "https://i.ytimg.com/vi/mKT4DFr_azk/mqdefault.jpg"
-    },
-    {
-      "id": "plan-AS5BjOphMv4",
-      "tur": "plan",
-      "metin": "Habertürk TV, Perşembe 23:00 için canlı yayın planladı: “#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV”",
-      "tarih": "2026-12-17T18:31:03.548Z",
-      "videoId": "AS5BjOphMv4",
-      "baslik": "#CANLI - Evren Aydın ile Gece Raporu - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/AS5BjOphMv4/mqdefault.jpg?v=6b242325"
-    },
-    {
-      "id": "canli-ZnRWth8z0Do",
-      "tur": "canli",
-      "metin": "Fenerbahçe SK canlı yayına başladı: “🏀 CANLI | Fenerbahçe Tarfin - Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta”",
-      "tarih": "2026-12-17T18:31:03.548Z",
-      "videoId": "ZnRWth8z0Do",
-      "baslik": "🏀 CANLI | Fenerbahçe Tarfin - Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/ZnRWth8z0Do/mqdefault.jpg?v=6b24209b"
     }
   ]
 }
