@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T23:00:34.406Z",
+  "guncelleme": "2026-12-19T23:29:09.284Z",
   "haberler": [
     {
       "baslik": "TRT Belgesel Kanal Koordinatörü Dinçer, belgeselin gücünü anlattı",
@@ -70,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 71,
       "adet": 0
     },
     {
@@ -125,9 +125,9 @@
       "kaynak": "Anadolu Ajansı Spor",
       "konu": "Spor",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "The operation was aborted due to timeout"
+      "durum": "OK",
+      "okunan": 30,
+      "adet": 0
     },
     {
       "kaynak": "Webtekno",
