@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T07:47:59.725Z",
+  "guncelleme": "2026-12-19T08:39:50.835Z",
   "haberler": [
     {
       "baslik": "Kazandığım ilk parayla köşk kiraladım",
@@ -27,9 +27,9 @@
       "kaynak": "Anadolu Ajansı",
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "The operation was aborted due to timeout"
+      "durum": "OK",
+      "okunan": 30,
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -43,9 +43,9 @@
       "kaynak": "Sabah",
       "konu": "Gündem",
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "HTTP 403"
+      "durum": "OK",
+      "okunan": 10,
+      "adet": 0
     },
     {
       "kaynak": "NTV",
