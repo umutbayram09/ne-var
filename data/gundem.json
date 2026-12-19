@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-19T11:55:43.927Z",
+  "guncelleme": "2026-12-19T12:25:20.440Z",
   "olaylar": [
+    {
+      "id": "canli-lh1ZcO1TV0E",
+      "tur": "canli",
+      "metin": "Galatasaray canlı yayına başladı: “🔴 Bakırköy Kadın Futbol - Galatasaray (Suwen Kadın Futbol Süper Ligi 14. Hafta)”",
+      "tarih": "2026-12-19T12:25:20.440Z",
+      "videoId": "lh1ZcO1TV0E",
+      "baslik": "🔴 Bakırköy Kadın Futbol - Galatasaray (Suwen Kadın Futbol Süper Ligi 14. Hafta)",
+      "kanal": "Galatasaray",
+      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
+      "resim": "https://i.ytimg.com/vi/lh1ZcO1TV0E/mqdefault.jpg?v=6b2670f1"
+    },
+    {
+      "id": "canli-inXVj9SkOvQ",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Ocakta Meclis'te: Emekli Düzenlemesi Ne? | CANLI HABER”",
+      "tarih": "2026-12-19T12:25:20.440Z",
+      "videoId": "inXVj9SkOvQ",
+      "baslik": "Ocakta Meclis'te: Emekli Düzenlemesi Ne? | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/inXVj9SkOvQ/mqdefault.jpg?v=6b266f5c"
+    },
+    {
+      "id": "esik-100000-v3JFpwFl2qI",
+      "tur": "esik",
+      "metin": "TÜRKPRO kanalının “FRANKLIN GTA 6 EVİNİ BULDU İÇİNE GİRDİ! - GTA 5 MODS” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T12:25:20.440Z",
+      "videoId": "v3JFpwFl2qI",
+      "baslik": "FRANKLIN GTA 6 EVİNİ BULDU İÇİNE GİRDİ! - GTA 5 MODS",
+      "kanal": "TÜRKPRO",
+      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
+      "resim": "https://i.ytimg.com/vi/v3JFpwFl2qI/mqdefault.jpg"
+    },
     {
       "id": "plan-ezvcAsnBWm8",
       "tur": "plan",
@@ -2662,39 +2695,6 @@
       "kanal": "Wity",
       "kanalId": "UC6Y8nM3s87v_dPqy6XsgU0A",
       "resim": "https://i.ytimg.com/vi/sQMI0ToGhH4/mqdefault.jpg"
-    },
-    {
-      "id": "canli-CkUgdFgWcBc",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “Özgür Özel Kime Fon Çetesi Lideri Dedi? | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-12-17T12:01:23.910Z",
-      "videoId": "CkUgdFgWcBc",
-      "baslik": "Özgür Özel Kime Fon Çetesi Lideri Dedi? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/CkUgdFgWcBc/mqdefault.jpg?v=6b23be1d"
-    },
-    {
-      "id": "plan-OEQsOHS2t_Y",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Perşembe 17:00 için canlı yayın planladı: “Asgari Ücret ve Emekli Maaşında Son Viraj! 2027 Zam Senaryoları ve Altın Tahmini!”",
-      "tarih": "2026-12-17T12:01:23.910Z",
-      "videoId": "OEQsOHS2t_Y",
-      "baslik": "Asgari Ücret ve Emekli Maaşında Son Viraj! 2027 Zam Senaryoları ve Altın Tahmini!",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/OEQsOHS2t_Y/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-eJTVl_m5oVY",
-      "tur": "esik",
-      "metin": "Beyaz Kurt kanalının “İZLEMEN GEREKEN TEK VİDEO: Kendine Müzisyen” videosu 24 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T12:01:23.910Z",
-      "videoId": "eJTVl_m5oVY",
-      "baslik": "İZLEMEN GEREKEN TEK VİDEO: Kendine Müzisyen",
-      "kanal": "Beyaz Kurt",
-      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
-      "resim": "https://i.ytimg.com/vi/eJTVl_m5oVY/mqdefault.jpg"
     }
   ]
 }
