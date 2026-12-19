@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-19T10:20:14.903Z",
+  "guncelleme": "2026-12-19T10:56:38.430Z",
   "olaylar": [
+    {
+      "id": "esik-100000-gVXsXwfJev8",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “📣 Yeni bölüm yayında ‼️ 🎉 #hayrettin #komedi #kaosshow” videosu 13 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T10:56:38.430Z",
+      "videoId": "gVXsXwfJev8",
+      "baslik": "📣 Yeni bölüm yayında ‼️ 🎉 #hayrettin #komedi #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/gVXsXwfJev8/mqdefault.jpg"
+    },
     {
       "id": "trend-aP8iwLKQx8g",
       "tur": "trend",
@@ -2684,28 +2695,6 @@
       "kanal": "VURAL",
       "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
       "resim": "https://i.ytimg.com/vi/cHvKqNZHMJw/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-M1FhYdg9qvA",
-      "tur": "esik",
-      "metin": "Ferited kanalının “ZENGİN VS FAKİR: Hapishane Kapışması (Minecraft)” videosu 19 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T10:30:58.913Z",
-      "videoId": "M1FhYdg9qvA",
-      "baslik": "ZENGİN VS FAKİR: Hapishane Kapışması (Minecraft)",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/M1FhYdg9qvA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-yPp44Rcd364",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “Evden Çıkarken İç Çamaşırınıza Dikkat Edin I Seda Sayan ile Bacıların Bacısı” videosu 3 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-17T10:30:58.913Z",
-      "videoId": "yPp44Rcd364",
-      "baslik": "Evden Çıkarken İç Çamaşırınıza Dikkat Edin I Seda Sayan ile Bacıların Bacısı",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/yPp44Rcd364/mqdefault.jpg"
     }
   ]
 }
