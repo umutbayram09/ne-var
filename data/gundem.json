@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-19T11:20:56.228Z",
+  "guncelleme": "2026-12-19T11:55:43.927Z",
   "olaylar": [
+    {
+      "id": "plan-ezvcAsnBWm8",
+      "tur": "plan",
+      "metin": "Rabona, Cumartesi 18:30 için canlı yayın planladı: “RİZESPOR-BEŞİKTAŞ MAÇI ÖNCESİ SON GELİŞMELER! İLK DEVRENİN FİNALİ VE TRANSFER!”",
+      "tarih": "2026-12-19T11:55:43.927Z",
+      "videoId": "ezvcAsnBWm8",
+      "baslik": "RİZESPOR-BEŞİKTAŞ MAÇI ÖNCESİ SON GELİŞMELER! İLK DEVRENİN FİNALİ VE TRANSFER!",
+      "kanal": "Rabona",
+      "kanalId": "UCpj3LeIWetKktdIJQcBx-uw",
+      "resim": "https://i.ytimg.com/vi/ezvcAsnBWm8/mqdefault.jpg?v=6b266d0e"
+    },
+    {
+      "id": "canli-V6vQGWRx8jY",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Nagihan Turhan ile Haber Bülteni”",
+      "tarih": "2026-12-19T11:55:43.927Z",
+      "videoId": "V6vQGWRx8jY",
+      "baslik": "#CANLI Nagihan Turhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/V6vQGWRx8jY/mqdefault.jpg?v=6b258b8f"
+    },
+    {
+      "id": "esik-100000-adH324oRw08",
+      "tur": "esik",
+      "metin": "Fatih Altaylı kanalının “\"Muhalefet seçim için birleşmeli!\" / İYİ Parti Genel Başkanı Müsavat Dervişoğlu & Fatih Altaylı” videosu 7 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-19T11:55:43.927Z",
+      "videoId": "adH324oRw08",
+      "baslik": "\"Muhalefet seçim için birleşmeli!\" / İYİ Parti Genel Başkanı Müsavat Dervişoğlu & Fatih Altaylı",
+      "kanal": "Fatih Altaylı",
+      "kanalId": "UCdS7OE5qbJQc7AG4SwlTzKg",
+      "resim": "https://i.ytimg.com/vi/adH324oRw08/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000-lHX80nGT4EM",
+      "tur": "esik",
+      "metin": "CRUSH kanalının “CRUSH & EDIS - illüzyon | Official Music Video” videosu 2 günde 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-19T11:55:43.927Z",
+      "videoId": "lHX80nGT4EM",
+      "baslik": "CRUSH & EDIS - illüzyon | Official Music Video",
+      "kanal": "CRUSH",
+      "kanalId": "UCdKIMZMJeZtLwitpv0O_U3Q",
+      "resim": "https://i.ytimg.com/vi/lHX80nGT4EM/mqdefault.jpg"
+    },
     {
       "id": "canli-0KkpoH_CMoo",
       "tur": "canli",
