@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-19T10:56:38.430Z",
+  "guncelleme": "2026-12-19T11:20:56.228Z",
   "olaylar": [
+    {
+      "id": "canli-0KkpoH_CMoo",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “Rojin Kabaiş'in Ölümünde İhmal ve Gecikme! Mezarı mı Açılacak? Kabaiş Ailesinin Avukatı Anlatıyor”",
+      "tarih": "2026-12-19T11:20:56.228Z",
+      "videoId": "0KkpoH_CMoo",
+      "baslik": "Rojin Kabaiş'in Ölümünde İhmal ve Gecikme! Mezarı mı Açılacak? Kabaiş Ailesinin Avukatı Anlatıyor",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/0KkpoH_CMoo/mqdefault.jpg?v=6b2667c6"
+    },
     {
       "id": "esik-100000-gVXsXwfJev8",
       "tur": "esik",
@@ -2640,61 +2651,6 @@
       "kanal": "Beyaz Kurt",
       "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
       "resim": "https://i.ytimg.com/vi/eJTVl_m5oVY/mqdefault.jpg"
-    },
-    {
-      "id": "canli-_ejwTfcNWhI",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari ücret ne kadar olacak, emekli ne kadar zam alacak?”",
-      "tarih": "2026-12-17T11:11:35.987Z",
-      "videoId": "_ejwTfcNWhI",
-      "baslik": "#CANLI - Asgari ücret ne kadar olacak, emekli ne kadar zam alacak?",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/_ejwTfcNWhI/mqdefault.jpg?v=3"
-    },
-    {
-      "id": "plan-CkUgdFgWcBc",
-      "tur": "plan",
-      "metin": "Nevşin Mengü, Perşembe 15:00 için canlı yayın planladı: “Özgür Özel Kime Fon Çetesi Lideri Dedi? | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-12-17T11:11:35.987Z",
-      "videoId": "CkUgdFgWcBc",
-      "baslik": "Özgür Özel Kime Fon Çetesi Lideri Dedi? | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/CkUgdFgWcBc/mqdefault.jpg?v=6b23be1d"
-    },
-    {
-      "id": "esik-100000-84R-LdNzI80",
-      "tur": "esik",
-      "metin": "GÖKÇE kanalının “GÖKÇE'yi Minecraft'ta Kimse Kurtaramaz” videosu 20 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T11:11:35.987Z",
-      "videoId": "84R-LdNzI80",
-      "baslik": "GÖKÇE'yi Minecraft'ta Kimse Kurtaramaz",
-      "kanal": "GÖKÇE",
-      "kanalId": "UCEgpEq9talEehqu4GaCFSvA",
-      "resim": "https://i.ytimg.com/vi/84R-LdNzI80/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-5jWQiFdsaOQ",
-      "tur": "esik",
-      "metin": "Gürol Çalışkan kanalının “Minecraft'ta HAMİLE ARKADAŞIMIZIN MELEK İKİZLERİYİZ” videosu 20 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T11:11:35.987Z",
-      "videoId": "5jWQiFdsaOQ",
-      "baslik": "Minecraft'ta HAMİLE ARKADAŞIMIZIN MELEK İKİZLERİYİZ",
-      "kanal": "Gürol Çalışkan",
-      "kanalId": "UCo6xy_aqhmO2A4oZZs7vt7g",
-      "resim": "https://i.ytimg.com/vi/5jWQiFdsaOQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-cHvKqNZHMJw",
-      "tur": "esik",
-      "metin": "VURAL kanalının “TÜM PARAMIZLA EFSANE BMW ARABA ALDIK! Car Flipper #3” videosu 19 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-17T11:11:35.987Z",
-      "videoId": "cHvKqNZHMJw",
-      "baslik": "TÜM PARAMIZLA EFSANE BMW ARABA ALDIK! Car Flipper #3",
-      "kanal": "VURAL",
-      "kanalId": "UC5_bekXVnGAxDsgQfpRZaIA",
-      "resim": "https://i.ytimg.com/vi/cHvKqNZHMJw/mqdefault.jpg"
     }
   ]
 }
