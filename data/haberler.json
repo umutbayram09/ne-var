@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T06:07:59.778Z",
+  "guncelleme": "2026-12-20T06:53:33.430Z",
   "haberler": [
     {
       "baslik": "Biran Damla Yılmaz: Sette mobbing'e uğradım",
@@ -22,16 +22,6 @@
       "eslesen": "youtube"
     },
     {
-      "baslik": "TRT Belgesel Kanal Koordinatörü Dinçer, belgeselin gücünü anlattı",
-      "link": "https://www.aa.com.tr/tr/kultur/trt-belgesel-kanal-koordinatoru-dincer-belgeselin-gucunu-anlatti/4164674",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-19T14:59:50.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_923f00889abed9a13e9121be3cc747e8.jpg",
-      "ozet": "TRT Belgesel Kanal Koordinatörü Nurullah Dinçer, TRT Belgesel'in varoluş amacına değinerek, \"Bizim de bir hikaye anlatıcılığımız var. Bizim de kendi anlatmamız gereken hikayeler var ve biz bunu yeni yöntemle anlatabiliri",
-      "eslesen": "trt belgesel"
-    },
-    {
       "baslik": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
       "link": "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
       "kaynak": "Webtekno",
@@ -49,7 +39,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -80,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 68,
+      "okunan": 67,
       "adet": 0
     },
     {
