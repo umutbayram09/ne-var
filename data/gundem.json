@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-20T04:09:03.536Z",
+  "guncelleme": "2026-12-20T05:01:44.041Z",
   "olaylar": [
+    {
+      "id": "esik-1000000-hz_Rnz_4FS8",
+      "tur": "esik",
+      "metin": "Enes Batur kanalının “Gece 3'te Tüm Petrolleri Test Ettim” videosu 13 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-20T05:01:44.041Z",
+      "videoId": "hz_Rnz_4FS8",
+      "baslik": "Gece 3'te Tüm Petrolleri Test Ettim",
+      "kanal": "Enes Batur",
+      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
+      "resim": "https://i.ytimg.com/vi/hz_Rnz_4FS8/mqdefault.jpg"
+    },
     {
       "id": "esik-500000-kGk_4sVvpng",
       "tur": "esik",
@@ -2552,17 +2563,6 @@
       "kanal": "DW Türkçe",
       "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
       "resim": "https://i.ytimg.com/vi/JB_1ccQ4wrs/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-opYZSaabk1g",
-      "tur": "esik",
-      "metin": "Beyaz Kurt kanalının “YENİ DETAYLAR ORTAYA ÇIKTI, KONUŞMAYIN!” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T04:34:51.610Z",
-      "videoId": "opYZSaabk1g",
-      "baslik": "YENİ DETAYLAR ORTAYA ÇIKTI, KONUŞMAYIN!",
-      "kanal": "Beyaz Kurt",
-      "kanalId": "UCvzpmRfiLNxKRFRQTKrUang",
-      "resim": "https://i.ytimg.com/vi/opYZSaabk1g/mqdefault.jpg"
     }
   ]
 }
