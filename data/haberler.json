@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T14:48:16.505Z",
+  "guncelleme": "2026-12-20T15:38:40.670Z",
   "haberler": [
     {
       "baslik": "Biran Damla Yılmaz: Sette mobbing'e uğradım",
@@ -19,16 +19,6 @@
       "tarih": "2026-12-20T05:48:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b276bf5052c311acfb5f50b.jpg",
       "ozet": "Sıla, Ahmet Kamil Taşkın’ın YouTube’da yayınlanan programına konuk oldu.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
-      "link": "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-17T15:11:25.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/703543/703543-640xauto.jpg",
-      "ozet": "YouTube Premium aboneleri için altı yenilik duyuruldu. Uygulama simgesini değiştirmekten televizyonda video sırası oluşturmaya kadar pek çok yeniliğin yer aldığı güncellemeyle yapay zekâ destekli Ask Music de daha geniş ",
       "eslesen": "youtube"
     }
   ],
@@ -70,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
+      "okunan": 70,
       "adet": 2
     },
     {
@@ -134,8 +124,8 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 39,
-      "adet": 1
+      "okunan": 32,
+      "adet": 0
     },
     {
       "kaynak": "ShiftDelete.Net",
