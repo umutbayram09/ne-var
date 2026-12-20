@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T20:55:33.340Z",
+  "guncelleme": "2026-12-20T21:48:37.138Z",
   "haberler": [
     {
       "baslik": "Biran Damla Yılmaz: Sette mobbing'e uğradım",
@@ -60,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 71,
+      "okunan": 70,
       "adet": 2
     },
     {
@@ -115,9 +115,9 @@
       "kaynak": "Anadolu Ajansı Spor",
       "konu": "Spor",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
-      "durum": "OK",
-      "okunan": 30,
-      "adet": 0
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "The operation was aborted due to timeout"
     },
     {
       "kaynak": "Webtekno",
