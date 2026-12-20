@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-20T11:21:08.878Z",
+  "guncelleme": "2026-12-20T11:55:20.651Z",
   "olaylar": [
+    {
+      "id": "canli-COegEqrRUQg",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “Biyolojik Yaşlanmayı Yavaşlatmak İçin Neler Yapılabilir? Dr. Ayşegül Çoruhlu Anlattı!”",
+      "tarih": "2026-12-20T11:55:20.651Z",
+      "videoId": "COegEqrRUQg",
+      "baslik": "Biyolojik Yaşlanmayı Yavaşlatmak İçin Neler Yapılabilir? Dr. Ayşegül Çoruhlu Anlattı!",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/COegEqrRUQg/mqdefault.jpg"
+    },
+    {
+      "id": "canli-h1zFRg8us9M",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Nagihan Turhan ile Haber Bülteni”",
+      "tarih": "2026-12-20T11:55:20.651Z",
+      "videoId": "h1zFRg8us9M",
+      "baslik": "#CANLI Nagihan Turhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/h1zFRg8us9M/mqdefault.jpg?v=6b26de77"
+    },
+    {
+      "id": "esik-500000-EK2BmrYDS4w",
+      "tur": "esik",
+      "metin": "Ferited kanalının “SADECE KIZLAR OKULUNDAN KAÇTIM - Minecraft” videosu 3 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T11:55:20.651Z",
+      "videoId": "EK2BmrYDS4w",
+      "baslik": "SADECE KIZLAR OKULUNDAN KAÇTIM - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/EK2BmrYDS4w/mqdefault.jpg"
+    },
     {
       "id": "trend-FN42T38Ok4k",
       "tur": "trend",
