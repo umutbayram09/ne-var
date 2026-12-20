@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-20T05:36:54.838Z",
+  "guncelleme": "2026-12-20T06:07:59.778Z",
   "haberler": [
+    {
+      "baslik": "Biran Damla Yılmaz: Sette mobbing'e uğradım",
+      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/biran-damla-yilmaz-sette-mobbinge-ugradim-43420453",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-20T05:54:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b276de1052c311acfb5f51b.jpg",
+      "ozet": "Biran Damla Yılmaz, Danla Bilic’in YouTube programı “DanlaCast”e konuk oldu. Meslek hayatında bir daha aynı projede yer almak istemediği oyuncular olduğunu açıklayan Yılmaz, bunun nedeninin saygısızlık olduğunu söyledi:",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Sıla: Zor günler geçirdim",
+      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/sila-zor-gunler-gecirdim-43420449",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-20T05:48:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b276bf5052c311acfb5f50b.jpg",
+      "ozet": "Sıla, Ahmet Kamil Taşkın’ın YouTube’da yayınlanan programına konuk oldu.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "TRT Belgesel Kanal Koordinatörü Dinçer, belgeselin gücünü anlattı",
       "link": "https://www.aa.com.tr/tr/kultur/trt-belgesel-kanal-koordinatoru-dincer-belgeselin-gucunu-anlatti/4164674",
@@ -60,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -157,7 +177,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
