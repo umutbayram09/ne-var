@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-20T09:08:21.370Z",
+  "guncelleme": "2026-12-20T09:58:37.754Z",
   "olaylar": [
+    {
+      "id": "canli-5mYfQH7pCJo",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Hakan Fidan: \"Filistin'de Akan Kar Durmalı\" |  CANLI HABER”",
+      "tarih": "2026-12-20T09:58:37.754Z",
+      "videoId": "5mYfQH7pCJo",
+      "baslik": "Hakan Fidan: \"Filistin'de Akan Kar Durmalı\" |  CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/5mYfQH7pCJo/mqdefault.jpg?v=6b279fe8"
+    },
+    {
+      "id": "esik-100000-MAK4OnUMwn4",
+      "tur": "esik",
+      "metin": "Orkun Işıtmak kanalının “BALIKLA AYRAN OLUR MU?” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T09:58:37.754Z",
+      "videoId": "MAK4OnUMwn4",
+      "baslik": "BALIKLA AYRAN OLUR MU?",
+      "kanal": "Orkun Işıtmak",
+      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
+      "resim": "https://i.ytimg.com/vi/MAK4OnUMwn4/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-pObC3g4s0y0",
       "tur": "esik",
@@ -2453,50 +2475,6 @@
       "kanal": "EFO",
       "kanalId": "UCW6dadgbPsWOtIHAk80yauw",
       "resim": "https://i.ytimg.com/vi/hQ_OfMzaxio/mqdefault.jpg"
-    },
-    {
-      "id": "canli-ZxMJMoHJRDU",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “AB TOGG'un Yükselişinden Mi Rahatsız? | CANLI HABER”",
-      "tarih": "2026-12-18T09:34:20.895Z",
-      "videoId": "ZxMJMoHJRDU",
-      "baslik": "AB TOGG'un Yükselişinden Mi Rahatsız? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/ZxMJMoHJRDU/mqdefault.jpg?v=6b24fb72"
-    },
-    {
-      "id": "canli-aL8hHckrsc8",
-      "tur": "canli",
-      "metin": "Cüneyt Özdemir canlı yayına başladı: “MADE IN EUROPE'DA İĞNEYİ AVRUPA'YA, ÇUVALDIZI KENDİMİZE BATIRMANIN TAM ZAMANI!”",
-      "tarih": "2026-12-18T09:34:20.895Z",
-      "videoId": "aL8hHckrsc8",
-      "baslik": "MADE IN EUROPE'DA İĞNEYİ AVRUPA'YA, ÇUVALDIZI KENDİMİZE BATIRMANIN TAM ZAMANI!",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/aL8hHckrsc8/mqdefault.jpg?v=6b24efbc"
-    },
-    {
-      "id": "canli-hjwGzW12LuQ",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Sinem Fıstıkoğlu ile Gündem Masası”",
-      "tarih": "2026-12-18T09:34:20.895Z",
-      "videoId": "hjwGzW12LuQ",
-      "baslik": "#CANLI Sinem Fıstıkoğlu ile Gündem Masası",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/hjwGzW12LuQ/mqdefault.jpg?v=6b2449e3"
-    },
-    {
-      "id": "esik-500000-NcloNBHQrnU",
-      "tur": "esik",
-      "metin": "TRT SPOR kanalının “Konferans Ligi 6. Hafta | Kızılyıldız - Trabzonspor (Özet)” videosu 11 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T09:34:20.895Z",
-      "videoId": "NcloNBHQrnU",
-      "baslik": "Konferans Ligi 6. Hafta | Kızılyıldız - Trabzonspor (Özet)",
-      "kanal": "TRT SPOR",
-      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
-      "resim": "https://i.ytimg.com/vi/NcloNBHQrnU/mqdefault.jpg"
     }
   ]
 }
