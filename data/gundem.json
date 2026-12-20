@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-20T00:18:52.893Z",
+  "guncelleme": "2026-12-20T01:24:26.909Z",
   "olaylar": [
+    {
+      "id": "esik-100000-R_kUFD2L2jM",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “BORALO GÖRÜNMEZLİK HASTALIĞINA YAKALANDI... (elveda)” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T01:24:26.909Z",
+      "videoId": "R_kUFD2L2jM",
+      "baslik": "BORALO GÖRÜNMEZLİK HASTALIĞINA YAKALANDI... (elveda)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/R_kUFD2L2jM/mqdefault.jpg"
+    },
+    {
+      "id": "esik-5000000-LSKR1NUtAM4",
+      "tur": "esik",
+      "metin": "MrBeast Gaming kanalının “$100 Every Second You Survive 6 Stars” videosu 8 saatte 5 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-20T01:24:26.909Z",
+      "videoId": "LSKR1NUtAM4",
+      "baslik": "$100 Every Second You Survive 6 Stars",
+      "kanal": "MrBeast Gaming",
+      "kanalId": "UCIPPMRA040LQr5QPyJEbmXA",
+      "resim": "https://i.ytimg.com/vi/LSKR1NUtAM4/mqdefault.jpg"
+    },
     {
       "id": "plan-4v39nTi221E",
       "tur": "plan",
@@ -2497,39 +2519,6 @@
       "kanal": "TRT SPOR",
       "kanalId": "UCfYNqluOf8EbQkL44otydMw",
       "resim": "https://i.ytimg.com/vi/NcloNBHQrnU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-73MAuOYstQA",
-      "tur": "esik",
-      "metin": "Socrates Dergi kanalının “Hull City Rüyası, Burak Yılmaz, Avengers: Doomsday Yorumu, Trent & Dumfries | Atıf Bey Sokak #16” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T00:28:40.056Z",
-      "videoId": "73MAuOYstQA",
-      "baslik": "Hull City Rüyası, Burak Yılmaz, Avengers: Doomsday Yorumu, Trent & Dumfries | Atıf Bey Sokak #16",
-      "kanal": "Socrates Dergi",
-      "kanalId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "resim": "https://i.ytimg.com/vi/73MAuOYstQA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-dVirWRoq0bI",
-      "tur": "esik",
-      "metin": "Elraenn kanalının “ÖNERDİĞİNİZ TAKTİKLERLE BU OYUN BİTER! | BURGLIN' GNOMES | BÖLÜM 2” videosu 1 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-18T00:28:40.056Z",
-      "videoId": "dVirWRoq0bI",
-      "baslik": "ÖNERDİĞİNİZ TAKTİKLERLE BU OYUN BİTER! | BURGLIN' GNOMES | BÖLÜM 2",
-      "kanal": "Elraenn",
-      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
-      "resim": "https://i.ytimg.com/vi/dVirWRoq0bI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-meEAxdBb1fk",
-      "tur": "esik",
-      "metin": "Motive kanalının “MOTIVE - KİMİN UMRUNDA ? (Official Music Video)” videosu 3 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T00:28:40.056Z",
-      "videoId": "meEAxdBb1fk",
-      "baslik": "MOTIVE - KİMİN UMRUNDA ? (Official Music Video)",
-      "kanal": "Motive",
-      "kanalId": "UCfN8WELz_YB7-_n4wkh0OVw",
-      "resim": "https://i.ytimg.com/vi/meEAxdBb1fk/mqdefault.jpg"
     }
   ]
 }
