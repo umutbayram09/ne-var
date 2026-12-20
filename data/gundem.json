@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-20T16:47:35.865Z",
+  "guncelleme": "2026-12-20T17:40:46.618Z",
   "olaylar": [
+    {
+      "id": "plan-0TvJuZSYbRs",
+      "tur": "plan",
+      "metin": "CNN TÜRK, Pazar 20:45 için canlı yayın planladı: “Deprem Kahini Şener Üşümezsoy CNN TÜRK'te! | CANLI HABER”",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "0TvJuZSYbRs",
+      "baslik": "Deprem Kahini Şener Üşümezsoy CNN TÜRK'te! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/0TvJuZSYbRs/mqdefault.jpg?v=6b28127a"
+    },
+    {
+      "id": "canli-Yh-EBtdMVSY",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - #KarşıtGörüş'te @keremkircuval soruyor, konukları yanıtlıyor”",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "Yh-EBtdMVSY",
+      "baslik": "#CANLI - #KarşıtGörüş'te @keremkircuval soruyor, konukları yanıtlıyor",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/Yh-EBtdMVSY/mqdefault.jpg?v=1"
+    },
+    {
+      "id": "canli-9a0QQ7VciwA",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Nedim Bayhan ile Haber Bülteni”",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "9a0QQ7VciwA",
+      "baslik": "#CANLI Nedim Bayhan ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/9a0QQ7VciwA/mqdefault.jpg?v=6b26deea"
+    },
+    {
+      "id": "esik-100000-Y7SZCDs4U0s",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “Takipçilerle Saklambaç 😂” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "Y7SZCDs4U0s",
+      "baslik": "Takipçilerle Saklambaç 😂",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/Y7SZCDs4U0s/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-yCcMBXZmyD0",
+      "tur": "esik",
+      "metin": "Elraenn kanalının “EKİBİN SAVAŞÇI RUHU ORTAYA ÇIKTI! | PATH OF EXILE 2 İNCELEME” videosu 2 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "yCcMBXZmyD0",
+      "baslik": "EKİBİN SAVAŞÇI RUHU ORTAYA ÇIKTI! | PATH OF EXILE 2 İNCELEME",
+      "kanal": "Elraenn",
+      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
+      "resim": "https://i.ytimg.com/vi/yCcMBXZmyD0/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-fOYVyM9xRpU",
+      "tur": "esik",
+      "metin": "YED SHOW kanalının “SÜPER AYI HELLO NEİGHBOR DÜNYASINA GİTTİ! 😱🏡” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "fOYVyM9xRpU",
+      "baslik": "SÜPER AYI HELLO NEİGHBOR DÜNYASINA GİTTİ! 😱🏡",
+      "kanal": "YED SHOW",
+      "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
+      "resim": "https://i.ytimg.com/vi/fOYVyM9xRpU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-n2EQ-cyqOe0",
+      "tur": "esik",
+      "metin": "ILHAN kanalının “WILSON İLE EN YÜKSEĞE TIRMANDIM! - HELLO NEIGHBOR MODS” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T17:40:46.618Z",
+      "videoId": "n2EQ-cyqOe0",
+      "baslik": "WILSON İLE EN YÜKSEĞE TIRMANDIM! - HELLO NEIGHBOR MODS",
+      "kanal": "ILHAN",
+      "kanalId": "UCehg_Okbe44UoDimFFwNB1A",
+      "resim": "https://i.ytimg.com/vi/n2EQ-cyqOe0/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-eODcaMBqOQ0",
       "tur": "esik",
@@ -2222,61 +2299,6 @@
       "kanal": "Vural Üzül",
       "kanalId": "UCPaAlCadSjv46m1v7seuS1A",
       "resim": "https://i.ytimg.com/vi/cxpAdbB2_wM/mqdefault.jpg"
-    },
-    {
-      "id": "canli-mbQkNAOWNQY",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “S-400'ler Endonezya'ya mı Gidiyor? F-35'LERDE 2027 TARİHİ! İlk Sevkiyat Ne Zaman?”",
-      "tarih": "2026-12-18T17:06:15.052Z",
-      "videoId": "mbQkNAOWNQY",
-      "baslik": "S-400'ler Endonezya'ya mı Gidiyor? F-35'LERDE 2027 TARİHİ! İlk Sevkiyat Ne Zaman?",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/mbQkNAOWNQY/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-brxL52GvezE",
-      "tur": "esik",
-      "metin": "Orkun Işıtmak kanalının “350 TL vs 10.000 TL’LİK RESTORANDA ÇALIŞMAK!” videosu 2 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T17:06:15.052Z",
-      "videoId": "brxL52GvezE",
-      "baslik": "350 TL vs 10.000 TL’LİK RESTORANDA ÇALIŞMAK!",
-      "kanal": "Orkun Işıtmak",
-      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
-      "resim": "https://i.ytimg.com/vi/brxL52GvezE/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-LtGFwnSIW1w",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Türkiye'nin tek kadın valisi şaşırttı! Kahvalttı...” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T17:06:15.052Z",
-      "videoId": "LtGFwnSIW1w",
-      "baslik": "Türkiye'nin tek kadın valisi şaşırttı! Kahvalttı...",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/LtGFwnSIW1w/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-obExCc1gfJI",
-      "tur": "esik",
-      "metin": "Cüneyt Özdemir kanalının “Çocuğunu okula götürürken 100 bin TL ceza yemek!” videosu 5 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-18T17:06:15.052Z",
-      "videoId": "obExCc1gfJI",
-      "baslik": "Çocuğunu okula götürürken 100 bin TL ceza yemek!",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/obExCc1gfJI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-M1FhYdg9qvA",
-      "tur": "esik",
-      "metin": "Ferited kanalının “ZENGİN VS FAKİR: Hapishane Kapışması (Minecraft)” videosu 2 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-18T17:06:15.052Z",
-      "videoId": "M1FhYdg9qvA",
-      "baslik": "ZENGİN VS FAKİR: Hapishane Kapışması (Minecraft)",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/M1FhYdg9qvA/mqdefault.jpg"
     }
   ]
 }
