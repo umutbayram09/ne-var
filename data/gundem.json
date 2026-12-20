@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-20T11:55:20.651Z",
+  "guncelleme": "2026-12-20T12:25:09.201Z",
   "olaylar": [
+    {
+      "id": "esik-100000-Rf82_SvSR8Q",
+      "tur": "esik",
+      "metin": "APEX TEAM kanalının “SUPER BEAR ADVENTURE OYNUYORUZ! - BİZE KATIL!” videosu 1 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-20T12:25:09.201Z",
+      "videoId": "Rf82_SvSR8Q",
+      "baslik": "SUPER BEAR ADVENTURE OYNUYORUZ! - BİZE KATIL!",
+      "kanal": "APEX TEAM",
+      "kanalId": "UCfwvG869glvsNpd1EO01axw",
+      "resim": "https://i.ytimg.com/vi/Rf82_SvSR8Q/mqdefault.jpg"
+    },
     {
       "id": "canli-COegEqrRUQg",
       "tur": "canli",
@@ -2508,28 +2519,6 @@
       "kanal": "YED SHOW",
       "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
       "resim": "https://i.ytimg.com/vi/-4fOoGOFsv8/mqdefault.jpg"
-    },
-    {
-      "id": "canli-GLqLG80ryZ0",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “F-35 Düğümü Nasıl Çözülecek? İşte Masadaki 5 Aşamalı Yol Haritası! | CANLI HABER”",
-      "tarih": "2026-12-18T12:02:38.788Z",
-      "videoId": "GLqLG80ryZ0",
-      "baslik": "F-35 Düğümü Nasıl Çözülecek? İşte Masadaki 5 Aşamalı Yol Haritası! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/GLqLG80ryZ0/mqdefault.jpg"
-    },
-    {
-      "id": "canli-zUhPfxwMPtw",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “Avrupa'dan Soğuk Duş. içeride Ekonomide Alarm Zilleri | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-12-18T12:02:38.788Z",
-      "videoId": "zUhPfxwMPtw",
-      "baslik": "Avrupa'dan Soğuk Duş. içeride Ekonomide Alarm Zilleri | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/zUhPfxwMPtw/mqdefault.jpg?v=6b2509ea"
     }
   ]
 }
