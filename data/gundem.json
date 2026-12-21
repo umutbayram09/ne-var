@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-21T08:15:36.798Z",
+  "guncelleme": "2026-12-21T09:28:01.497Z",
   "olaylar": [
+    {
+      "id": "canli-QBtqaYj2TdU",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Altın Haftaya Yükselişle Başladı! Gram Altın 6.049 TL'yi Gördü! 21 Aralık Altın Fiyatları”",
+      "tarih": "2026-12-21T09:28:01.497Z",
+      "videoId": "QBtqaYj2TdU",
+      "baslik": "#CANLI - Altın Haftaya Yükselişle Başladı! Gram Altın 6.049 TL'yi Gördü! 21 Aralık Altın Fiyatları",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/QBtqaYj2TdU/mqdefault.jpg?v=6b28f00e"
+    },
+    {
+      "id": "canli-THHOfSzExeg",
+      "tur": "canli",
+      "metin": "Cüneyt Özdemir canlı yayına başladı: “HAYAT PAHALILIĞI AK PARTİLİLERİ DE ÇARPTI! MECLİS KÜRSÜSÜNDEN İTİRAF GELDİ”",
+      "tarih": "2026-12-21T09:28:01.497Z",
+      "videoId": "THHOfSzExeg",
+      "baslik": "HAYAT PAHALILIĞI AK PARTİLİLERİ DE ÇARPTI! MECLİS KÜRSÜSÜNDEN İTİRAF GELDİ",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/THHOfSzExeg/mqdefault.jpg?v=6b28edb9"
+    },
+    {
+      "id": "esik-100000-Ek9ylDtcwww",
+      "tur": "esik",
+      "metin": "Beşiktaş JK kanalının “Her saniye dilimize dolanan o şarkı. 🇮🇹😂” videosu 13 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T09:28:01.497Z",
+      "videoId": "Ek9ylDtcwww",
+      "baslik": "Her saniye dilimize dolanan o şarkı. 🇮🇹😂",
+      "kanal": "Beşiktaş JK",
+      "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
+      "resim": "https://i.ytimg.com/vi/Ek9ylDtcwww/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-HYcNH8ZPnLA",
+      "tur": "esik",
+      "metin": "Elraenn kanalının “EKİPLE KORKU OYUNU GELDİ! | THE CABIN GAME | BÖLÜM 1” videosu 18 saatte 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-21T09:28:01.497Z",
+      "videoId": "HYcNH8ZPnLA",
+      "baslik": "EKİPLE KORKU OYUNU GELDİ! | THE CABIN GAME | BÖLÜM 1",
+      "kanal": "Elraenn",
+      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
+      "resim": "https://i.ytimg.com/vi/HYcNH8ZPnLA/mqdefault.jpg"
+    },
     {
       "id": "plan-THHOfSzExeg",
       "tur": "plan",
@@ -2266,28 +2310,6 @@
       "kanal": "Remzi Kamalak",
       "kanalId": "UCbaLwi1xl2wUNNZycbfQdIg",
       "resim": "https://i.ytimg.com/vi/AKFGUagOFwA/mqdefault.jpg"
-    },
-    {
-      "id": "canli-WbP7kCXbU8k",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “İzmir'deki Dev Işık Topunun Sırrı Ne? | CANLI HABER”",
-      "tarih": "2026-12-19T09:00:26.785Z",
-      "videoId": "WbP7kCXbU8k",
-      "baslik": "İzmir'deki Dev Işık Topunun Sırrı Ne? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/WbP7kCXbU8k/mqdefault.jpg?v=6b2645f1"
-    },
-    {
-      "id": "esik-500000-z778cYNPx8I",
-      "tur": "esik",
-      "metin": "Ferited kanalının “FUTBOLCULAR BİZİ KÖYDEN KOVDU - Minecraft” videosu 17 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T09:00:26.785Z",
-      "videoId": "z778cYNPx8I",
-      "baslik": "FUTBOLCULAR BİZİ KÖYDEN KOVDU - Minecraft",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/z778cYNPx8I/mqdefault.jpg"
     }
   ]
 }
