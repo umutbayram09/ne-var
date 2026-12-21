@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-21T14:40:16.226Z",
+  "guncelleme": "2026-12-21T15:36:59.107Z",
   "olaylar": [
+    {
+      "id": "plan-T1iNrB_745M",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazartesi 20:00 için canlı yayın planladı: “Yapay Zeka Kontrolden Çıktı! Uzman İsimden Korkutan Uyarı! Dijital Felaket Yaklaşıyor”",
+      "tarih": "2026-12-21T15:36:59.107Z",
+      "videoId": "T1iNrB_745M",
+      "baslik": "Yapay Zeka Kontrolden Çıktı! Uzman İsimden Korkutan Uyarı! Dijital Felaket Yaklaşıyor",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/T1iNrB_745M/mqdefault.jpg"
+    },
+    {
+      "id": "canli-PMZoUe2dJq0",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Esra Toptaş ile Akşam Haberleri - #HabertürkTV”",
+      "tarih": "2026-12-21T15:36:59.107Z",
+      "videoId": "PMZoUe2dJq0",
+      "baslik": "#CANLI - Esra Toptaş ile Akşam Haberleri - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/PMZoUe2dJq0/mqdefault.jpg?v=6b293d37"
+    },
+    {
+      "id": "canli-ut9sa7awGV0",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Sinem Fıstıkoğlu ile Haber Bülteni”",
+      "tarih": "2026-12-21T15:36:59.107Z",
+      "videoId": "ut9sa7awGV0",
+      "baslik": "#CANLI Sinem Fıstıkoğlu ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/ut9sa7awGV0/mqdefault.jpg?v=6b284b24"
+    },
+    {
+      "id": "esik-100000-GTTQyv-PjbA",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “Her tabak bir umut, her saniye elenmeye karşı verilen bir mücadele! ⚡#MasterChefTürkiye #MasterChef” videosu 18 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T15:36:59.107Z",
+      "videoId": "GTTQyv-PjbA",
+      "baslik": "Her tabak bir umut, her saniye elenmeye karşı verilen bir mücadele! ⚡#MasterChefTürkiye #MasterChef",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/GTTQyv-PjbA/mqdefault.jpg"
+    },
     {
       "id": "plan-2MP1gERuk1M",
       "tur": "plan",
@@ -2211,39 +2255,6 @@
       "kanal": "Orta Dünya-Legendarium Türkiye (LOTR - Orta Dünya)",
       "kanalId": "UCK2sOR7_S-g0pgvo_kyy3-g",
       "resim": "https://i.ytimg.com/vi/zZg9_m3oOsA/mqdefault.jpg"
-    },
-    {
-      "id": "plan-tNndHw4r9Yg",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Cumartesi 19:30 için canlı yayın planladı: “\"Yapay Zeka İlk Önce Bizden Kurtulacak!\" Korkutan 'Çernobil' Uyarısı 33 ÜLKEDEN ACİL ÇAĞRI!”",
-      "tarih": "2026-12-19T15:22:19.063Z",
-      "videoId": "tNndHw4r9Yg",
-      "baslik": "\"Yapay Zeka İlk Önce Bizden Kurtulacak!\" Korkutan 'Çernobil' Uyarısı 33 ÜLKEDEN ACİL ÇAĞRI!",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/tNndHw4r9Yg/mqdefault.jpg"
-    },
-    {
-      "id": "plan-R_kUFD2L2jM",
-      "tur": "plan",
-      "metin": "Bora Kontaş, Cumartesi 18:30 için canlı yayın planladı: “BORALO GÖRÜNMEZLİK HASTALIĞINA YAKALANDI... (elveda)”",
-      "tarih": "2026-12-19T15:22:19.063Z",
-      "videoId": "R_kUFD2L2jM",
-      "baslik": "BORALO GÖRÜNMEZLİK HASTALIĞINA YAKALANDI... (elveda)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/R_kUFD2L2jM/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-oMboamwwoY0",
-      "tur": "esik",
-      "metin": "ScarNox - Topic kanalının “Dayı Sizi Bekliyor” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T14:56:36.451Z",
-      "videoId": "oMboamwwoY0",
-      "baslik": "Dayı Sizi Bekliyor",
-      "kanal": "ScarNox - Topic",
-      "kanalId": "UCDRRSfMafziqkQptMejhsQw",
-      "resim": "https://i.ytimg.com/vi/oMboamwwoY0/mqdefault.jpg"
     }
   ]
 }
