@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-21T06:54:37.824Z",
+  "guncelleme": "2026-12-21T08:15:36.798Z",
   "olaylar": [
+    {
+      "id": "plan-THHOfSzExeg",
+      "tur": "plan",
+      "metin": "Cüneyt Özdemir, Pazartesi 12:00 için canlı yayın planladı: “HAYAT PAHALILIĞI AK PARTİLİLERİ DE ÇARPTI! MECLİS KÜRSÜSÜNDEN İTİRAF GELDİ”",
+      "tarih": "2026-12-21T08:15:36.798Z",
+      "videoId": "THHOfSzExeg",
+      "baslik": "HAYAT PAHALILIĞI AK PARTİLİLERİ DE ÇARPTI! MECLİS KÜRSÜSÜNDEN İTİRAF GELDİ",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/THHOfSzExeg/mqdefault.jpg?v=6b28dd39"
+    },
+    {
+      "id": "plan-THglDwhVRE0",
+      "tur": "plan",
+      "metin": "SÖZCÜ Televizyonu, Pazartesi 12:00 için canlı yayın planladı: “ASGARİ ÜCRET VE EMEKLİDE KRİTİK HAFTA! Milyonların Beklediği Zamda Son Viraj! Ara Zam Gelecek mi?”",
+      "tarih": "2026-12-21T08:15:36.798Z",
+      "videoId": "THglDwhVRE0",
+      "baslik": "ASGARİ ÜCRET VE EMEKLİDE KRİTİK HAFTA! Milyonların Beklediği Zamda Son Viraj! Ara Zam Gelecek mi?",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/THglDwhVRE0/mqdefault.jpg"
+    },
+    {
+      "id": "canli-tWo9bExICkA",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari Ücrette Gözler 3. Toplantıya Çevrildi! Rakamlar Netleşiyor mu? 2027 Zam Senaryoları”",
+      "tarih": "2026-12-21T08:15:36.798Z",
+      "videoId": "tWo9bExICkA",
+      "baslik": "#CANLI - Asgari Ücrette Gözler 3. Toplantıya Çevrildi! Rakamlar Netleşiyor mu? 2027 Zam Senaryoları",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/tWo9bExICkA/mqdefault.jpg?v=6b28d917"
+    },
+    {
+      "id": "canli-etJMfwZH-Rc",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Can Coşkun ile Gündem Masası”",
+      "tarih": "2026-12-21T08:15:36.798Z",
+      "videoId": "etJMfwZH-Rc",
+      "baslik": "#CANLI Can Coşkun ile Gündem Masası",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/etJMfwZH-Rc/mqdefault.jpg?v=6b284abf"
+    },
+    {
+      "id": "esik-100000-AZ9H1fRO8WQ",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “Elenen isim açıklandı, mutfakta gözyaşları sel oldu…💔 #MasterChefTürkiye #MasterChef #ACUNMEDYA #TV8” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T08:15:36.798Z",
+      "videoId": "AZ9H1fRO8WQ",
+      "baslik": "Elenen isim açıklandı, mutfakta gözyaşları sel oldu…💔 #MasterChefTürkiye #MasterChef #ACUNMEDYA #TV8",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/AZ9H1fRO8WQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-1000000-gWE954ZhYps",
+      "tur": "esik",
+      "metin": "Atik Ailesi kanalının “HER ŞEYİN BUZ TUTTUĞU YILBAŞI KAMPI” videosu 3 günde 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-21T08:15:36.798Z",
+      "videoId": "gWE954ZhYps",
+      "baslik": "HER ŞEYİN BUZ TUTTUĞU YILBAŞI KAMPI",
+      "kanal": "Atik Ailesi",
+      "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
+      "resim": "https://i.ytimg.com/vi/gWE954ZhYps/mqdefault.jpg"
+    },
     {
       "id": "canli-02D5wFkXM1U",
       "tur": "canli",
@@ -2222,105 +2288,6 @@
       "kanal": "Ferited",
       "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
       "resim": "https://i.ytimg.com/vi/z778cYNPx8I/mqdefault.jpg"
-    },
-    {
-      "id": "trend-z778cYNPx8I",
-      "tur": "trend",
-      "metin": "Ferited kanalının “FUTBOLCULAR BİZİ KÖYDEN KOVDU - Minecraft” videosu trendlere 3. sıradan girdi.",
-      "tarih": "2026-12-19T08:05:30.414Z",
-      "videoId": "z778cYNPx8I",
-      "baslik": "FUTBOLCULAR BİZİ KÖYDEN KOVDU - Minecraft",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/z778cYNPx8I/mqdefault.jpg"
-    },
-    {
-      "id": "canli-6_0ZQtJABnE",
-      "tur": "canli",
-      "metin": "Cüneyt Özdemir canlı yayına başladı: “İstanbul’un Hafızası Nerede Saklı? Sanatçıların Gözünden İstanbul!”",
-      "tarih": "2026-12-19T08:05:30.414Z",
-      "videoId": "6_0ZQtJABnE",
-      "baslik": "İstanbul’un Hafızası Nerede Saklı? Sanatçıların Gözünden İstanbul!",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/6_0ZQtJABnE/mqdefault.jpg"
-    },
-    {
-      "id": "canli-mc5cGOPZvP0",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de kritik bütçe mesaisi devam ediyor #CANLI”",
-      "tarih": "2026-12-19T08:05:30.414Z",
-      "videoId": "mc5cGOPZvP0",
-      "baslik": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/mc5cGOPZvP0/mqdefault.jpg?v=6b2638bd"
-    },
-    {
-      "id": "plan-WRxFUW_90ss",
-      "tur": "plan",
-      "metin": "tonguç AKADEMİ, Cumartesi 15:30 için canlı yayın planladı: “Öğretmenlerin En Sevdiği 10 ÖĞRENCİ TİPİ ❤️‍🔥”",
-      "tarih": "2026-12-19T08:05:30.414Z",
-      "videoId": "WRxFUW_90ss",
-      "baslik": "Öğretmenlerin En Sevdiği 10 ÖĞRENCİ TİPİ ❤️‍🔥",
-      "kanal": "tonguç AKADEMİ",
-      "kanalId": "UCm3vDH7Uvz_qwql5Qih4yGw",
-      "resim": "https://i.ytimg.com/vi/WRxFUW_90ss/mqdefault.jpg"
-    },
-    {
-      "id": "canli-uR-A1h4JHBc",
-      "tur": "canli",
-      "metin": "Beşiktaş JK canlı yayına başladı: “2026 Yılı 3. Olağan Divan Kurulu Toplantısı | Canlı Yayın”",
-      "tarih": "2026-12-19T08:05:30.414Z",
-      "videoId": "uR-A1h4JHBc",
-      "baslik": "2026 Yılı 3. Olağan Divan Kurulu Toplantısı | Canlı Yayın",
-      "kanal": "Beşiktaş JK",
-      "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
-      "resim": "https://i.ytimg.com/vi/uR-A1h4JHBc/mqdefault.jpg?v=6b2518a6"
-    },
-    {
-      "id": "trend-KUWMAJ0dz7Q",
-      "tur": "trend",
-      "metin": "TÜRKPRO kanalının “POLİSLERİN SAKLADIĞI GIZLI ARABAYI BULDUM - GTA 6” videosu trendlere 17. sıradan girdi.",
-      "tarih": "2026-12-19T07:21:29.536Z",
-      "videoId": "KUWMAJ0dz7Q",
-      "baslik": "POLİSLERİN SAKLADIĞI GIZLI ARABAYI BULDUM - GTA 6",
-      "kanal": "TÜRKPRO",
-      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
-      "resim": "https://i.ytimg.com/vi/KUWMAJ0dz7Q/mqdefault.jpg"
-    },
-    {
-      "id": "canli-H4o4Vu8ICtc",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “Justin Timberlake Neden Hâlâ Özür Dilemiyor? Kadınların Üzerine Kurulan Kariyer | Cansu Şimşek”",
-      "tarih": "2026-12-19T07:21:29.536Z",
-      "videoId": "H4o4Vu8ICtc",
-      "baslik": "Justin Timberlake Neden Hâlâ Özür Dilemiyor? Kadınların Üzerine Kurulan Kariyer | Cansu Şimşek",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/H4o4Vu8ICtc/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-ccwqLAq_qq0",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 19.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T07:21:29.536Z",
-      "videoId": "ccwqLAq_qq0",
-      "baslik": "MasterChef Türkiye 19.12.2026 Tanıtımı | MasterChef Türkiye @masterchefturkiye",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/ccwqLAq_qq0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-gtKzTbXtVIk",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “Hayrettin ile Kaos Show - 3.Sezon 5.Bölüm | Kaos Show Ailesi” videosu 11 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-19T07:21:29.536Z",
-      "videoId": "gtKzTbXtVIk",
-      "baslik": "Hayrettin ile Kaos Show - 3.Sezon 5.Bölüm | Kaos Show Ailesi",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/gtKzTbXtVIk/mqdefault.jpg"
     }
   ]
 }
