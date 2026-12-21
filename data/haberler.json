@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-21T10:53:37.377Z",
+  "guncelleme": "2026-12-21T11:47:17.240Z",
   "haberler": [
+    {
+      "baslik": "Avustralya'da iki YouTuber, İngiltere'ye ait uçak gemisine gizlice takip cihazı yerleştirdi",
+      "link": "https://www.aa.com.tr/tr/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/4165906",
+      "kaynak": "Anadolu Ajansı",
+      "konu": "Gündem",
+      "tarih": "2026-12-21T11:36:21.000Z",
+      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_c5ea9364347417d72eb5c7f0e94fcb1d.jpg",
+      "ozet": "Avustralya'da iki YouTuber, yayımladıkları videoda İngiltere'ye ait uçak gemisine \"hiçbir kontrole takılmadan\" girdiklerini, tuvalete takip cihazı yerleştirdiklerini ve geminin koordinatlarını satmak üzere Çin'e gittikle",
+      "eslesen": "youtuber"
+    },
+    {
+      "baslik": "Avustralya'da iki YouTuber, İngiltere'ye ait uçak gemisine gizlice takip cihazı yerleştirdi",
+      "link": "https://www.trthaber.com/haber/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi-967337.html",
+      "kaynak": "TRT Haber",
+      "konu": "Gündem",
+      "tarih": "2026-12-21T11:22:00.000Z",
+      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1646000/ingiliz-ucak-gemisi-the-queen-elizabeth-aa-1647378.jpg",
+      "ozet": "Avustralya'da iki YouTuber, yayımladıkları videoda İngiltere'ye ait uçak gemisine \"hiçbir kontrole takılmadan\" girdiklerini, tuvalete takip cihazı yerleştirdiklerini ve geminin koordinatlarını satmak üzere Çin'e gittikle",
+      "eslesen": "youtuber"
+    },
     {
       "baslik": "Biran Damla Yılmaz: Sette mobbing'e uğradım",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/biran-damla-yilmaz-sette-mobbinge-ugradim-43420453",
@@ -29,7 +49,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "TRT Haber",
@@ -37,7 +57,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Sabah",
@@ -60,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 71,
       "adet": 0
     },
     {
@@ -68,7 +88,7 @@
       "konu": "Gündem",
       "url": "https://www.haberturk.com/rss",
       "durum": "OK",
-      "okunan": 99,
+      "okunan": 100,
       "adet": 0
     },
     {
@@ -124,7 +144,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 30,
+      "okunan": 31,
       "adet": 0
     },
     {
