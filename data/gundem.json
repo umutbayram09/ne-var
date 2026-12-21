@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-21T03:43:29.245Z",
+  "guncelleme": "2026-12-21T04:48:59.214Z",
   "olaylar": [
+    {
+      "id": "esik-100000-WCy_oUpZS1Y",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Nesrin Cavadzade: Seda Bacım Ben De Sizi Çok Beğeniyorum I Enis Arıkan İle Boş Ders” videosu 11 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T04:48:59.214Z",
+      "videoId": "WCy_oUpZS1Y",
+      "baslik": "Nesrin Cavadzade: Seda Bacım Ben De Sizi Çok Beğeniyorum I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/WCy_oUpZS1Y/mqdefault.jpg"
+    },
     {
       "id": "esik-500000-vpHAeYmJoF8",
       "tur": "esik",
@@ -2310,17 +2321,6 @@
       "kanal": "Motive",
       "kanalId": "UCfN8WELz_YB7-_n4wkh0OVw",
       "resim": "https://i.ytimg.com/vi/meEAxdBb1fk/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-MsLs3GBdkhg",
-      "tur": "esik",
-      "metin": "beIN SPORTS Türkiye kanalının “Bursaspor - Ümraniyespor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T04:05:27.400Z",
-      "videoId": "MsLs3GBdkhg",
-      "baslik": "Bursaspor - Ümraniyespor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "kanal": "beIN SPORTS Türkiye",
-      "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "resim": "https://i.ytimg.com/vi/MsLs3GBdkhg/mqdefault.jpg"
     }
   ]
 }
