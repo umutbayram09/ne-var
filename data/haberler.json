@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-21T12:57:29.810Z",
+  "guncelleme": "2026-12-21T14:00:47.260Z",
   "haberler": [
+    {
+      "baslik": "Şişli'de o görüntüler tepki çekti, 3 zabıta açığa alındı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/sisli-de-o-goruntuler-tepki-cekti-3-zabita-aciga-alindi-2566914",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-21T13:43:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/988b28a5-581d-4c8b-8e61-9239bd169789.jpg",
+      "ozet": "Şişli Belediyesi, sosyal medya içerik üreticisi Furkan Ünal’la yaşanan olay nedeniyle 3 zabıta personelinin açığa alındığını bildirdi.",
+      "eslesen": "içerik üreticisi"
+    },
     {
       "baslik": "İki YouTuber'ın videosu gündem oldu: İngiliz savaş gemisini takip ettiler",
       "link": "https://www.cumhuriyet.com.tr/dunya/iki-youtuber-in-videosu-gundem-oldu-ingiliz-savas-gemisini-takip-ettiler-2566862",
@@ -115,7 +125,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "BBC Türkçe",
@@ -154,7 +164,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 31,
+      "okunan": 29,
       "adet": 0
     },
     {
