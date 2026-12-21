@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-21T10:23:21.224Z",
+  "guncelleme": "2026-12-21T11:14:40.927Z",
   "olaylar": [
+    {
+      "id": "plan-ejmirexYFy4",
+      "tur": "plan",
+      "metin": "Nevşin Mengü, Pazartesi 15:00 için canlı yayın planladı: “Bülent Ersoy Şaşırdı. Kemal Kılıçdaroğlu Şaşırttı | Bugün Ne Oldu? Nevşin Mengü”",
+      "tarih": "2026-12-21T11:14:40.927Z",
+      "videoId": "ejmirexYFy4",
+      "baslik": "Bülent Ersoy Şaşırdı. Kemal Kılıçdaroğlu Şaşırttı | Bugün Ne Oldu? Nevşin Mengü",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/ejmirexYFy4/mqdefault.jpg?v=6b29074a"
+    },
+    {
+      "id": "canli-VslygX4AM7g",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI”",
+      "tarih": "2026-12-21T11:14:40.927Z",
+      "videoId": "VslygX4AM7g",
+      "baslik": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg?v=6b28e1fe"
+    },
+    {
+      "id": "esik-100000-G0B62KHdS9I",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “Gecenin ilk şanslı ismi belli oldu! 🎉👨‍🍳#MasterChefTürkiye #MasterChef #ACUNMEDYA #TV8” videosu 14 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T11:14:40.927Z",
+      "videoId": "G0B62KHdS9I",
+      "baslik": "Gecenin ilk şanslı ismi belli oldu! 🎉👨‍🍳#MasterChefTürkiye #MasterChef #ACUNMEDYA #TV8",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/G0B62KHdS9I/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-NasvKJVof9s",
+      "tur": "esik",
+      "metin": "Anlatan Adamlar kanalının “F1'İN TÜM HESAPLAR YANLIŞ ÇIKTI” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T11:14:40.927Z",
+      "videoId": "NasvKJVof9s",
+      "baslik": "F1'İN TÜM HESAPLAR YANLIŞ ÇIKTI",
+      "kanal": "Anlatan Adamlar",
+      "kanalId": "UCJ1XD2rEfmifXyOQflpZZgw",
+      "resim": "https://i.ytimg.com/vi/NasvKJVof9s/mqdefault.jpg"
+    },
     {
       "id": "plan-VslygX4AM7g",
       "tur": "plan",
@@ -2189,17 +2233,6 @@
       "kanal": "SÖZCÜ Televizyonu",
       "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
       "resim": "https://i.ytimg.com/vi/0KkpoH_CMoo/mqdefault.jpg?v=6b2667c6"
-    },
-    {
-      "id": "esik-100000-gVXsXwfJev8",
-      "tur": "esik",
-      "metin": "Hayrettin kanalının “📣 Yeni bölüm yayında ‼️ 🎉 #hayrettin #komedi #kaosshow” videosu 13 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T10:56:38.430Z",
-      "videoId": "gVXsXwfJev8",
-      "baslik": "📣 Yeni bölüm yayında ‼️ 🎉 #hayrettin #komedi #kaosshow",
-      "kanal": "Hayrettin",
-      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
-      "resim": "https://i.ytimg.com/vi/gVXsXwfJev8/mqdefault.jpg"
     }
   ]
 }
