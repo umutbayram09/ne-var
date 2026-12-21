@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-21T09:58:25.471Z",
+  "guncelleme": "2026-12-21T10:53:37.377Z",
   "haberler": [
     {
       "baslik": "Biran Damla Yılmaz: Sette mobbing'e uğradım",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/biran-damla-yilmaz-sette-mobbinge-ugradim-43420453",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
       "tarih": "2026-12-20T05:54:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b276de1052c311acfb5f51b.jpg",
       "ozet": "Biran Damla Yılmaz, Danla Bilic’in YouTube programı “DanlaCast”e konuk oldu. Meslek hayatında bir daha aynı projede yer almak istemediği oyuncular olduğunu açıklayan Yılmaz, bunun nedeninin saygısızlık olduğunu söyledi:",
@@ -14,8 +14,8 @@
     {
       "baslik": "Sıla: Zor günler geçirdim",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/sila-zor-gunler-gecirdim-43420449",
-      "kaynak": "Hürriyet",
-      "konu": "Gündem",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
       "tarih": "2026-12-20T05:48:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b276bf5052c311acfb5f50b.jpg",
       "ozet": "Sıla, Ahmet Kamil Taşkın’ın YouTube’da yayınlanan programına konuk oldu.",
@@ -60,8 +60,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 68,
-      "adet": 2
+      "okunan": 70,
+      "adet": 0
     },
     {
       "kaynak": "Habertürk",
@@ -124,7 +124,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 34,
+      "okunan": 30,
       "adet": 0
     },
     {
