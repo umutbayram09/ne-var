@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T14:00:47.260Z",
+  "guncelleme": "2026-12-21T14:54:29.987Z",
   "haberler": [
     {
       "baslik": "Şişli'de o görüntüler tepki çekti, 3 zabıta açığa alındı",
@@ -19,16 +19,6 @@
       "tarih": "2026-12-21T11:46:00.000Z",
       "resim": "https://media.cumhuriyet.com.tr/Archive/5b341601-f569-4669-be7b-284d8918b935.jpg",
       "ozet": "Avustralya'da iki YouTuber, İngiltere'ye ait HMS Prince of Wales uçak gemisine gizlice takip cihazı yerleştirerek geminin konum bilgilerini satmak amacıyla Çin'e gittiklerini açıkladı. Video sosyal medyada kısa sürede gü",
-      "eslesen": "youtuber"
-    },
-    {
-      "baslik": "Avustralya'da iki YouTuber, İngiltere'ye ait uçak gemisine gizlice takip cihazı yerleştirdi",
-      "link": "https://www.aa.com.tr/tr/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/4165906",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-21T11:36:21.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_c5ea9364347417d72eb5c7f0e94fcb1d.jpg",
-      "ozet": "Avustralya'da iki YouTuber, yayımladıkları videoda İngiltere'ye ait uçak gemisine \"hiçbir kontrole takılmadan\" girdiklerini, tuvalete takip cihazı yerleştirdiklerini ve geminin koordinatlarını satmak üzere Çin'e gittikle",
       "eslesen": "youtuber"
     },
     {
@@ -67,9 +57,9 @@
       "kaynak": "Anadolu Ajansı",
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
-      "durum": "OK",
-      "okunan": 30,
-      "adet": 1
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "The operation was aborted due to timeout"
     },
     {
       "kaynak": "TRT Haber",
@@ -100,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 73,
       "adet": 0
     },
     {
@@ -155,16 +145,16 @@
       "kaynak": "Anadolu Ajansı Spor",
       "konu": "Spor",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
-      "durum": "OK",
-      "okunan": 30,
-      "adet": 0
+      "durum": "HATA",
+      "adet": 0,
+      "hata": "The operation was aborted due to timeout"
     },
     {
       "kaynak": "Webtekno",
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 29,
+      "okunan": 26,
       "adet": 0
     },
     {
