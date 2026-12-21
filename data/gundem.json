@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-21T23:00:31.751Z",
+  "guncelleme": "2026-12-21T23:29:36.196Z",
   "olaylar": [
+    {
+      "id": "esik-100000-OtOp7A5eBwI",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “İlk Buluşmada Yanına Kimi Alırsın? | Seda Sayan İle Bacıların Bacısı” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T23:29:36.196Z",
+      "videoId": "OtOp7A5eBwI",
+      "baslik": "İlk Buluşmada Yanına Kimi Alırsın? | Seda Sayan İle Bacıların Bacısı",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/OtOp7A5eBwI/mqdefault.jpg"
+    },
     {
       "id": "plan-cjD7unQ1ueg",
       "tur": "plan",
@@ -2189,28 +2200,6 @@
       "kanal": "Fenerbahçe SK",
       "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
       "resim": "https://i.ytimg.com/vi/ZnRWth8z0Do/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-hz_Rnz_4FS8",
-      "tur": "esik",
-      "metin": "Enes Batur kanalının “Gece 3'te Tüm Petrolleri Test Ettim” videosu 7 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T23:16:25.727Z",
-      "videoId": "hz_Rnz_4FS8",
-      "baslik": "Gece 3'te Tüm Petrolleri Test Ettim",
-      "kanal": "Enes Batur",
-      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
-      "resim": "https://i.ytimg.com/vi/hz_Rnz_4FS8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-qJVf_Glk8y8",
-      "tur": "esik",
-      "metin": "SeeOk kanalının “DÜNYA 1.'si YAPAY ZEKAYLA KAPIŞTIM!” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T23:16:25.727Z",
-      "videoId": "qJVf_Glk8y8",
-      "baslik": "DÜNYA 1.'si YAPAY ZEKAYLA KAPIŞTIM!",
-      "kanal": "SeeOk",
-      "kanalId": "UCB0mJ4uPQzKbnHC2FSoq3DA",
-      "resim": "https://i.ytimg.com/vi/qJVf_Glk8y8/mqdefault.jpg"
     }
   ]
 }
