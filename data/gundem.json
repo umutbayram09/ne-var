@@ -1,6 +1,105 @@
 {
-  "guncelleme": "2026-12-21T13:32:29.215Z",
+  "guncelleme": "2026-12-21T14:40:16.226Z",
   "olaylar": [
+    {
+      "id": "plan-2MP1gERuk1M",
+      "tur": "plan",
+      "metin": "Habertürk TV, Pazartesi 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "2MP1gERuk1M",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/2MP1gERuk1M/mqdefault.jpg?v=6b2930ef"
+    },
+    {
+      "id": "canli-AJOAS67Hdqc",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı”",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "AJOAS67Hdqc",
+      "baslik": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/AJOAS67Hdqc/mqdefault.jpg"
+    },
+    {
+      "id": "canli--pFAnzba798",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "-pFAnzba798",
+      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/-pFAnzba798/mqdefault.jpg?v=6b2930a8"
+    },
+    {
+      "id": "canli-G7JqLAVdAe8",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Burak Tatari ile Dünyanın Sesi”",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "G7JqLAVdAe8",
+      "baslik": "#CANLI Burak Tatari ile Dünyanın Sesi",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/G7JqLAVdAe8/mqdefault.jpg?v=6b284af4"
+    },
+    {
+      "id": "esik-1000000-kGk_4sVvpng",
+      "tur": "esik",
+      "metin": "Ferited kanalının “KOPYACI FERİTED” videosu 2 günde 1 milyon izlenmeyi geçti.",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "kGk_4sVvpng",
+      "baslik": "KOPYACI FERİTED",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/kGk_4sVvpng/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-vYEE6XBWCrE",
+      "tur": "esik",
+      "metin": "Galatasaray kanalının “🔴 Galatasaray U19 - C. Alanyaspor U19 (U19 PAF Ligi 16. Hafta)” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "vYEE6XBWCrE",
+      "baslik": "🔴 Galatasaray U19 - C. Alanyaspor U19 (U19 PAF Ligi 16. Hafta)",
+      "kanal": "Galatasaray",
+      "kanalId": "UCQpeujIamj2ZOKXZnrxTRhA",
+      "resim": "https://i.ytimg.com/vi/vYEE6XBWCrE/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-v3JFpwFl2qI",
+      "tur": "esik",
+      "metin": "TÜRKPRO kanalının “FRANKLIN GTA 6 EVİNİ BULDU İÇİNE GİRDİ! - GTA 5 MODS” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "v3JFpwFl2qI",
+      "baslik": "FRANKLIN GTA 6 EVİNİ BULDU İÇİNE GİRDİ! - GTA 5 MODS",
+      "kanal": "TÜRKPRO",
+      "kanalId": "UCz8lelVfalizvMb2bHQjDvg",
+      "resim": "https://i.ytimg.com/vi/v3JFpwFl2qI/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000--ebYwNJ0mnc",
+      "tur": "esik",
+      "metin": "Ebru Gündeş - Topic kanalının “Gençliğimde Gel” videosu 18 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "-ebYwNJ0mnc",
+      "baslik": "Gençliğimde Gel",
+      "kanal": "Ebru Gündeş - Topic",
+      "kanalId": "UCu-ns_GIkp_42RIQ8ylxYNw",
+      "resim": "https://i.ytimg.com/vi/-ebYwNJ0mnc/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-0hn8QsDIZS4",
+      "tur": "esik",
+      "metin": "MINEGREEN kanalının “GİZLİ SÜPER AYI YUMURTASINI ÇALDIM! - Minecraft” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-21T14:40:16.226Z",
+      "videoId": "0hn8QsDIZS4",
+      "baslik": "GİZLİ SÜPER AYI YUMURTASINI ÇALDIM! - Minecraft",
+      "kanal": "MINEGREEN",
+      "kanalId": "UCHz00jWJCKoUhetxfeq60mw",
+      "resim": "https://i.ytimg.com/vi/0hn8QsDIZS4/mqdefault.jpg"
+    },
     {
       "id": "canli-JzxlEXsMeXw",
       "tur": "canli",
@@ -2145,94 +2244,6 @@
       "kanal": "ScarNox - Topic",
       "kanalId": "UCDRRSfMafziqkQptMejhsQw",
       "resim": "https://i.ytimg.com/vi/oMboamwwoY0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-vAGi-MoKr_w",
-      "tur": "esik",
-      "metin": "Cüneyt Özdemir kanalının “Made in Europe tartışmasında Türkiye ne yapacak?” videosu 22 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T14:22:45.257Z",
-      "videoId": "vAGi-MoKr_w",
-      "baslik": "Made in Europe tartışmasında Türkiye ne yapacak?",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/vAGi-MoKr_w/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-5TOBZaizsW8",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “7 Kez Evlenmeyeceğime Söz Veriyorum 😂 | Enis Arıkan İle Boş Ders” videosu 3 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-19T14:22:45.257Z",
-      "videoId": "5TOBZaizsW8",
-      "baslik": "7 Kez Evlenmeyeceğime Söz Veriyorum 😂 | Enis Arıkan İle Boş Ders",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/5TOBZaizsW8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-K19xVRI1Dr0",
-      "tur": "esik",
-      "metin": "YED SHOW kanalının “SÜPER AYI KOVANA GİTTİĞİNE PİŞMAN OLDU! 😱🔥” videosu 23 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T14:22:45.257Z",
-      "videoId": "K19xVRI1Dr0",
-      "baslik": "SÜPER AYI KOVANA GİTTİĞİNE PİŞMAN OLDU! 😱🔥",
-      "kanal": "YED SHOW",
-      "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
-      "resim": "https://i.ytimg.com/vi/K19xVRI1Dr0/mqdefault.jpg"
-    },
-    {
-      "id": "plan-qrNagf4oRcg",
-      "tur": "plan",
-      "metin": "Habertürk TV, Cumartesi 20:30 için canlı yayın planladı: “#CANLI - Semiha Şahin ile Habertürk Gündem - #HabertürkTV”",
-      "tarih": "2026-12-19T13:57:53.091Z",
-      "videoId": "qrNagf4oRcg",
-      "baslik": "#CANLI - Semiha Şahin ile Habertürk Gündem - #HabertürkTV",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/qrNagf4oRcg/mqdefault.jpg?v=6b268cf5"
-    },
-    {
-      "id": "plan-NwLVR0b_pk4",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Cumartesi 17:00 için canlı yayın planladı: “Rojin Kabaiş Dosyasında Tüyler Ürperten Gerçekler! Ölümünde Gizlenenler! Ailenin Avukatı Anlattı”",
-      "tarih": "2026-12-19T13:57:53.091Z",
-      "videoId": "NwLVR0b_pk4",
-      "baslik": "Rojin Kabaiş Dosyasında Tüyler Ürperten Gerçekler! Ölümünde Gizlenenler! Ailenin Avukatı Anlattı",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/NwLVR0b_pk4/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-YwQdjxC_FWI",
-      "tur": "esik",
-      "metin": "DW Türkçe kanalının “Putin bile peşinde! Peker’in 'Telman abi' dediği Rus oligark kimdir?” videosu 4 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T13:57:53.091Z",
-      "videoId": "YwQdjxC_FWI",
-      "baslik": "Putin bile peşinde! Peker’in 'Telman abi' dediği Rus oligark kimdir?",
-      "kanal": "DW Türkçe",
-      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
-      "resim": "https://i.ytimg.com/vi/YwQdjxC_FWI/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-s8dfagBTmGg",
-      "tur": "esik",
-      "metin": "Refika'nın Mutfağı kanalının “Yeni Yılda En Sevileceğini Düşündüğüm 10 Meze Tarifi 🤩 Ben Mezeci Olsaydım #2 Yılbaşı Meze Tarifleri” videosu 1 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T13:57:53.091Z",
-      "videoId": "s8dfagBTmGg",
-      "baslik": "Yeni Yılda En Sevileceğini Düşündüğüm 10 Meze Tarifi 🤩 Ben Mezeci Olsaydım #2 Yılbaşı Meze Tarifleri",
-      "kanal": "Refika'nın Mutfağı",
-      "kanalId": "UCO3MaQR-Vh6cgBZRlD44jWg",
-      "resim": "https://i.ytimg.com/vi/s8dfagBTmGg/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-8cSvPDKEgiI",
-      "tur": "esik",
-      "metin": "Eva Records kanalının “Çağla & Era7capone - Elimde Duran Fotoğrafın (Prod. by Büken)” videosu 23 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T13:57:53.091Z",
-      "videoId": "8cSvPDKEgiI",
-      "baslik": "Çağla & Era7capone - Elimde Duran Fotoğrafın (Prod. by Büken)",
-      "kanal": "Eva Records",
-      "kanalId": "UCcSC5SQ7WeTZbSLEdPcgPAg",
-      "resim": "https://i.ytimg.com/vi/8cSvPDKEgiI/mqdefault.jpg"
     }
   ]
 }
