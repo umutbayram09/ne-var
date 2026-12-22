@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-21T23:29:36.196Z",
+  "guncelleme": "2026-12-22T00:00:56.367Z",
   "olaylar": [
+    {
+      "id": "canli-MX6RobMQ50g",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “İmamoğlu/Özel - Kılıçdaroğlu Hattı Fena Gerildi | Nedir Ne Değildir? - 21 Aralık 2026”",
+      "tarih": "2026-12-22T00:00:56.367Z",
+      "videoId": "MX6RobMQ50g",
+      "baslik": "İmamoğlu/Özel - Kılıçdaroğlu Hattı Fena Gerildi | Nedir Ne Değildir? - 21 Aralık 2026",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/MX6RobMQ50g/mqdefault.jpg"
+    },
     {
       "id": "esik-100000-OtOp7A5eBwI",
       "tur": "esik",
@@ -2178,28 +2189,6 @@
       "kanal": "Nevşin Mengü",
       "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
       "resim": "https://i.ytimg.com/vi/4v39nTi221E/mqdefault.jpg"
-    },
-    {
-      "id": "canli-j-F8DEUJF9Q",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “Van'da 5,7 Büyüklüğünde Deprem! Uzmanlar O Bölge İçin Ne Diyor? Şener Üşümezsoy Habertürk'te Anlattı”",
-      "tarih": "2026-12-19T23:50:19.258Z",
-      "videoId": "j-F8DEUJF9Q",
-      "baslik": "Van'da 5,7 Büyüklüğünde Deprem! Uzmanlar O Bölge İçin Ne Diyor? Şener Üşümezsoy Habertürk'te Anlattı",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/j-F8DEUJF9Q/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-ZnRWth8z0Do",
-      "tur": "esik",
-      "metin": "Fenerbahçe SK kanalının “🏀 Fenerbahçe Tarfin 98-85 Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-19T23:50:19.258Z",
-      "videoId": "ZnRWth8z0Do",
-      "baslik": "🏀 Fenerbahçe Tarfin 98-85 Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta",
-      "kanal": "Fenerbahçe SK",
-      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
-      "resim": "https://i.ytimg.com/vi/ZnRWth8z0Do/mqdefault.jpg"
     }
   ]
 }
