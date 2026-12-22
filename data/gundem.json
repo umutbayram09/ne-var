@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-22T04:39:48.018Z",
+  "guncelleme": "2026-12-22T05:38:08.400Z",
   "olaylar": [
+    {
+      "id": "trend-jND13H3puKg",
+      "tur": "trend",
+      "metin": "İsmail Özbey - Topic kanalının “Neredeysen Gel Bir Tanem” videosu trendlere 9. sıradan girdi.",
+      "tarih": "2026-12-22T05:38:08.400Z",
+      "videoId": "jND13H3puKg",
+      "baslik": "Neredeysen Gel Bir Tanem",
+      "kanal": "İsmail Özbey - Topic",
+      "kanalId": "UCd6xTOvEX7FX6YSNvvSwMtA",
+      "resim": "https://i.ytimg.com/vi/jND13H3puKg/mqdefault.jpg"
+    },
+    {
+      "id": "canli-k7CwLKj_JA8",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨Zaman İle Yarış: Konya'daki Bina Enkazında 3 Kişi Aranıyor | CANLI HABER”",
+      "tarih": "2026-12-22T05:38:08.400Z",
+      "videoId": "k7CwLKj_JA8",
+      "baslik": "SON DAKİKA🚨Zaman İle Yarış: Konya'daki Bina Enkazında 3 Kişi Aranıyor | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/k7CwLKj_JA8/mqdefault.jpg?v=6b2a06a0"
+    },
+    {
+      "id": "canli-cOU1IGXIKIc",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨Konya'da 24 Yıllık Bina Çöktü: 1 Kişi Öldü, 3 Kişi Aranıyor | CANLI HABER”",
+      "tarih": "2026-12-22T05:38:08.400Z",
+      "videoId": "cOU1IGXIKIc",
+      "baslik": "SON DAKİKA🚨Konya'da 24 Yıllık Bina Çöktü: 1 Kişi Öldü, 3 Kişi Aranıyor | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/cOU1IGXIKIc/mqdefault.jpg?v=6b2a05a1"
+    },
+    {
+      "id": "canli-x1HSQL_mVa8",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Uyanma Vakti”",
+      "tarih": "2026-12-22T05:38:08.400Z",
+      "videoId": "x1HSQL_mVa8",
+      "baslik": "#CANLI Merve Ekinci ile Uyanma Vakti",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/x1HSQL_mVa8/mqdefault.jpg?v=6b298f88"
+    },
     {
       "id": "canli-cjD7unQ1ueg",
       "tur": "canli",
@@ -2189,17 +2233,6 @@
       "kanal": "SÖZCÜ Televizyonu",
       "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
       "resim": "https://i.ytimg.com/vi/n4IHM_hrd_o/mqdefault.jpg?v=6b26de16"
-    },
-    {
-      "id": "esik-1000000-hz_Rnz_4FS8",
-      "tur": "esik",
-      "metin": "Enes Batur kanalının “Gece 3'te Tüm Petrolleri Test Ettim” videosu 13 saatte 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-20T05:01:44.041Z",
-      "videoId": "hz_Rnz_4FS8",
-      "baslik": "Gece 3'te Tüm Petrolleri Test Ettim",
-      "kanal": "Enes Batur",
-      "kanalId": "UCG0HA4uyuuzPzeq_US_ywVg",
-      "resim": "https://i.ytimg.com/vi/hz_Rnz_4FS8/mqdefault.jpg"
     }
   ]
 }
