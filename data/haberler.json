@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-22T20:44:11.718Z",
+  "guncelleme": "2026-12-22T21:37:32.630Z",
   "haberler": [
+    {
+      "baslik": "Ünlü Twitch Yayıncısı Çıkmamış Oyunu Yapay Zeka ile Kopyaladı",
+      "link": "https://www.merlininkazani.com/unlu-twitch-yayincisi-cikmamis-oyunu-yapay-zeka-ile-kopyaladi-haber-265285",
+      "kaynak": "Merlin'in Kazanı",
+      "konu": "Oyun",
+      "tarih": "2026-12-22T21:00:00.000Z",
+      "resim": "",
+      "ozet": "Twitch yayıncısı xQc, yapay zekayı kullanarak, henüz çıkmamış bir Steam oyununu neredeyse bire bir olarak kopyaladı. Geliştiricisi ise durumdan dolayı endişeli.",
+      "eslesen": "twitch"
+    },
     {
       "baslik": "Android Auto YouTube marka listesi belli oldu",
       "link": "https://shiftdelete.net/android-auto-youtube-destekleyen-araba-markalari",
@@ -70,7 +80,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 67,
       "adet": 0
     },
     {
@@ -159,7 +169,7 @@
       "url": "https://www.merlininkazani.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Hürriyet Kelebek",
