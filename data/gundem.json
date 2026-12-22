@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-22T15:13:00.692Z",
+  "guncelleme": "2026-12-22T16:16:12.624Z",
   "olaylar": [
+    {
+      "id": "canli-5tkdhLudXmY",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-22T16:16:12.624Z",
+      "videoId": "5tkdhLudXmY",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/5tkdhLudXmY/mqdefault.jpg?v=6b2a91a8"
+    },
+    {
+      "id": "canli-juL3kEwHyb4",
+      "tur": "canli",
+      "metin": "Fenerbahçe SK canlı yayına başladı: “🔵 CANLI | Fenerbahçe - Erzincan Futbol Yatırımları | Ziraat Türkiye Kupası 5. Eleme Turu”",
+      "tarih": "2026-12-22T16:16:12.624Z",
+      "videoId": "juL3kEwHyb4",
+      "baslik": "🔵 CANLI | Fenerbahçe - Erzincan Futbol Yatırımları | Ziraat Türkiye Kupası 5. Eleme Turu",
+      "kanal": "Fenerbahçe SK",
+      "kanalId": "UCgqlho3-8a6FmDqQm7Q6gJw",
+      "resim": "https://i.ytimg.com/vi/juL3kEwHyb4/mqdefault.jpg?v=6b2a8ac0"
+    },
+    {
+      "id": "esik-100000-bOHxHj14KW0",
+      "tur": "esik",
+      "metin": "Ferited kanalının “ÇOCUKLAR KÖYÜ BÖLDÜ - Minecraft” videosu 2 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T16:16:12.624Z",
+      "videoId": "bOHxHj14KW0",
+      "baslik": "ÇOCUKLAR KÖYÜ BÖLDÜ - Minecraft",
+      "kanal": "Ferited",
+      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
+      "resim": "https://i.ytimg.com/vi/bOHxHj14KW0/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-bOav66j23zU",
+      "tur": "esik",
+      "metin": "Hayrettin kanalının “Kürek 😊 #hayrettin #kaos #kaosshow” videosu 19 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T16:16:12.624Z",
+      "videoId": "bOav66j23zU",
+      "baslik": "Kürek 😊 #hayrettin #kaos #kaosshow",
+      "kanal": "Hayrettin",
+      "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
+      "resim": "https://i.ytimg.com/vi/bOav66j23zU/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-GZwXfoh6UU4",
+      "tur": "esik",
+      "metin": "Evrim Ağacı kanalının “Yapay Zeka Uzayı Nasıl Mahvedecek?” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T16:16:12.624Z",
+      "videoId": "GZwXfoh6UU4",
+      "baslik": "Yapay Zeka Uzayı Nasıl Mahvedecek?",
+      "kanal": "Evrim Ağacı",
+      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
+      "resim": "https://i.ytimg.com/vi/GZwXfoh6UU4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-NmBYixEBI6g",
+      "tur": "esik",
+      "metin": "iplusd VR kanalının “BU KADIN İYİCE KAFAYI YEDİ - I am Cat Vacation” videosu 2 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T16:16:12.624Z",
+      "videoId": "NmBYixEBI6g",
+      "baslik": "BU KADIN İYİCE KAFAYI YEDİ - I am Cat Vacation",
+      "kanal": "iplusd VR",
+      "kanalId": "UCNdtVmqxTbuxDCcc_KPKYjQ",
+      "resim": "https://i.ytimg.com/vi/NmBYixEBI6g/mqdefault.jpg"
+    },
     {
       "id": "plan-5tkdhLudXmY",
       "tur": "plan",
@@ -2519,17 +2585,6 @@
       "kanal": "Hayalhanem",
       "kanalId": "UCaDpCyQiDfjLJ5jTmzZz7ZA",
       "resim": "https://i.ytimg.com/vi/eODcaMBqOQ0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-O5MvcOjtIJo",
-      "tur": "esik",
-      "metin": "Hirai Zerdüş - Topic kanalının “Halimi Bilen Yok” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T15:59:13.474Z",
-      "videoId": "O5MvcOjtIJo",
-      "baslik": "Halimi Bilen Yok",
-      "kanal": "Hirai Zerdüş - Topic",
-      "kanalId": "UClXDnFkShjIDpBbX6d4xp3g",
-      "resim": "https://i.ytimg.com/vi/O5MvcOjtIJo/mqdefault.jpg"
     }
   ]
 }
