@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-22T13:31:15.026Z",
+  "guncelleme": "2026-12-22T14:22:14.830Z",
   "olaylar": [
+    {
+      "id": "plan-midzFVpsV8c",
+      "tur": "plan",
+      "metin": "Habertürk TV, Salı 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-22T14:22:14.830Z",
+      "videoId": "midzFVpsV8c",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/midzFVpsV8c/mqdefault.jpg?v=6b2a848d"
+    },
+    {
+      "id": "canli-0z2qiTJWnUQ",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV”",
+      "tarih": "2026-12-22T14:22:14.830Z",
+      "videoId": "0z2qiTJWnUQ",
+      "baslik": "#CANLI - Zülfikar Ali Aydın ile Habertürk Manşet - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/0z2qiTJWnUQ/mqdefault.jpg?v=6b2a81aa"
+    },
+    {
+      "id": "canli-XbTEC_W_mvg",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Burak Tatari ile Dünyanın Sesi | 22 Aralık”",
+      "tarih": "2026-12-22T14:22:14.830Z",
+      "videoId": "XbTEC_W_mvg",
+      "baslik": "#CANLI Burak Tatari ile Dünyanın Sesi | 22 Aralık",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/XbTEC_W_mvg/mqdefault.jpg?v=6b2a72a3"
+    },
+    {
+      "id": "esik-100000-83kPdjpvSCQ",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “İMAMOĞLU'NA 377 YILA KADAR HAPİS İSTEMİ! ERDOĞAN AVRUPA'YA REST ÇEKTİ! ZEKAY YAPAY, DOSTLUK GERÇEK !” videosu 4 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T14:22:14.830Z",
+      "videoId": "83kPdjpvSCQ",
+      "baslik": "İMAMOĞLU'NA 377 YILA KADAR HAPİS İSTEMİ! ERDOĞAN AVRUPA'YA REST ÇEKTİ! ZEKAY YAPAY, DOSTLUK GERÇEK !",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/83kPdjpvSCQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-7PoCCxGPxjk",
+      "tur": "esik",
+      "metin": "YED SHOW kanalının “SÜPER AYI SHİCKA OLDU! SHİCKA DA SÜPER AYI! 😱🧸” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T14:22:14.830Z",
+      "videoId": "7PoCCxGPxjk",
+      "baslik": "SÜPER AYI SHİCKA OLDU! SHİCKA DA SÜPER AYI! 😱🧸",
+      "kanal": "YED SHOW",
+      "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
+      "resim": "https://i.ytimg.com/vi/7PoCCxGPxjk/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-OhHigQNi04g",
+      "tur": "esik",
+      "metin": "TOCA LIFE: KING kanalının “OKULUN İLK GÜNÜ! 🍼🌈 (Dışlanacaklar mı? 🥺) *Part 1* TOCA BOCA WORLD TÜRKÇE | TOCA LIFE KING ” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T14:22:14.830Z",
+      "videoId": "OhHigQNi04g",
+      "baslik": "OKULUN İLK GÜNÜ! 🍼🌈 (Dışlanacaklar mı? 🥺) *Part 1* TOCA BOCA WORLD TÜRKÇE | TOCA LIFE KING ",
+      "kanal": "TOCA LIFE: KING",
+      "kanalId": "UCyjlE4Yd-6wjOP4YoZFpsyw",
+      "resim": "https://i.ytimg.com/vi/OhHigQNi04g/mqdefault.jpg"
+    },
     {
       "id": "canli-k-duqQ8kmZw",
       "tur": "canli",
@@ -2409,50 +2475,6 @@
       "kanal": "Evrim Ağacı",
       "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
       "resim": "https://i.ytimg.com/vi/GZwXfoh6UU4/mqdefault.jpg"
-    },
-    {
-      "id": "plan-43PjmgfcuDA",
-      "tur": "plan",
-      "metin": "Bora Kontaş, Pazar 17:30 için canlı yayın planladı: “YASAKLANMIŞ Yapay Zeka Okul Ürünlerini Test Ettim ?! (kopya çektik)”",
-      "tarih": "2026-12-20T14:21:24.358Z",
-      "videoId": "43PjmgfcuDA",
-      "baslik": "YASAKLANMIŞ Yapay Zeka Okul Ürünlerini Test Ettim ?! (kopya çektik)",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/43PjmgfcuDA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-nqdHbJLQ56A",
-      "tur": "esik",
-      "metin": "Fatih Altaylı kanalının “Fatih Altaylı ile Pazar Sohbeti: \"Meryem'i ben oynamasam bozulurdum!\" / Öykü Karayel” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T14:21:24.358Z",
-      "videoId": "nqdHbJLQ56A",
-      "baslik": "Fatih Altaylı ile Pazar Sohbeti: \"Meryem'i ben oynamasam bozulurdum!\" / Öykü Karayel",
-      "kanal": "Fatih Altaylı",
-      "kanalId": "UCdS7OE5qbJQc7AG4SwlTzKg",
-      "resim": "https://i.ytimg.com/vi/nqdHbJLQ56A/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-FIwTjSb253k",
-      "tur": "esik",
-      "metin": "LOCCA RECORDS kanalının “Aykut Aksöz - Deliler Gibi (Official Video)” videosu 3 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T14:21:24.358Z",
-      "videoId": "FIwTjSb253k",
-      "baslik": "Aykut Aksöz - Deliler Gibi (Official Video)",
-      "kanal": "LOCCA RECORDS",
-      "kanalId": "UCGPbNSJdMAiFMvNV-lSDlYA",
-      "resim": "https://i.ytimg.com/vi/FIwTjSb253k/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-Rf82_SvSR8Q",
-      "tur": "esik",
-      "metin": "APEX TEAM kanalının “SUPER BEAR ADVENTURE OYNUYORUZ! - BİZE KATIL!” videosu 3 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T14:21:24.358Z",
-      "videoId": "Rf82_SvSR8Q",
-      "baslik": "SUPER BEAR ADVENTURE OYNUYORUZ! - BİZE KATIL!",
-      "kanal": "APEX TEAM",
-      "kanalId": "UCfwvG869glvsNpd1EO01axw",
-      "resim": "https://i.ytimg.com/vi/Rf82_SvSR8Q/mqdefault.jpg"
     }
   ]
 }
