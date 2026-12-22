@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-22T14:22:14.830Z",
+  "guncelleme": "2026-12-22T15:13:00.692Z",
   "olaylar": [
+    {
+      "id": "plan-5tkdhLudXmY",
+      "tur": "plan",
+      "metin": "Habertürk TV, Salı 19:00 için canlı yayın planladı: “#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "5tkdhLudXmY",
+      "baslik": "#CANLI - Faruk Aksoy ile Habertürk Ana Haber - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/5tkdhLudXmY/mqdefault.jpg?v=6b2a91a8"
+    },
+    {
+      "id": "canli-biAOkqwxqiE",
+      "tur": "canli",
+      "metin": "Saba Tümer canlı yayına başladı: “\"Star Wars'un Arasına Recep İvedik Girdi\"  Şahan Gökbakar'dan İtiraf ve Değişim”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "biAOkqwxqiE",
+      "baslik": "\"Star Wars'un Arasına Recep İvedik Girdi\"  Şahan Gökbakar'dan İtiraf ve Değişim",
+      "kanal": "Saba Tümer",
+      "kanalId": "UCPexcMEfmFuRp1Ds48Kc3bg",
+      "resim": "https://i.ytimg.com/vi/biAOkqwxqiE/mqdefault.jpg"
+    },
+    {
+      "id": "canli-tCLRMkyVjYg",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨YENİ ASGARİ ÜCRETE DAKİKALAR KALDI | CANLI HABER”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "tCLRMkyVjYg",
+      "baslik": "SON DAKİKA🚨YENİ ASGARİ ÜCRETE DAKİKALAR KALDI | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/tCLRMkyVjYg/mqdefault.jpg?v=6b2a8d29"
+    },
+    {
+      "id": "canli-midzFVpsV8c",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Semiha Şahin ile Akşam Haberleri - #HabertürkTV”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "midzFVpsV8c",
+      "baslik": "#CANLI - Semiha Şahin ile Akşam Haberleri - #HabertürkTV",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/midzFVpsV8c/mqdefault.jpg?v=6b2a8cf4"
+    },
+    {
+      "id": "plan-bLhHpwEh2uE",
+      "tur": "plan",
+      "metin": "Bora Kontaş, Salı 18:30 için canlı yayın planladı: “CATALİNA'NIN EN KÖTÜ DOĞUM GÜNÜ PARTİSİ.. (evi terk etti 💔)”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "bLhHpwEh2uE",
+      "baslik": "CATALİNA'NIN EN KÖTÜ DOĞUM GÜNÜ PARTİSİ.. (evi terk etti 💔)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/bLhHpwEh2uE/mqdefault.jpg"
+    },
+    {
+      "id": "canli-gFTo6HsjnEQ",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Adana 01 FK - Amedspor Maçı Canlı İzle! | Ziraat Türkiye Kupası - A Haber | CANLI”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "gFTo6HsjnEQ",
+      "baslik": "Adana 01 FK - Amedspor Maçı Canlı İzle! | Ziraat Türkiye Kupası - A Haber | CANLI",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/gFTo6HsjnEQ/mqdefault.jpg?v=6b2a6722"
+    },
+    {
+      "id": "canli-VDHqIsm1h6c",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Sinem Fıstıkoğlu ile Haber Bülteni”",
+      "tarih": "2026-12-22T15:13:00.692Z",
+      "videoId": "VDHqIsm1h6c",
+      "baslik": "#CANLI Sinem Fıstıkoğlu ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/VDHqIsm1h6c/mqdefault.jpg?v=6b2990bf"
+    },
     {
       "id": "plan-midzFVpsV8c",
       "tur": "plan",
@@ -2453,28 +2530,6 @@
       "kanal": "Hirai Zerdüş - Topic",
       "kanalId": "UClXDnFkShjIDpBbX6d4xp3g",
       "resim": "https://i.ytimg.com/vi/O5MvcOjtIJo/mqdefault.jpg"
-    },
-    {
-      "id": "canli-vbukHVnoxPs",
-      "tur": "canli",
-      "metin": "Beşiktaş JK canlı yayına başladı: “Beşiktaş - Çaykur Rizespor | Maça Doğru | Bugün Günlerden Beşiktaş”",
-      "tarih": "2026-12-20T15:07:58.795Z",
-      "videoId": "vbukHVnoxPs",
-      "baslik": "Beşiktaş - Çaykur Rizespor | Maça Doğru | Bugün Günlerden Beşiktaş",
-      "kanal": "Beşiktaş JK",
-      "kanalId": "UCLJVUlpsxZcIMECVDcZaM2g",
-      "resim": "https://i.ytimg.com/vi/vbukHVnoxPs/mqdefault.jpg?v=6b27ed63"
-    },
-    {
-      "id": "esik-100000-GZwXfoh6UU4",
-      "tur": "esik",
-      "metin": "Evrim Ağacı kanalının “Yapay Zeka Uzayı Nasıl Mahvedecek?” videosu 9 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T15:07:58.795Z",
-      "videoId": "GZwXfoh6UU4",
-      "baslik": "Yapay Zeka Uzayı Nasıl Mahvedecek?",
-      "kanal": "Evrim Ağacı",
-      "kanalId": "UCatnasFAiXUvWwH8NlSdd3A",
-      "resim": "https://i.ytimg.com/vi/GZwXfoh6UU4/mqdefault.jpg"
     }
   ]
 }
