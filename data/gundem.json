@@ -1,6 +1,182 @@
 {
-  "guncelleme": "2026-12-22T17:14:30.887Z",
+  "guncelleme": "2026-12-22T18:05:12.184Z",
   "olaylar": [
+    {
+      "id": "trend-m9c_FyYgxcQ",
+      "tur": "trend",
+      "metin": "JYP Entertainment kanalının “Lee Know \"KNOW\" Trailer” videosu trendlere 2. sıradan girdi.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "m9c_FyYgxcQ",
+      "baslik": "Lee Know \"KNOW\" Trailer",
+      "kanal": "JYP Entertainment",
+      "kanalId": "UCaO6TYtlC8U5ttz62hTrZgg",
+      "resim": "https://i.ytimg.com/vi/m9c_FyYgxcQ/mqdefault.jpg"
+    },
+    {
+      "id": "trend-3HyPBomxe3s",
+      "tur": "trend",
+      "metin": "iplusd VR kanalının “AGALARLA GİLLA BÜYÜK BİR HATAYDI - iplusd” videosu trendlere 7. sıradan girdi.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "3HyPBomxe3s",
+      "baslik": "AGALARLA GİLLA BÜYÜK BİR HATAYDI - iplusd",
+      "kanal": "iplusd VR",
+      "kanalId": "UCNdtVmqxTbuxDCcc_KPKYjQ",
+      "resim": "https://i.ytimg.com/vi/3HyPBomxe3s/mqdefault.jpg"
+    },
+    {
+      "id": "trend-XRMd6DlIkA4",
+      "tur": "trend",
+      "metin": "ILHAN kanalının “1 GÜNLÜĞÜNE WILSON OLDUM - HELLO NEIGHBOR MODS” videosu trendlere 15. sıradan girdi.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "XRMd6DlIkA4",
+      "baslik": "1 GÜNLÜĞÜNE WILSON OLDUM - HELLO NEIGHBOR MODS",
+      "kanal": "ILHAN",
+      "kanalId": "UCehg_Okbe44UoDimFFwNB1A",
+      "resim": "https://i.ytimg.com/vi/XRMd6DlIkA4/mqdefault.jpg"
+    },
+    {
+      "id": "canli-i4_WA4Aosn0",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "i4_WA4Aosn0",
+      "baslik": "DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/i4_WA4Aosn0/mqdefault.jpg"
+    },
+    {
+      "id": "canli-UBrq4nspZXY",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Bakan Işıkhan Açıkladı! Yeni Asgari Ücret 36 Bin 521 TL Oldu - Memleket Meselesi  | A Haber”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "UBrq4nspZXY",
+      "baslik": "Bakan Işıkhan Açıkladı! Yeni Asgari Ücret 36 Bin 521 TL Oldu - Memleket Meselesi  | A Haber",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/UBrq4nspZXY/mqdefault.jpg?v=6b2ab78c"
+    },
+    {
+      "id": "canli-54CfIBdg5IY",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “CANLI HABER - 2027 YILI ASGARİ ÜCRET 36.521 TL OLDU!”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "54CfIBdg5IY",
+      "baslik": "CANLI HABER - 2027 YILI ASGARİ ÜCRET 36.521 TL OLDU!",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/54CfIBdg5IY/mqdefault.jpg?v=6b2ab665"
+    },
+    {
+      "id": "canli-Q4r3iXcE7RM",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “SON DAKİKA🚨Bakan Vedat Işıkhan Yeni Asgari Ücreti Açıkladı! | CANLI HABER”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "Q4r3iXcE7RM",
+      "baslik": "SON DAKİKA🚨Bakan Vedat Işıkhan Yeni Asgari Ücreti Açıkladı! | CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/Q4r3iXcE7RM/mqdefault.jpg?v=6b2ab4f0"
+    },
+    {
+      "id": "canli-5FYqsCr5qcQ",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Yeni Asgari Ücret 36 Bin 521 TL Oldu”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "5FYqsCr5qcQ",
+      "baslik": "#CANLI - Yeni Asgari Ücret 36 Bin 521 TL Oldu",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/5FYqsCr5qcQ/mqdefault.jpg?v=6b2ab298"
+    },
+    {
+      "id": "canli-zitAxicJgI4",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “SON DAKİKA Asgari Ücret Açıklandı! İşte Yeni 2027 Net - Brüt Asgari Ücret Tutarı”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "zitAxicJgI4",
+      "baslik": "SON DAKİKA Asgari Ücret Açıklandı! İşte Yeni 2027 Net - Brüt Asgari Ücret Tutarı",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/zitAxicJgI4/mqdefault.jpg?v=6b2ab66d"
+    },
+    {
+      "id": "canli-5ciNpsDu124",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Pınar Erbaş ile Haber Bülteni”",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "5ciNpsDu124",
+      "baslik": "#CANLI Pınar Erbaş ile Haber Bülteni",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/5ciNpsDu124/mqdefault.jpg?v=6b2990fb"
+    },
+    {
+      "id": "esik-100000-rVMfVu-Xq0k",
+      "tur": "esik",
+      "metin": "Elraenn kanalının “BU OYUNU EKİPÇE BİTİRMELİYİZ! | PEAK | YENİDEN BÖLÜM 5” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "rVMfVu-Xq0k",
+      "baslik": "BU OYUNU EKİPÇE BİTİRMELİYİZ! | PEAK | YENİDEN BÖLÜM 5",
+      "kanal": "Elraenn",
+      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
+      "resim": "https://i.ytimg.com/vi/rVMfVu-Xq0k/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-6Euwb9lF_gA",
+      "tur": "esik",
+      "metin": "Nevşin Mengü kanalının “İmamoğlu’na 377 Yıl İstendi. Kılıçdaroğlu İkinci Diplomayı Beğenmedi” videosu 5 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "6Euwb9lF_gA",
+      "baslik": "İmamoğlu’na 377 Yıl İstendi. Kılıçdaroğlu İkinci Diplomayı Beğenmedi",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/6Euwb9lF_gA/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-m9c_FyYgxcQ",
+      "tur": "esik",
+      "metin": "JYP Entertainment kanalının “Lee Know \"KNOW\" Trailer” videosu 3 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "m9c_FyYgxcQ",
+      "baslik": "Lee Know \"KNOW\" Trailer",
+      "kanal": "JYP Entertainment",
+      "kanalId": "UCaO6TYtlC8U5ttz62hTrZgg",
+      "resim": "https://i.ytimg.com/vi/m9c_FyYgxcQ/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-3HyPBomxe3s",
+      "tur": "esik",
+      "metin": "iplusd VR kanalının “AGALARLA GİLLA BÜYÜK BİR HATAYDI - iplusd” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "3HyPBomxe3s",
+      "baslik": "AGALARLA GİLLA BÜYÜK BİR HATAYDI - iplusd",
+      "kanal": "iplusd VR",
+      "kanalId": "UCNdtVmqxTbuxDCcc_KPKYjQ",
+      "resim": "https://i.ytimg.com/vi/3HyPBomxe3s/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-XRMd6DlIkA4",
+      "tur": "esik",
+      "metin": "ILHAN kanalının “1 GÜNLÜĞÜNE WILSON OLDUM - HELLO NEIGHBOR MODS” videosu 6 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "XRMd6DlIkA4",
+      "baslik": "1 GÜNLÜĞÜNE WILSON OLDUM - HELLO NEIGHBOR MODS",
+      "kanal": "ILHAN",
+      "kanalId": "UCehg_Okbe44UoDimFFwNB1A",
+      "resim": "https://i.ytimg.com/vi/XRMd6DlIkA4/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-V8gRabuiIa4",
+      "tur": "esik",
+      "metin": "CortexW kanalının “Kardeşimin ZORBA Okul Sunucusunu YOK ETTİM” videosu 1 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T18:05:12.184Z",
+      "videoId": "V8gRabuiIa4",
+      "baslik": "Kardeşimin ZORBA Okul Sunucusunu YOK ETTİM",
+      "kanal": "CortexW",
+      "kanalId": "UC3swE4sKCmjTgcOTEYlunTg",
+      "resim": "https://i.ytimg.com/vi/V8gRabuiIa4/mqdefault.jpg"
+    },
     {
       "id": "canli-6iF_WXn6hKc",
       "tur": "canli",
@@ -2541,83 +2717,6 @@
       "kanal": "GDGF-Mehmet",
       "kanalId": "UC-7yXnj89wzLcUFMaR2UQjw",
       "resim": "https://i.ytimg.com/vi/pJO6lfQOQmE/mqdefault.jpg?v=6b27a72b"
-    },
-    {
-      "id": "plan-0TvJuZSYbRs",
-      "tur": "plan",
-      "metin": "CNN TÜRK, Pazar 20:45 için canlı yayın planladı: “Deprem Kahini Şener Üşümezsoy CNN TÜRK'te! | CANLI HABER”",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "0TvJuZSYbRs",
-      "baslik": "Deprem Kahini Şener Üşümezsoy CNN TÜRK'te! | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/0TvJuZSYbRs/mqdefault.jpg?v=6b28127a"
-    },
-    {
-      "id": "canli-Yh-EBtdMVSY",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - #KarşıtGörüş'te @keremkircuval soruyor, konukları yanıtlıyor”",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "Yh-EBtdMVSY",
-      "baslik": "#CANLI - #KarşıtGörüş'te @keremkircuval soruyor, konukları yanıtlıyor",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/Yh-EBtdMVSY/mqdefault.jpg?v=1"
-    },
-    {
-      "id": "canli-9a0QQ7VciwA",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Nedim Bayhan ile Haber Bülteni”",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "9a0QQ7VciwA",
-      "baslik": "#CANLI Nedim Bayhan ile Haber Bülteni",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/9a0QQ7VciwA/mqdefault.jpg?v=6b26deea"
-    },
-    {
-      "id": "esik-100000-Y7SZCDs4U0s",
-      "tur": "esik",
-      "metin": "Bora Kontaş kanalının “Takipçilerle Saklambaç 😂” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "Y7SZCDs4U0s",
-      "baslik": "Takipçilerle Saklambaç 😂",
-      "kanal": "Bora Kontaş",
-      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
-      "resim": "https://i.ytimg.com/vi/Y7SZCDs4U0s/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-yCcMBXZmyD0",
-      "tur": "esik",
-      "metin": "Elraenn kanalının “EKİBİN SAVAŞÇI RUHU ORTAYA ÇIKTI! | PATH OF EXILE 2 İNCELEME” videosu 2 günde 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "yCcMBXZmyD0",
-      "baslik": "EKİBİN SAVAŞÇI RUHU ORTAYA ÇIKTI! | PATH OF EXILE 2 İNCELEME",
-      "kanal": "Elraenn",
-      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
-      "resim": "https://i.ytimg.com/vi/yCcMBXZmyD0/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-fOYVyM9xRpU",
-      "tur": "esik",
-      "metin": "YED SHOW kanalının “SÜPER AYI HELLO NEİGHBOR DÜNYASINA GİTTİ! 😱🏡” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "fOYVyM9xRpU",
-      "baslik": "SÜPER AYI HELLO NEİGHBOR DÜNYASINA GİTTİ! 😱🏡",
-      "kanal": "YED SHOW",
-      "kanalId": "UCoBL6aCpzksBQNt5fDjr6ig",
-      "resim": "https://i.ytimg.com/vi/fOYVyM9xRpU/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-n2EQ-cyqOe0",
-      "tur": "esik",
-      "metin": "ILHAN kanalının “WILSON İLE EN YÜKSEĞE TIRMANDIM! - HELLO NEIGHBOR MODS” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-20T17:40:46.618Z",
-      "videoId": "n2EQ-cyqOe0",
-      "baslik": "WILSON İLE EN YÜKSEĞE TIRMANDIM! - HELLO NEIGHBOR MODS",
-      "kanal": "ILHAN",
-      "kanalId": "UCehg_Okbe44UoDimFFwNB1A",
-      "resim": "https://i.ytimg.com/vi/n2EQ-cyqOe0/mqdefault.jpg"
     }
   ]
 }
