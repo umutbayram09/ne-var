@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-22T07:54:58.554Z",
+  "guncelleme": "2026-12-22T08:43:23.436Z",
   "olaylar": [
+    {
+      "id": "plan-83kPdjpvSCQ",
+      "tur": "plan",
+      "metin": "Cüneyt Özdemir, Salı 12:00 için canlı yayın planladı: “CÜNEYT ÖZDEMİR CANLI YAYINDA GÜNDMEİ YORUMLUYOR”",
+      "tarih": "2026-12-22T08:43:23.436Z",
+      "videoId": "83kPdjpvSCQ",
+      "baslik": "CÜNEYT ÖZDEMİR CANLI YAYINDA GÜNDMEİ YORUMLUYOR",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/83kPdjpvSCQ/mqdefault.jpg?v=6b2a31d9"
+    },
+    {
+      "id": "canli-5d5hNCDt_wY",
+      "tur": "canli",
+      "metin": "A Haber canlı yayına başladı: “Konya'da 5 Katlı Bina Çöktü! Kurtarma Çalışmaları Sürüyor | Gece Ajansı”",
+      "tarih": "2026-12-22T08:43:23.436Z",
+      "videoId": "5d5hNCDt_wY",
+      "baslik": "Konya'da 5 Katlı Bina Çöktü! Kurtarma Çalışmaları Sürüyor | Gece Ajansı",
+      "kanal": "A Haber",
+      "kanalId": "UCKQhfw-lzz0uKnE1fY1PsAA",
+      "resim": "https://i.ytimg.com/vi/5d5hNCDt_wY/mqdefault.jpg"
+    },
+    {
+      "id": "canli-3rYJ8ku3Qq8",
+      "tur": "canli",
+      "metin": "Medyascope TV canlı yayına başladı: “Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI”",
+      "tarih": "2026-12-22T08:43:23.436Z",
+      "videoId": "3rYJ8ku3Qq8",
+      "baslik": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg?v=6b2a27c6"
+    },
+    {
+      "id": "plan-g3zRERef0Cg",
+      "tur": "plan",
+      "metin": "Medyascope TV, Salı 15:00 için canlı yayın planladı: “Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Ruşen Çakır uzman konuklar ile yorumluyor #CANLI”",
+      "tarih": "2026-12-22T08:43:23.436Z",
+      "videoId": "g3zRERef0Cg",
+      "baslik": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Ruşen Çakır uzman konuklar ile yorumluyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/g3zRERef0Cg/mqdefault.jpg?v=6b2a2545"
+    },
+    {
+      "id": "esik-100000-pU_vBzXIBGA",
+      "tur": "esik",
+      "metin": "Cüneyt Özdemir kanalının “196 ülke, 5 milyon dolar ödül ve sahnede bir Turabi!” videosu 19 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T08:43:23.436Z",
+      "videoId": "pU_vBzXIBGA",
+      "baslik": "196 ülke, 5 milyon dolar ödül ve sahnede bir Turabi!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/pU_vBzXIBGA/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-X3xG0EsMjek",
+      "tur": "esik",
+      "metin": "Orkun Işıtmak kanalının “\"PUL BİBER ACI MI?\"” videosu 2 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T08:43:23.436Z",
+      "videoId": "X3xG0EsMjek",
+      "baslik": "\"PUL BİBER ACI MI?\"",
+      "kanal": "Orkun Işıtmak",
+      "kanalId": "UCIXYyHANDvinQMIdauzSNJA",
+      "resim": "https://i.ytimg.com/vi/X3xG0EsMjek/mqdefault.jpg"
+    },
     {
       "id": "trend-zZx6HhTu9Ik",
       "tur": "trend",
@@ -2310,28 +2376,6 @@
       "kanal": "Hayrettin",
       "kanalId": "UCEk90S8iuHt0eUzbK8Nkp_g",
       "resim": "https://i.ytimg.com/vi/aksZ67RUgPU/mqdefault.jpg"
-    },
-    {
-      "id": "canli-m0aMsAwAh1I",
-      "tur": "canli",
-      "metin": "Medyascope TV canlı yayına başladı: “TBMM'de kritik bütçe mesaisi devam ediyor #CANLI”",
-      "tarih": "2026-12-20T08:30:48.327Z",
-      "videoId": "m0aMsAwAh1I",
-      "baslik": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg?v=6b278cf6"
-    },
-    {
-      "id": "canli-GXRoInAZgT8",
-      "tur": "canli",
-      "metin": "Tele1 canlı yayına başladı: “#CANLI | TBMM Genel Kurulu 2027 Yılı Bütçe Kanunu Teklifi Görüşmeleri”",
-      "tarih": "2026-12-20T08:30:48.327Z",
-      "videoId": "GXRoInAZgT8",
-      "baslik": "#CANLI | TBMM Genel Kurulu 2027 Yılı Bütçe Kanunu Teklifi Görüşmeleri",
-      "kanal": "Tele1",
-      "kanalId": "UCoHnRpOS5rL62jTmSDO5Npw",
-      "resim": "https://i.ytimg.com/vi/GXRoInAZgT8/mqdefault.jpg?v=6b23f3b4"
     }
   ]
 }
