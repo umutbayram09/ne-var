@@ -1,6 +1,39 @@
 {
-  "guncelleme": "2026-12-22T00:00:56.367Z",
+  "guncelleme": "2026-12-22T00:47:53.030Z",
   "olaylar": [
+    {
+      "id": "canli-a1Sbus0wjJk",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “Konya'nın Karatay İlçesinde Bir Bina Kısmen Çöktü! Ölü Ve Yaralılar Var!”",
+      "tarih": "2026-12-22T00:47:53.030Z",
+      "videoId": "a1Sbus0wjJk",
+      "baslik": "Konya'nın Karatay İlçesinde Bir Bina Kısmen Çöktü! Ölü Ve Yaralılar Var!",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/a1Sbus0wjJk/mqdefault.jpg"
+    },
+    {
+      "id": "canli-7hL27EXft1I",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Konya'nın Karatay İlçesinde Bir Bina Kısmen Çöktü! Ölü Ve Yaralılar Var!”",
+      "tarih": "2026-12-22T00:47:53.030Z",
+      "videoId": "7hL27EXft1I",
+      "baslik": "#CANLI - Konya'nın Karatay İlçesinde Bir Bina Kısmen Çöktü! Ölü Ve Yaralılar Var!",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/7hL27EXft1I/mqdefault.jpg?v=6b29bedb"
+    },
+    {
+      "id": "esik-100000-Pl29FI-v_zY",
+      "tur": "esik",
+      "metin": "DW Türkçe kanalının “Japonya'ya var, Türkiye'ye yok! Elindeki koz ne?” videosu 10 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-22T00:47:53.030Z",
+      "videoId": "Pl29FI-v_zY",
+      "baslik": "Japonya'ya var, Türkiye'ye yok! Elindeki koz ne?",
+      "kanal": "DW Türkçe",
+      "kanalId": "UCpi_jv70749NkAmkdugyiPQ",
+      "resim": "https://i.ytimg.com/vi/Pl29FI-v_zY/mqdefault.jpg"
+    },
     {
       "id": "canli-MX6RobMQ50g",
       "tur": "canli",
@@ -2178,17 +2211,6 @@
       "kanal": "MrBeast Gaming",
       "kanalId": "UCIPPMRA040LQr5QPyJEbmXA",
       "resim": "https://i.ytimg.com/vi/LSKR1NUtAM4/mqdefault.jpg"
-    },
-    {
-      "id": "plan-4v39nTi221E",
-      "tur": "plan",
-      "metin": "Nevşin Mengü, Pazar 10:00 için canlı yayın planladı: “Konforun Tiranlığı, Merhum Punch ve Dune 3 | BUNLAR”",
-      "tarih": "2026-12-20T00:18:52.893Z",
-      "videoId": "4v39nTi221E",
-      "baslik": "Konforun Tiranlığı, Merhum Punch ve Dune 3 | BUNLAR",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/4v39nTi221E/mqdefault.jpg"
     }
   ]
 }
