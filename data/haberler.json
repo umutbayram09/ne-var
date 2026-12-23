@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T23:41:18.099Z",
+  "guncelleme": "2026-12-23T00:59:34.215Z",
   "haberler": [
     {
       "baslik": "Ünlü Twitch Yayıncısı Çıkmamış Oyunu Yapay Zeka ile Kopyaladı",
@@ -47,9 +47,9 @@
       "kaynak": "Anadolu Ajansı",
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
-      "durum": "HATA",
-      "adet": 0,
-      "hata": "The operation was aborted due to timeout"
+      "durum": "OK",
+      "okunan": 30,
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
