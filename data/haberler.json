@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-23T03:50:57.073Z",
+  "guncelleme": "2026-12-23T04:53:27.765Z",
   "haberler": [
+    {
+      "baslik": "Bakan Göktaş açıkladı: Yaş sınırına en çok Youtube direniyor",
+      "link": "https://www.hurriyet.com.tr/gundem/bakan-goktas-acikladi-yas-sinirina-en-cok-youtube-direniyor-43423631",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-23T04:00:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2afc799a08a601f67d55ea.jpg",
+      "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, sosyal medyaya getirilen yaş sınırlamasına en fazla YouTube’un direndiğini ancak kurallara uyulmaması halinde cezai yaptırım geleceğini söyledi.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "ABD’ye olağanüstü yetenek vizesiyle gitmişti: Fitness koçluğunu yapay zekâya taşıdı",
       "link": "https://www.cumhuriyet.com.tr/turkiye/abd-ye-olaganustu-yetenek-vizesiyle-gitmisti-fitness-koclugunu-yapay-zekaya-tasidi-2567249",
@@ -90,8 +100,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 72,
-      "adet": 0
+      "okunan": 64,
+      "adet": 1
     },
     {
       "kaynak": "Habertürk",
