@@ -1,6 +1,28 @@
 {
-  "guncelleme": "2026-12-22T23:58:13.147Z",
+  "guncelleme": "2026-12-23T00:39:12.419Z",
   "olaylar": [
+    {
+      "id": "canli-DJNblQ-9y0I",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “İmamoğlu İçin ''Onama'' Yolun Sonu Mu? | Olaylar Ve Görüşler - 22 Aralık 2026”",
+      "tarih": "2026-12-23T00:39:12.419Z",
+      "videoId": "DJNblQ-9y0I",
+      "baslik": "İmamoğlu İçin ''Onama'' Yolun Sonu Mu? | Olaylar Ve Görüşler - 22 Aralık 2026",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/DJNblQ-9y0I/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-rVMfVu-Xq0k",
+      "tur": "esik",
+      "metin": "Elraenn kanalının “BU OYUNU EKİPÇE BİTİRMELİYİZ! | PEAK | YENİDEN BÖLÜM 5” videosu 10 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T00:39:12.419Z",
+      "videoId": "rVMfVu-Xq0k",
+      "baslik": "BU OYUNU EKİPÇE BİTİRMELİYİZ! | PEAK | YENİDEN BÖLÜM 5",
+      "kanal": "Elraenn",
+      "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
+      "resim": "https://i.ytimg.com/vi/rVMfVu-Xq0k/mqdefault.jpg"
+    },
     {
       "id": "esik-500000-bOHxHj14KW0",
       "tur": "esik",
@@ -2552,28 +2574,6 @@
       "kanal": "beIN SPORTS Türkiye",
       "kanalId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "resim": "https://i.ytimg.com/vi/vpHAeYmJoF8/mqdefault.jpg"
-    },
-    {
-      "id": "esik-500000-f5YtRjS_nrA",
-      "tur": "esik",
-      "metin": "Ferited kanalının “ZENGİN TELEFON VS FAKİR TELEFON (Minecraft)” videosu 9 saatte 500 bin izlenmeyi geçti.",
-      "tarih": "2026-12-21T00:04:55.896Z",
-      "videoId": "f5YtRjS_nrA",
-      "baslik": "ZENGİN TELEFON VS FAKİR TELEFON (Minecraft)",
-      "kanal": "Ferited",
-      "kanalId": "UCKizsKkBBjuEoY_fgRx-4QQ",
-      "resim": "https://i.ytimg.com/vi/f5YtRjS_nrA/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-VfmtjaKvrlE",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “Nesrin Cavadzade: 7 Kez Aynı Ağaçtan Düştüm I Enis Arıkan İle Boş Ders” videosu 2 günde 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-21T00:04:55.896Z",
-      "videoId": "VfmtjaKvrlE",
-      "baslik": "Nesrin Cavadzade: 7 Kez Aynı Ağaçtan Düştüm I Enis Arıkan İle Boş Ders",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/VfmtjaKvrlE/mqdefault.jpg"
     }
   ]
 }
