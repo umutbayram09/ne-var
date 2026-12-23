@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-23T11:43:58.509Z",
+  "guncelleme": "2026-12-23T12:56:02.691Z",
   "haberler": [
+    {
+      "baslik": "YouTube’un Yeni Tasarımı Kullanıcıları Kızdırdı: Arayüz Yine Değişiyor",
+      "link": "https://www.webtekno.com/youtube-yeni-tasarimi-kullanicilari-kizdirdi-arayuz-yine-degisiyor-h231091.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-23T12:03:33.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/704266/704266-640xauto.jpg",
+      "ozet": "Masaüstü ve mobil sürümlerde başlayan yeni tasarım testleri, alışılan menü ve kontrol yerleşimlerini değiştirerek Reddit'te kullanıcıların tepkisini çekti.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "5 milyon dolarlık ödülü elinin tersiyle itti... Turabi, Beast Games'e veda etti!",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/5-milyon-dolarlik-odulu-elinin-tersiyle-itti-turabi-beast-gamese-veda-etti-43424178",
@@ -10,16 +20,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ba54f9a7be0d9c9fadeb0.jpg",
       "ozet": "Survivor'da iki kez şampiyonluk kazanan Turabi Çamkıran, dünyaca ünlü YouTuber MrBeast'in hazırlayıp sunduğu Beast Games: World Champions yarışmasının üçüncü sezonunda Türkiye'yi temsil etti. 196 ülkeden yarışmacının 5 m",
       "eslesen": "youtuber"
-    },
-    {
-      "baslik": "Bakan Göktaş'tan sert uyarı: YouTube 'yaş sınırı' uygulamasına direniyor! Cezai yaptırım kapıda...",
-      "link": "https://www.sabah.com.tr/gundem/2026/12/23/bakan-goktastan-sert-uyari-youtube-yas-siniri-uygulamasina-direniyor-cezai-yaptirim-kapida",
-      "kaynak": "Sabah",
-      "konu": "Gündem",
-      "tarih": "2026-12-23T08:27:03.000Z",
-      "resim": "https://iasbh.tmgrup.com.tr/e23265/1200/675/0/0/1200/675?u=https://isbh.tmgrup.com.tr/sbh/2026/12/23/bakan-goktastan-yaptirim-uyarisi-youtube-yas-siniri-uygulamasina-direniyor-ceza-kapida-1798014092917.jpg",
-      "ozet": "Çocukları sosyal medyanın kontrolsüz dünyasından korumak için yaş sınırı düzenlemesinde geri sayım başladı. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, düzenlemeye en fazla YouTube’un direndiğini... Devamı iç",
-      "eslesen": "youtube"
     },
     {
       "baslik": "Bakan Göktaş açıkladı: Yaş sınırına en çok Youtube direniyor",
@@ -75,7 +75,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "NTV",
@@ -90,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 75,
+      "okunan": 74,
       "adet": 2
     },
     {
@@ -155,7 +155,7 @@
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "ShiftDelete.Net",
