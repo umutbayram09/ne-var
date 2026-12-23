@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-23T00:59:34.215Z",
+  "guncelleme": "2026-12-23T02:00:00.401Z",
   "haberler": [
+    {
+      "baslik": "ABD’ye olağanüstü yetenek vizesiyle gitmişti: Fitness koçluğunu yapay zekâya taşıdı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/abd-ye-olaganustu-yetenek-vizesiyle-gitmisti-fitness-koclugunu-yapay-zekaya-tasidi-2567249",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-23T01:00:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/2f7dbdbf-e2d8-4108-b307-703a2e83c278.jpg",
+      "ozet": "Powerlifting’i (kuvvet sporu) Türkiye’de geniş kitlelere duyuran Ağırsağlam YouTube kanalının kurucusu Furkan Kaya, fitness uygulamasını ChatGPT ile entegre etti. Cumhuriyet’e konuşan Kaya, profesyonel antrenörlerden ile",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Ünlü Twitch Yayıncısı Çıkmamış Oyunu Yapay Zeka ile Kopyaladı",
       "link": "https://www.merlininkazani.com/unlu-twitch-yayincisi-cikmamis-oyunu-yapay-zeka-ile-kopyaladi-haber-265285",
@@ -105,7 +115,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "BBC Türkçe",
