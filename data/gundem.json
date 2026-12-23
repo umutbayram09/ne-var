@@ -1,6 +1,61 @@
 {
-  "guncelleme": "2026-12-23T07:54:59.391Z",
+  "guncelleme": "2026-12-23T08:42:43.701Z",
   "olaylar": [
+    {
+      "id": "trend-Ton3AaCIqiQ",
+      "tur": "trend",
+      "metin": "Box Office Türkiye kanalının “The Legend of Zelda | Dublajlı Fragman - 30 Nisan 2027'de Sinemalarda” videosu trendlere 11. sıradan girdi.",
+      "tarih": "2026-12-23T08:42:43.701Z",
+      "videoId": "Ton3AaCIqiQ",
+      "baslik": "The Legend of Zelda | Dublajlı Fragman - 30 Nisan 2027'de Sinemalarda",
+      "kanal": "Box Office Türkiye",
+      "kanalId": "UC-VzHiGl3Be3t3Z94OIwg4w",
+      "resim": "https://i.ytimg.com/vi/Ton3AaCIqiQ/mqdefault.jpg"
+    },
+    {
+      "id": "trend-CEJm5_Rj8VY",
+      "tur": "trend",
+      "metin": "Team Cherry kanalının “Hollow Knight: Silksong - Steelslayer Teaser” videosu trendlere 14. sıradan girdi.",
+      "tarih": "2026-12-23T08:42:43.701Z",
+      "videoId": "CEJm5_Rj8VY",
+      "baslik": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "kanal": "Team Cherry",
+      "kanalId": "UCZS2K8ZsUmujTuj3cNMyBSA",
+      "resim": "https://i.ytimg.com/vi/CEJm5_Rj8VY/mqdefault.jpg"
+    },
+    {
+      "id": "plan-4waZgVoq4mk",
+      "tur": "plan",
+      "metin": "Medyascope TV, Çarşamba 12:00 için canlı yayın planladı: “Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI”",
+      "tarih": "2026-12-23T08:42:43.701Z",
+      "videoId": "4waZgVoq4mk",
+      "baslik": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
+      "kanal": "Medyascope TV",
+      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "resim": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg?v=6b2b84be"
+    },
+    {
+      "id": "plan-kE1J1F5j4S4",
+      "tur": "plan",
+      "metin": "Cüneyt Özdemir, Çarşamba 12:00 için canlı yayın planladı: “ORTAM 36 OLDU! YENİ ASGARİ ÜCRET TÜRKİYE'NİN YENİ YOKSULLARINI İFŞA ETTİ: ESKİ ORTA SINIF!”",
+      "tarih": "2026-12-23T08:42:43.701Z",
+      "videoId": "kE1J1F5j4S4",
+      "baslik": "ORTAM 36 OLDU! YENİ ASGARİ ÜCRET TÜRKİYE'NİN YENİ YOKSULLARINI İFŞA ETTİ: ESKİ ORTA SINIF!",
+      "kanal": "Cüneyt Özdemir",
+      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
+      "resim": "https://i.ytimg.com/vi/kE1J1F5j4S4/mqdefault.jpg?v=6b2b893b"
+    },
+    {
+      "id": "esik-500000-CEJm5_Rj8VY",
+      "tur": "esik",
+      "metin": "Team Cherry kanalının “Hollow Knight: Silksong - Steelslayer Teaser” videosu 4 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T08:42:43.701Z",
+      "videoId": "CEJm5_Rj8VY",
+      "baslik": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "kanal": "Team Cherry",
+      "kanalId": "UCZS2K8ZsUmujTuj3cNMyBSA",
+      "resim": "https://i.ytimg.com/vi/CEJm5_Rj8VY/mqdefault.jpg"
+    },
     {
       "id": "canli-0W9z8vq3gr4",
       "tur": "canli",
@@ -2585,72 +2640,6 @@
       "kanal": "Elraenn",
       "kanalId": "UC51-ljNFrvY5ZmV0C_61XcA",
       "resim": "https://i.ytimg.com/vi/HYcNH8ZPnLA/mqdefault.jpg"
-    },
-    {
-      "id": "plan-THHOfSzExeg",
-      "tur": "plan",
-      "metin": "Cüneyt Özdemir, Pazartesi 12:00 için canlı yayın planladı: “HAYAT PAHALILIĞI AK PARTİLİLERİ DE ÇARPTI! MECLİS KÜRSÜSÜNDEN İTİRAF GELDİ”",
-      "tarih": "2026-12-21T08:15:36.798Z",
-      "videoId": "THHOfSzExeg",
-      "baslik": "HAYAT PAHALILIĞI AK PARTİLİLERİ DE ÇARPTI! MECLİS KÜRSÜSÜNDEN İTİRAF GELDİ",
-      "kanal": "Cüneyt Özdemir",
-      "kanalId": "UCkwHQ7DWv9aqEtvAOSO74dQ",
-      "resim": "https://i.ytimg.com/vi/THHOfSzExeg/mqdefault.jpg?v=6b28dd39"
-    },
-    {
-      "id": "plan-THglDwhVRE0",
-      "tur": "plan",
-      "metin": "SÖZCÜ Televizyonu, Pazartesi 12:00 için canlı yayın planladı: “ASGARİ ÜCRET VE EMEKLİDE KRİTİK HAFTA! Milyonların Beklediği Zamda Son Viraj! Ara Zam Gelecek mi?”",
-      "tarih": "2026-12-21T08:15:36.798Z",
-      "videoId": "THglDwhVRE0",
-      "baslik": "ASGARİ ÜCRET VE EMEKLİDE KRİTİK HAFTA! Milyonların Beklediği Zamda Son Viraj! Ara Zam Gelecek mi?",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/THglDwhVRE0/mqdefault.jpg"
-    },
-    {
-      "id": "canli-tWo9bExICkA",
-      "tur": "canli",
-      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari Ücrette Gözler 3. Toplantıya Çevrildi! Rakamlar Netleşiyor mu? 2027 Zam Senaryoları”",
-      "tarih": "2026-12-21T08:15:36.798Z",
-      "videoId": "tWo9bExICkA",
-      "baslik": "#CANLI - Asgari Ücrette Gözler 3. Toplantıya Çevrildi! Rakamlar Netleşiyor mu? 2027 Zam Senaryoları",
-      "kanal": "Habertürk TV",
-      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
-      "resim": "https://i.ytimg.com/vi/tWo9bExICkA/mqdefault.jpg?v=6b28d917"
-    },
-    {
-      "id": "canli-etJMfwZH-Rc",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Can Coşkun ile Gündem Masası”",
-      "tarih": "2026-12-21T08:15:36.798Z",
-      "videoId": "etJMfwZH-Rc",
-      "baslik": "#CANLI Can Coşkun ile Gündem Masası",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/etJMfwZH-Rc/mqdefault.jpg?v=6b284abf"
-    },
-    {
-      "id": "esik-100000-AZ9H1fRO8WQ",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “Elenen isim açıklandı, mutfakta gözyaşları sel oldu…💔 #MasterChefTürkiye #MasterChef #ACUNMEDYA #TV8” videosu 10 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-21T08:15:36.798Z",
-      "videoId": "AZ9H1fRO8WQ",
-      "baslik": "Elenen isim açıklandı, mutfakta gözyaşları sel oldu…💔 #MasterChefTürkiye #MasterChef #ACUNMEDYA #TV8",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/AZ9H1fRO8WQ/mqdefault.jpg"
-    },
-    {
-      "id": "esik-1000000-gWE954ZhYps",
-      "tur": "esik",
-      "metin": "Atik Ailesi kanalının “HER ŞEYİN BUZ TUTTUĞU YILBAŞI KAMPI” videosu 3 günde 1 milyon izlenmeyi geçti.",
-      "tarih": "2026-12-21T08:15:36.798Z",
-      "videoId": "gWE954ZhYps",
-      "baslik": "HER ŞEYİN BUZ TUTTUĞU YILBAŞI KAMPI",
-      "kanal": "Atik Ailesi",
-      "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
-      "resim": "https://i.ytimg.com/vi/gWE954ZhYps/mqdefault.jpg"
     }
   ]
 }
