@@ -1,6 +1,17 @@
 {
-  "guncelleme": "2026-12-23T04:40:56.392Z",
+  "guncelleme": "2026-12-23T05:38:24.863Z",
   "olaylar": [
+    {
+      "id": "canli-X7h0Slemt7c",
+      "tur": "canli",
+      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Uyanma Vakti”",
+      "tarih": "2026-12-23T05:38:24.863Z",
+      "videoId": "X7h0Slemt7c",
+      "baslik": "#CANLI Merve Ekinci ile Uyanma Vakti",
+      "kanal": "SÖZCÜ Televizyonu",
+      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
+      "resim": "https://i.ytimg.com/vi/X7h0Slemt7c/mqdefault.jpg?v=6b2adecf"
+    },
     {
       "id": "esik-100000-ZeX8fVLyizs",
       "tur": "esik",
@@ -2563,17 +2574,6 @@
       "kanal": "MasterChef Türkiye",
       "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
       "resim": "https://i.ytimg.com/vi/dMVs7PaLsGs/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-WCy_oUpZS1Y",
-      "tur": "esik",
-      "metin": "KAFA TV kanalının “Nesrin Cavadzade: Seda Bacım Ben De Sizi Çok Beğeniyorum I Enis Arıkan İle Boş Ders” videosu 11 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-21T04:48:59.214Z",
-      "videoId": "WCy_oUpZS1Y",
-      "baslik": "Nesrin Cavadzade: Seda Bacım Ben De Sizi Çok Beğeniyorum I Enis Arıkan İle Boş Ders",
-      "kanal": "KAFA TV",
-      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
-      "resim": "https://i.ytimg.com/vi/WCy_oUpZS1Y/mqdefault.jpg"
     }
   ]
 }
