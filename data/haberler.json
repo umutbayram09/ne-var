@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-23T08:56:07.834Z",
+  "guncelleme": "2026-12-23T09:51:38.612Z",
   "haberler": [
+    {
+      "baslik": "Bakan Göktaş'tan sert uyarı: YouTube 'yaş sınırı' uygulamasına direniyor! Cezai yaptırım kapıda...",
+      "link": "https://www.sabah.com.tr/gundem/2026/12/23/bakan-goktastan-sert-uyari-youtube-yas-siniri-uygulamasina-direniyor-cezai-yaptirim-kapida",
+      "kaynak": "Sabah",
+      "konu": "Gündem",
+      "tarih": "2026-12-23T08:27:03.000Z",
+      "resim": "https://iasbh.tmgrup.com.tr/e23265/1200/675/0/0/1200/675?u=https://isbh.tmgrup.com.tr/sbh/2026/12/23/bakan-goktastan-yaptirim-uyarisi-youtube-yas-siniri-uygulamasina-direniyor-ceza-kapida-1798014092917.jpg",
+      "ozet": "Çocukları sosyal medyanın kontrolsüz dünyasından korumak için yaş sınırı düzenlemesinde geri sayım başladı. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, düzenlemeye en fazla YouTube’un direndiğini... Devamı iç",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Bakan Göktaş açıkladı: Yaş sınırına en çok Youtube direniyor",
       "link": "https://www.hurriyet.com.tr/gundem/bakan-goktas-acikladi-yas-sinirina-en-cok-youtube-direniyor-43423631",
@@ -9,16 +19,6 @@
       "tarih": "2026-12-23T04:00:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2afc799a08a601f67d55ea.jpg",
       "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, sosyal medyaya getirilen yaş sınırlamasına en fazla YouTube’un direndiğini ancak kurallara uyulmaması halinde cezai yaptırım geleceğini söyledi.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "ABD’ye olağanüstü yetenek vizesiyle gitmişti: Fitness koçluğunu yapay zekâya taşıdı",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/abd-ye-olaganustu-yetenek-vizesiyle-gitmisti-fitness-koclugunu-yapay-zekaya-tasidi-2567249",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-23T01:00:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/2f7dbdbf-e2d8-4108-b307-703a2e83c278.jpg",
-      "ozet": "Powerlifting’i (kuvvet sporu) Türkiye’de geniş kitlelere duyuran Ağırsağlam YouTube kanalının kurucusu Furkan Kaya, fitness uygulamasını ChatGPT ile entegre etti. Cumhuriyet’e konuşan Kaya, profesyonel antrenörlerden ile",
       "eslesen": "youtube"
     },
     {
@@ -75,7 +75,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "NTV",
@@ -90,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 70,
+      "okunan": 71,
       "adet": 1
     },
     {
@@ -115,7 +115,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "BBC Türkçe",
