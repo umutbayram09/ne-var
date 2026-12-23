@@ -1,6 +1,50 @@
 {
-  "guncelleme": "2026-12-23T11:31:03.368Z",
+  "guncelleme": "2026-12-23T12:10:08.500Z",
   "olaylar": [
+    {
+      "id": "plan-f8RqmO16v0M",
+      "tur": "plan",
+      "metin": "ShiftDelete.Net, Perşembe 20:00 için canlı yayın planladı: “Telefon ödüllü canlı bilgi yarışması #3”",
+      "tarih": "2026-12-23T12:10:08.500Z",
+      "videoId": "f8RqmO16v0M",
+      "baslik": "Telefon ödüllü canlı bilgi yarışması #3",
+      "kanal": "ShiftDelete.Net",
+      "kanalId": "UCzNu79N8Lq1wUY52MkhWKSA",
+      "resim": "https://i.ytimg.com/vi/f8RqmO16v0M/mqdefault.jpg?v=6b2bb721"
+    },
+    {
+      "id": "canli-nyvg9uNn4s8",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Cumhurbaşkanı Erdoğan Konuşuyor! I CANLI HABER”",
+      "tarih": "2026-12-23T12:10:08.500Z",
+      "videoId": "nyvg9uNn4s8",
+      "baslik": "Cumhurbaşkanı Erdoğan Konuşuyor! I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/nyvg9uNn4s8/mqdefault.jpg?v=6b2bb6de"
+    },
+    {
+      "id": "canli-B_3TkiqZBwE",
+      "tur": "canli",
+      "metin": "Nevşin Mengü canlı yayına başladı: “Asgari Ücret 36.521 Lira. Kime Yeter? | Bugün Ne Oldu? Nevşin Mengü”",
+      "tarih": "2026-12-23T12:10:08.500Z",
+      "videoId": "B_3TkiqZBwE",
+      "baslik": "Asgari Ücret 36.521 Lira. Kime Yeter? | Bugün Ne Oldu? Nevşin Mengü",
+      "kanal": "Nevşin Mengü",
+      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
+      "resim": "https://i.ytimg.com/vi/B_3TkiqZBwE/mqdefault.jpg?v=6b2ba8d7"
+    },
+    {
+      "id": "esik-500000-gJpOpYnxREI",
+      "tur": "esik",
+      "metin": "Hay Day kanalının “FREE FARM PASS! Already Have It? Get 3 FREE Crates!” videosu 4 saatte 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T12:10:08.500Z",
+      "videoId": "gJpOpYnxREI",
+      "baslik": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
+      "kanal": "Hay Day",
+      "kanalId": "UCBrMq7wkdPWb3PxR-GUR61A",
+      "resim": "https://i.ytimg.com/vi/gJpOpYnxREI/mqdefault.jpg"
+    },
     {
       "id": "plan-B_3TkiqZBwE",
       "tur": "plan",
@@ -2673,50 +2717,6 @@
       "kanal": "Fatih Altaylı",
       "kanalId": "UCdS7OE5qbJQc7AG4SwlTzKg",
       "resim": "https://i.ytimg.com/vi/adH324oRw08/mqdefault.jpg"
-    },
-    {
-      "id": "canli-R0JFll8Hl50",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Asgari Ücrette Rakam Belli Mi? | CANLI HABER”",
-      "tarih": "2026-12-21T12:07:45.110Z",
-      "videoId": "R0JFll8Hl50",
-      "baslik": "Asgari Ücrette Rakam Belli Mi? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/R0JFll8Hl50/mqdefault.jpg?v=6b2914b1"
-    },
-    {
-      "id": "canli-bwFQHnLWSrY",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Cumhurbaşkanı Erdoğan: \"Son İki Anayasa Darbelerin Ürünü\" | CANLI HABER”",
-      "tarih": "2026-12-21T12:07:45.110Z",
-      "videoId": "bwFQHnLWSrY",
-      "baslik": "Cumhurbaşkanı Erdoğan: \"Son İki Anayasa Darbelerin Ürünü\" | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/bwFQHnLWSrY/mqdefault.jpg?v=6b291455"
-    },
-    {
-      "id": "canli-ejmirexYFy4",
-      "tur": "canli",
-      "metin": "Nevşin Mengü canlı yayına başladı: “Bülent Ersoy Şaşırdı. Kemal Kılıçdaroğlu Şaşırttı | Bugün Ne Oldu? Nevşin Mengü”",
-      "tarih": "2026-12-21T12:07:45.110Z",
-      "videoId": "ejmirexYFy4",
-      "baslik": "Bülent Ersoy Şaşırdı. Kemal Kılıçdaroğlu Şaşırttı | Bugün Ne Oldu? Nevşin Mengü",
-      "kanal": "Nevşin Mengü",
-      "kanalId": "UCrG27KDq7eW4YoEOYsalU9g",
-      "resim": "https://i.ytimg.com/vi/ejmirexYFy4/mqdefault.jpg?v=6b29074a"
-    },
-    {
-      "id": "plan-AJOAS67Hdqc",
-      "tur": "plan",
-      "metin": "Medyascope TV, Pazartesi 17:00 için canlı yayın planladı: “Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı”",
-      "tarih": "2026-12-21T12:07:45.110Z",
-      "videoId": "AJOAS67Hdqc",
-      "baslik": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
-      "kanal": "Medyascope TV",
-      "kanalId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "resim": "https://i.ytimg.com/vi/AJOAS67Hdqc/mqdefault.jpg"
     }
   ]
 }
