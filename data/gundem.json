@@ -1,6 +1,83 @@
 {
-  "guncelleme": "2026-12-23T05:38:24.863Z",
+  "guncelleme": "2026-12-23T06:40:58.370Z",
   "olaylar": [
+    {
+      "id": "canli-yFkwYFoE9eM",
+      "tur": "canli",
+      "metin": "Habertürk TV canlı yayına başladı: “#CANLI - Asgari Ücret 36.521 TL Oldu, Gözler Emekliye Çevrildi! En Düşük Emekli Maaşı Ne Olacak?”",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "yFkwYFoE9eM",
+      "baslik": "#CANLI - Asgari Ücret 36.521 TL Oldu, Gözler Emekliye Çevrildi! En Düşük Emekli Maaşı Ne Olacak?",
+      "kanal": "Habertürk TV",
+      "kanalId": "UCn6dNfiRE_Xunu7iMyvD7AA",
+      "resim": "https://i.ytimg.com/vi/yFkwYFoE9eM/mqdefault.jpg?v=6b2b6ba4"
+    },
+    {
+      "id": "canli-9WR2n5oDs4A",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “2027 Asgari Ücret Belli Oldu! Şimdi Ne Olacak? I CANLI HABER”",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "9WR2n5oDs4A",
+      "baslik": "2027 Asgari Ücret Belli Oldu! Şimdi Ne Olacak? I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/9WR2n5oDs4A/mqdefault.jpg?v=6b2b5f90"
+    },
+    {
+      "id": "canli-dgWxz6G25R0",
+      "tur": "canli",
+      "metin": "CNN TÜRK canlı yayına başladı: “Eisenkot-Trump Görüşmesinin Perde Arkası! I CANLI HABER”",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "dgWxz6G25R0",
+      "baslik": "Eisenkot-Trump Görüşmesinin Perde Arkası! I CANLI HABER",
+      "kanal": "CNN TÜRK",
+      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
+      "resim": "https://i.ytimg.com/vi/dgWxz6G25R0/mqdefault.jpg?v=6b2b5e74"
+    },
+    {
+      "id": "esik-100000-vcBaC7Xqy4c",
+      "tur": "esik",
+      "metin": "TRT SPOR kanalının “İtalya Süper Kupası | Inter - Lazio (Özet)” videosu 8 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "vcBaC7Xqy4c",
+      "baslik": "İtalya Süper Kupası | Inter - Lazio (Özet)",
+      "kanal": "TRT SPOR",
+      "kanalId": "UCfYNqluOf8EbQkL44otydMw",
+      "resim": "https://i.ytimg.com/vi/vcBaC7Xqy4c/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000--3zw97s5Yjg",
+      "tur": "esik",
+      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 23.12.2026 Tanıtımı | MasterChef Türkiye  @masterchefturkiye ​” videosu 9 saatte 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "-3zw97s5Yjg",
+      "baslik": "MasterChef Türkiye 23.12.2026 Tanıtımı | MasterChef Türkiye  @masterchefturkiye ​",
+      "kanal": "MasterChef Türkiye",
+      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
+      "resim": "https://i.ytimg.com/vi/-3zw97s5Yjg/mqdefault.jpg"
+    },
+    {
+      "id": "esik-100000-WCy_oUpZS1Y",
+      "tur": "esik",
+      "metin": "KAFA TV kanalının “Nesrin Cavadzade: Seda Bacım Ben De Sizi Çok Beğeniyorum I Enis Arıkan İle Boş Ders” videosu 3 günde 100 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "WCy_oUpZS1Y",
+      "baslik": "Nesrin Cavadzade: Seda Bacım Ben De Sizi Çok Beğeniyorum I Enis Arıkan İle Boş Ders",
+      "kanal": "KAFA TV",
+      "kanalId": "UC3UYYweSGUJgk_TlUzpEaBw",
+      "resim": "https://i.ytimg.com/vi/WCy_oUpZS1Y/mqdefault.jpg"
+    },
+    {
+      "id": "esik-500000-43PjmgfcuDA",
+      "tur": "esik",
+      "metin": "Bora Kontaş kanalının “YASAKLANMIŞ YAPAY ZEKA OKUL ÜRÜNLERİNİ TEST ETTİM ?! (sınıfta denedik)” videosu 3 günde 500 bin izlenmeyi geçti.",
+      "tarih": "2026-12-23T06:40:58.370Z",
+      "videoId": "43PjmgfcuDA",
+      "baslik": "YASAKLANMIŞ YAPAY ZEKA OKUL ÜRÜNLERİNİ TEST ETTİM ?! (sınıfta denedik)",
+      "kanal": "Bora Kontaş",
+      "kanalId": "UCqjp1xj3gTox-T4V_JlMvTQ",
+      "resim": "https://i.ytimg.com/vi/43PjmgfcuDA/mqdefault.jpg"
+    },
     {
       "id": "canli-X7h0Slemt7c",
       "tur": "canli",
@@ -2519,61 +2596,6 @@
       "kanal": "Atik Ailesi",
       "kanalId": "UCZOcZonhmKbNGeSZGJpa5Aw",
       "resim": "https://i.ytimg.com/vi/gWE954ZhYps/mqdefault.jpg"
-    },
-    {
-      "id": "canli-02D5wFkXM1U",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Bir Düştü Bir Yükseldi! Altın Yılın Son Günlerinde Yatırımcıya Ne Söylüyor? | CANLI HABER”",
-      "tarih": "2026-12-21T05:50:09.856Z",
-      "videoId": "02D5wFkXM1U",
-      "baslik": "Bir Düştü Bir Yükseldi! Altın Yılın Son Günlerinde Yatırımcıya Ne Söylüyor? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/02D5wFkXM1U/mqdefault.jpg?v=6b28b67b"
-    },
-    {
-      "id": "canli-IzI30voDAZk",
-      "tur": "canli",
-      "metin": "CNN TÜRK canlı yayına başladı: “Doğu'da Büyük Deprem Riski Arttı Mı? | CANLI HABER”",
-      "tarih": "2026-12-21T05:50:09.856Z",
-      "videoId": "IzI30voDAZk",
-      "baslik": "Doğu'da Büyük Deprem Riski Arttı Mı? | CANLI HABER",
-      "kanal": "CNN TÜRK",
-      "kanalId": "UCV6zcRug6Hqp1UX_FdyUeBg",
-      "resim": "https://i.ytimg.com/vi/IzI30voDAZk/mqdefault.jpg?v=6b28b627"
-    },
-    {
-      "id": "canli-ftJnNh1XXAw",
-      "tur": "canli",
-      "metin": "SÖZCÜ Televizyonu canlı yayına başladı: “#CANLI Merve Ekinci ile Uyanma Vakti”",
-      "tarih": "2026-12-21T05:50:09.856Z",
-      "videoId": "ftJnNh1XXAw",
-      "baslik": "#CANLI Merve Ekinci ile Uyanma Vakti",
-      "kanal": "SÖZCÜ Televizyonu",
-      "kanalId": "UCOulx_rep5O4i9y6AyDqVvw",
-      "resim": "https://i.ytimg.com/vi/ftJnNh1XXAw/mqdefault.jpg?v=6b284a77"
-    },
-    {
-      "id": "esik-100000-KJ21sv8aeao",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye | 20.12.2026  @masterchefturkiye ​” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-21T05:50:09.856Z",
-      "videoId": "KJ21sv8aeao",
-      "baslik": "MasterChef Türkiye | 20.12.2026  @masterchefturkiye ​",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/KJ21sv8aeao/mqdefault.jpg"
-    },
-    {
-      "id": "esik-100000-dMVs7PaLsGs",
-      "tur": "esik",
-      "metin": "MasterChef Türkiye kanalının “MasterChef Türkiye 21.12.2026 Tanıtımı | MasterChef Türkiye  @masterchefturkiye ​” videosu 8 saatte 100 bin izlenmeyi geçti.",
-      "tarih": "2026-12-21T05:50:09.856Z",
-      "videoId": "dMVs7PaLsGs",
-      "baslik": "MasterChef Türkiye 21.12.2026 Tanıtımı | MasterChef Türkiye  @masterchefturkiye ​",
-      "kanal": "MasterChef Türkiye",
-      "kanalId": "UCrZfdLWzSG2LOR2hZWWLA8g",
-      "resim": "https://i.ytimg.com/vi/dMVs7PaLsGs/mqdefault.jpg"
     }
   ]
 }
