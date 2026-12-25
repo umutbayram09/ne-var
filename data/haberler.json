@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-25T02:44:36.477Z",
+  "guncelleme": "2026-12-25T10:15:24.224Z",
   "haberler": [
+    {
+      "baslik": "Okul kahramanından yılan avcısına: Dev pitonları elleriyle yakalayan adam",
+      "link": "https://www.bbc.com/turkce/articles/cv1jjrn0d03go?at_medium=RSS&at_campaign=rss",
+      "kaynak": "BBC Türkçe",
+      "konu": "Dünya",
+      "tarih": "2026-12-25T07:03:57.000Z",
+      "resim": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e815/live/c481f820-f319-11f1-88b9-059a8c8889e3.jpg",
+      "ozet": "Doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen Gongo, istemeden de olsa Porto Riko'nun gayri resmi yılan avcısı oldu.",
+      "eslesen": "sosyal medya fenomeni"
+    },
+    {
+      "baslik": "Biran ile evliliğin eşinden dönmüştü... Yeni bir aşk mı?",
+      "link": "https://www.hurriyet.com.tr/kelebek/hayat/biran-ile-evliligin-esinden-donmustu-yeni-bir-ask-mi-43426213",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-25T05:22:07.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2dfd62052c311acfb60afa.jpg",
+      "ozet": "Oyuncu Biran Damla Yılmaz’la evliliğin eşiğinden dönen işadamı Abdurrahman Aydın, önceki akşam sosyal medya fenomeni Ala Tokel’le görüntülendi.",
+      "eslesen": "sosyal medya fenomeni"
+    },
     {
       "baslik": "Hamilelik Test Çubuğunda GTA 6 Çalıştırıldı",
       "link": "https://www.webtekno.com/hamilelik-test-cubugunda-gta-6-h231200.html",
@@ -40,16 +60,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ba54f9a7be0d9c9fadeb0.jpg",
       "ozet": "Survivor'da iki kez şampiyonluk kazanan Turabi Çamkıran, dünyaca ünlü YouTuber MrBeast'in hazırlayıp sunduğu Beast Games: World Champions yarışmasının üçüncü sezonunda Türkiye'yi temsil etti. 196 ülkeden yarışmacının 5 m",
       "eslesen": "youtuber"
-    },
-    {
-      "baslik": "Ünlü Twitch Yayıncısı Çıkmamış Oyunu Yapay Zeka ile Kopyaladı",
-      "link": "https://www.merlininkazani.com/unlu-twitch-yayincisi-cikmamis-oyunu-yapay-zeka-ile-kopyaladi-haber-265285",
-      "kaynak": "Merlin'in Kazanı",
-      "konu": "Oyun",
-      "tarih": "2026-12-22T21:00:00.000Z",
-      "resim": "",
-      "ozet": "Twitch yayıncısı xQc, yapay zekayı kullanarak, henüz çıkmamış bir Steam oyununu neredeyse bire bir olarak kopyaladı. Geliştiricisi ise durumdan dolayı endişeli.",
-      "eslesen": "twitch"
     }
   ],
   "kaynaklar": [
@@ -123,7 +133,7 @@
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
       "okunan": 16,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "DW Türkçe",
@@ -179,7 +189,7 @@
       "url": "https://www.merlininkazani.com/rss",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Hürriyet Kelebek",
@@ -187,7 +197,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 98,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
