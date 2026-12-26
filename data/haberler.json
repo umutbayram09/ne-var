@@ -1,16 +1,6 @@
 {
-  "guncelleme": "2026-12-25T22:09:38.392Z",
+  "guncelleme": "2026-12-26T02:17:01.851Z",
   "haberler": [
-    {
-      "baslik": "Okul kahramanından yılan avcısına: Dev pitonları elleriyle yakalayan adam",
-      "link": "https://www.bbc.com/turkce/articles/cv1jjrn0d03go?at_medium=RSS&at_campaign=rss",
-      "kaynak": "BBC Türkçe",
-      "konu": "Dünya",
-      "tarih": "2026-12-25T07:03:57.000Z",
-      "resim": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e815/live/c481f820-f319-11f1-88b9-059a8c8889e3.jpg",
-      "ozet": "Doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen Gongo, istemeden de olsa Porto Riko'nun gayri resmi yılan avcısı oldu.",
-      "eslesen": "sosyal medya fenomeni"
-    },
     {
       "baslik": "Biran ile evliliğin eşinden dönmüştü... Yeni bir aşk mı?",
       "link": "https://www.hurriyet.com.tr/kelebek/hayat/biran-ile-evliligin-esinden-donmustu-yeni-bir-ask-mi-43426213",
@@ -123,7 +113,7 @@
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
       "okunan": 16,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "DW Türkçe",
