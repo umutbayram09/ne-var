@@ -1,6 +1,26 @@
 {
-  "guncelleme": "2026-12-27T10:03:45.558Z",
+  "guncelleme": "2026-12-27T16:54:20.204Z",
   "haberler": [
+    {
+      "baslik": "Tuvalin karşısında kendimi unutuyorum",
+      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/tuvalin-karsisinda-kendimi-unutuyorum-43428624",
+      "kaynak": "Hürriyet Kelebek",
+      "konu": "Magazin",
+      "tarih": "2026-12-27T09:59:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e15b640bbb504c810bdd.jpg",
+      "ozet": "Türk pop müziğinin usta ismi Erol Evgin, katıldığı YouTube programında resme olan tutkusunu anlattı. Sanatçı “Evimde bir atölyem var. Boyalar, fırçalar, her şey açık, hazır vaziyette beni bekliyor. Gittiğim zaman birkaç ",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Sözde fenomen Zelal'in ifadesi ortaya çıktı: Ahlaksız paylaşımlara 'günlük yaşamım' savunması",
+      "link": "https://www.sabah.com.tr/yasam/fenomen-kadin-mustehcenlikten-gozaltina-alinip-serbest-kalmisti-o-goruntuler-icin-gunluk-yasamimdan-kareler-demis-7730575",
+      "kaynak": "Sabah",
+      "konu": "Gündem",
+      "tarih": "2026-12-27T07:36:15.000Z",
+      "resim": "https://iasbh.tmgrup.com.tr/f513c1/1200/675/0/174/415/407?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/fenomen-kadin-mustehcenlikten-gozaltina-alinip-serbest-kalmisti-o-goruntuler-icin-gunluk-yasamimdan-kareler-de-1798356935620.jpg",
+      "ozet": "İstanbul’da yaşayan ve 21 yaşındaki Sosyal medya fenomeni Zelal A. müstehcen paylaşımları nedeniyle Asayiş Şube Müdürlüğü Ahlak Büro Amirliği ekiplerince gözaltına alınmıştı. Adliyeye sevk edilen Zelal... Devamı için tık",
+      "eslesen": "sosyal medya fenomeni"
+    },
     {
       "baslik": "‘Ben sadece merakının peşinden giden bir belgeselciyim’",
       "link": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/ben-sadece-merakinin-pesinden-giden-bir-belgeselciyim-43428288",
@@ -9,26 +29,6 @@
       "tarih": "2026-12-27T04:00:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b303d9a972beacfe6f4fa1c.jpg",
       "ozet": "Dünyanın en soğuk köyünden en izole adasına uzanan YouTube belgeselleriyle milyonlarca izleyiciye ulaşıyor. Çektiği içeriklerle zaman zaman dünya gündemine de oturuyor. Belgeselci Ruhi Çenet macera dolu yolculuklarını ve",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Hamilelik Test Çubuğunda GTA 6 Çalıştırıldı",
-      "link": "https://www.webtekno.com/hamilelik-test-cubugunda-gta-6-h231200.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-24T14:04:24.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/704530/704530-640xauto.jpg",
-      "ozet": "Oyun içi yazılar okunamayacak kadar küçük olsa da YouTuber Morph, başka bir ekrana bakmadan araba çalmayı başardı. Çok geçmeden polisleri de peşine taktı.",
-      "eslesen": "youtuber"
-    },
-    {
-      "baslik": "Google, Android Auto Üzerinden YouTube Açabilen Otomobilleri Açıkladı: İşte O Markalar",
-      "link": "https://www.webtekno.com/android-auto-youtube-destekleyen-otomobiller-h231181.html",
-      "kaynak": "Webtekno",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-24T12:47:05.000Z",
-      "resim": "https://imgrosetta.webtekno.com/file/704488/704488-640xauto.jpg",
-      "ozet": "Google, Android Auto üzerinden YouTube izleme dönemini başlatan uyumlu otomobil markalarını resmen paylaştı. Yıl sonu güncellemesiyle gelen listede tanıdık üreticiler öne çıkarken, daha önce sözü verilen dört dev marka s",
       "eslesen": "youtube"
     }
   ],
@@ -55,7 +55,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "NTV",
@@ -70,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 77,
+      "okunan": 75,
       "adet": 0
     },
     {
@@ -134,8 +134,8 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 41,
-      "adet": 2
+      "okunan": 29,
+      "adet": 0
     },
     {
       "kaynak": "ShiftDelete.Net",
@@ -167,7 +167,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 2
     },
     {
       "kaynak": "Beyazperde",
