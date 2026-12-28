@@ -1,15 +1,35 @@
 {
-  "guncelleme": "2026-12-28T08:48:09.303Z",
+  "guncelleme": "2026-12-28T19:58:03.378Z",
   "haberler": [
     {
-      "baslik": "Müzik İndirme Programı PC: Yasal Seçenekler",
-      "link": "https://shiftdelete.net/muzik-indirme-programi-pc",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-28T07:48:25.000Z",
-      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/28/muzik-indirme-programi-pc-kapak-2812.jpg",
-      "ozet": "Spotify Premium çalma listelerini, Apple Music ise tek tek şarkıları bilgisayara indirebiliyor. YouTube Ses Kitaplığı ve Free Music Archive gibi ücretsiz arşivlerin kullanım koşullarını da derledik.",
+      "baslik": "Fabinho Trabzonspor'daki hedefini açıkladı: 'Bu kulüp için tarih yazmak istiyoruz'",
+      "link": "https://www.cumhuriyet.com.tr/spor/fabinho-trabzonspor-daki-hedefini-acikladi-bu-kulup-icin-tarih-yazmak-istiyoruz-2568787",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-28T19:44:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/2e29531f-43fe-4179-ba13-3ad4eaa6028a.jpg",
+      "ozet": "Trabzonspor'un orta saha oyuncusu Fabinho, bordo-mavili kulübün resmi YouTube kanalında konuştu. Fabinho, bordo-mavili kulüpte forma giymekten duyduğu mutluluğu dile getirirken taraftarların futbola olan tutkusuna dikkat",
       "eslesen": "youtube"
+    },
+    {
+      "baslik": "Andre Onana'dan Mohamed Salah itirafı: 'Onunla çoğu zaman düşmandık ama...'",
+      "link": "https://www.cumhuriyet.com.tr/spor/andre-onana-dan-mohamed-salah-itirafi-onunla-cogu-zaman-dusmandik-ama-2568786",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-28T19:38:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/daf45c3f-98ed-4541-a750-f0ebf46df88a.jpg",
+      "ozet": "Trabzonspor'un Kamerunlu kalecisi Andre Onana, bordo-mavili takımın resmi YouTube kanalında konuştu. Onana, Mısırlı futbolcu Mohamed Salah'tan övgü dolu sözlerle bahsetti.",
+      "eslesen": "youtube"
+    },
+    {
+      "baslik": "Testo Taylan hastane faturasını paylaştı: 'Bu fiyat normal mi?'",
+      "link": "https://www.cumhuriyet.com.tr/yasam/testo-taylan-hastane-faturasini-paylasti-bu-fiyat-normal-mi-2568734",
+      "kaynak": "Cumhuriyet",
+      "konu": "Gündem",
+      "tarih": "2026-12-28T14:14:00.000Z",
+      "resim": "https://media.cumhuriyet.com.tr/Archive/bd50a2d0-f154-4b45-a763-b953b3d4fdf3.jpg",
+      "ozet": "Testo Taylan olarak tanınan sosyal medya fenomeni Taylan Özgüç Danyıldız, dört gündür devam eden rahatsızlığı nedeniyle hastaneye başvurdu. Yaptırdığı testlerin ve serum uygulamasının faturasını paylaşan Danyıldız, ödedi",
+      "eslesen": "sosyal medya fenomeni"
     },
     {
       "baslik": "Tuvalin karşısında kendimi unutuyorum",
@@ -38,7 +58,7 @@
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
-      "okunan": 30,
+      "okunan": 18,
       "adet": 0
     },
     {
@@ -70,7 +90,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 67,
+      "okunan": 73,
       "adet": 0
     },
     {
@@ -95,7 +115,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 0
+      "adet": 3
     },
     {
       "kaynak": "BBC Türkçe",
@@ -134,7 +154,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 30,
+      "okunan": 33,
       "adet": 0
     },
     {
@@ -143,7 +163,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Webrazzi",
