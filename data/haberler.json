@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-28T01:36:39.691Z",
+  "guncelleme": "2026-12-28T08:48:09.303Z",
   "haberler": [
+    {
+      "baslik": "Müzik İndirme Programı PC: Yasal Seçenekler",
+      "link": "https://shiftdelete.net/muzik-indirme-programi-pc",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-28T07:48:25.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/26-12/28/muzik-indirme-programi-pc-kapak-2812.jpg",
+      "ozet": "Spotify Premium çalma listelerini, Apple Music ise tek tek şarkıları bilgisayara indirebiliyor. YouTube Ses Kitaplığı ve Free Music Archive gibi ücretsiz arşivlerin kullanım koşullarını da derledik.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Tuvalin karşısında kendimi unutuyorum",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/tuvalin-karsisinda-kendimi-unutuyorum-43428624",
@@ -10,16 +20,6 @@
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e15b640bbb504c810bdd.jpg",
       "ozet": "Türk pop müziğinin usta ismi Erol Evgin, katıldığı YouTube programında resme olan tutkusunu anlattı. Sanatçı “Evimde bir atölyem var. Boyalar, fırçalar, her şey açık, hazır vaziyette beni bekliyor. Gittiğim zaman birkaç ",
       "eslesen": "youtube"
-    },
-    {
-      "baslik": "Sözde fenomen Zelal'in ifadesi ortaya çıktı: Ahlaksız paylaşımlara 'günlük yaşamım' savunması",
-      "link": "https://www.sabah.com.tr/yasam/fenomen-kadin-mustehcenlikten-gozaltina-alinip-serbest-kalmisti-o-goruntuler-icin-gunluk-yasamimdan-kareler-demis-7730575",
-      "kaynak": "Sabah",
-      "konu": "Gündem",
-      "tarih": "2026-12-27T07:36:15.000Z",
-      "resim": "https://iasbh.tmgrup.com.tr/f513c1/1200/675/0/174/415/407?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/fenomen-kadin-mustehcenlikten-gozaltina-alinip-serbest-kalmisti-o-goruntuler-icin-gunluk-yasamimdan-kareler-de-1798356935620.jpg",
-      "ozet": "İstanbul’da yaşayan ve 21 yaşındaki Sosyal medya fenomeni Zelal A. müstehcen paylaşımları nedeniyle Asayiş Şube Müdürlüğü Ahlak Büro Amirliği ekiplerince gözaltına alınmıştı. Adliyeye sevk edilen Zelal... Devamı için tık",
-      "eslesen": "sosyal medya fenomeni"
     },
     {
       "baslik": "‘Ben sadece merakının peşinden giden bir belgeselciyim’",
@@ -55,7 +55,7 @@
       "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
       "durum": "OK",
       "okunan": 10,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "NTV",
@@ -70,7 +70,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 75,
+      "okunan": 67,
       "adet": 0
     },
     {
@@ -134,7 +134,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 29,
+      "okunan": 30,
       "adet": 0
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
