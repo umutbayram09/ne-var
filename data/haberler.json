@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2026-12-29T10:45:29.968Z",
+  "guncelleme": "2026-12-29T18:43:52.188Z",
   "haberler": [
+    {
+      "baslik": "Hediyeler ile dolu ödüllü bilgi yarışması başlıyor",
+      "link": "https://shiftdelete.net/elektrikli-arac-sarj-cihazi-odullu-canli-bilgi-yarismasi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-29T12:37:44.000Z",
+      "resim": "https://shiftdelete.net/static/img/content/26-12/29/sdn.jpeg",
+      "ozet": "Başta elektrikli araç şarj cihazı olmak üzere, toplam değeri 86.000 TL'yi aşan 24 hediye vereceğimiz canlı bilgi yarışması [TARİH/SAAT] YouTube'da sizlerle!",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Tuvalin karşısında kendimi unutuyorum",
       "link": "https://www.hurriyet.com.tr/kelebek/televizyon/tuvalin-karsisinda-kendimi-unutuyorum-43428624",
@@ -9,16 +19,6 @@
       "tarih": "2026-12-27T09:59:00.000Z",
       "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e15b640bbb504c810bdd.jpg",
       "ozet": "Türk pop müziğinin usta ismi Erol Evgin, katıldığı YouTube programında resme olan tutkusunu anlattı. Sanatçı “Evimde bir atölyem var. Boyalar, fırçalar, her şey açık, hazır vaziyette beni bekliyor. Gittiğim zaman birkaç ",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "‘Ben sadece merakının peşinden giden bir belgeselciyim’",
-      "link": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/ben-sadece-merakinin-pesinden-giden-bir-belgeselciyim-43428288",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-27T04:00:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b303d9a972beacfe6f4fa1c.jpg",
-      "ozet": "Dünyanın en soğuk köyünden en izole adasına uzanan YouTube belgeselleriyle milyonlarca izleyiciye ulaşıyor. Çektiği içeriklerle zaman zaman dünya gündemine de oturuyor. Belgeselci Ruhi Çenet macera dolu yolculuklarını ve",
       "eslesen": "youtube"
     }
   ],
@@ -60,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 64,
+      "okunan": 70,
       "adet": 0
     },
     {
@@ -92,7 +92,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 15,
+      "okunan": 16,
       "adet": 0
     },
     {
@@ -124,7 +124,7 @@
       "konu": "Teknoloji",
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
-      "okunan": 38,
+      "okunan": 50,
       "adet": 0
     },
     {
@@ -133,7 +133,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
@@ -157,7 +157,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 2
+      "adet": 1
     },
     {
       "kaynak": "Beyazperde",
