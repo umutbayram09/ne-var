@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-30T07:09:00.942Z",
+  "guncelleme": "2026-12-30T15:01:19.678Z",
   "haberler": [
     {
-      "baslik": "Hediyeler ile dolu ödüllü bilgi yarışması başlıyor",
-      "link": "https://shiftdelete.net/elektrikli-arac-sarj-cihazi-odullu-canli-bilgi-yarismasi",
-      "kaynak": "ShiftDelete.Net",
-      "konu": "Teknoloji",
-      "tarih": "2026-12-29T12:37:44.000Z",
-      "resim": "https://shiftdelete.net/static/img/content/26-12/29/sdn.jpeg",
-      "ozet": "Başta elektrikli araç şarj cihazı olmak üzere, toplam değeri 86.000 TL'yi aşan 24 hediye vereceğimiz canlı bilgi yarışması [TARİH/SAAT] YouTube'da sizlerle!",
-      "eslesen": "youtube"
+      "baslik": "İstanbul'da kendi kendine giden Tesla FSD testi! Orkun Işıtmak: Arabamı hemen satıyorum",
+      "link": "https://www.sozcu.com.tr/istanbul-da-kendi-kendine-giden-tesla-fsd-testi-orkun-isitmak-arabami-hemen-satiyorum-p394972",
+      "kaynak": "Sözcü",
+      "konu": "Gündem",
+      "tarih": "2026-12-30T13:36:47.000Z",
+      "resim": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261230-161424png-PFSh3UJSRkCwJLiq-lDsZg.png",
+      "ozet": "İstanbul'da kendi kendine giden Tesla FSD testi! Orkun Işıtmak: Arabamı hemen satıyorum",
+      "eslesen": "orkun ışıtmak"
     }
   ],
   "kaynaklar": [
@@ -50,7 +50,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 68,
+      "okunan": 74,
       "adet": 0
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://www.sozcu.com.tr/feeds-haberler",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Cumhuriyet",
@@ -123,7 +123,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Webrazzi",
