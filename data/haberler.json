@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T00:25:05.799Z",
+  "guncelleme": "2026-12-30T07:09:00.942Z",
   "haberler": [
     {
       "baslik": "Hediyeler ile dolu ödüllü bilgi yarışması başlıyor",
@@ -9,16 +9,6 @@
       "tarih": "2026-12-29T12:37:44.000Z",
       "resim": "https://shiftdelete.net/static/img/content/26-12/29/sdn.jpeg",
       "ozet": "Başta elektrikli araç şarj cihazı olmak üzere, toplam değeri 86.000 TL'yi aşan 24 hediye vereceğimiz canlı bilgi yarışması [TARİH/SAAT] YouTube'da sizlerle!",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Tuvalin karşısında kendimi unutuyorum",
-      "link": "https://www.hurriyet.com.tr/kelebek/televizyon/tuvalin-karsisinda-kendimi-unutuyorum-43428624",
-      "kaynak": "Hürriyet Kelebek",
-      "konu": "Magazin",
-      "tarih": "2026-12-27T09:59:00.000Z",
-      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e15b640bbb504c810bdd.jpg",
-      "ozet": "Türk pop müziğinin usta ismi Erol Evgin, katıldığı YouTube programında resme olan tutkusunu anlattı. Sanatçı “Evimde bir atölyem var. Boyalar, fırçalar, her şey açık, hazır vaziyette beni bekliyor. Gittiğim zaman birkaç ",
       "eslesen": "youtube"
     }
   ],
@@ -60,7 +50,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 71,
+      "okunan": 68,
       "adet": 0
     },
     {
@@ -157,7 +147,7 @@
       "url": "https://www.hurriyet.com.tr/rss/kelebek",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Beyazperde",
