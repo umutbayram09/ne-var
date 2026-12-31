@@ -1,34 +1,14 @@
 {
-  "guncelleme": "2026-12-31T01:53:52.412Z",
+  "guncelleme": "2026-12-31T09:16:17.682Z",
   "haberler": [
     {
-      "baslik": "Yandex, Rusya'da Telegram ve YouTube'a yönelik reklam hizmetlerini durdurdu",
-      "link": "https://www.trthaber.com/haber/dunya/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu-968514.html",
-      "kaynak": "TRT Haber",
-      "konu": "Gündem",
-      "tarih": "2026-12-30T21:30:00.000Z",
-      "resim": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1480000/rusya-bayragi-reu-1481926.jpg",
-      "ozet": "Rus teknoloji şirketi Yandex, Rusya'da Telegram ve YouTube üzerinden reklam yayımlanmasına ve içerik üreticilerinin reklam geliri elde etmesine yönelik hizmetlerini durdurdu.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Yandex, Rusya'da Telegram ve YouTube'a yönelik reklam hizmetlerini durdurdu",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu/4176231",
-      "kaynak": "Anadolu Ajansı",
-      "konu": "Gündem",
-      "tarih": "2026-12-30T19:47:27.000Z",
-      "resim": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_1e1acc370da603fcb72c6ef2c9234301.jpg",
-      "ozet": "Rus teknoloji şirketi Yandex, Rusya'da Telegram ve YouTube üzerinden reklam yayımlanmasına ve içerik üreticilerinin reklam geliri elde etmesine yönelik hizmetlerini durdurdu.",
-      "eslesen": "youtube"
-    },
-    {
-      "baslik": "Vitafenix, Karşıyaka Spor Kulübü’nün resmî gıda takviyesi partneri oldu",
-      "link": "https://www.cumhuriyet.com.tr/is-dunyasi/vitafenix-karsiyaka-spor-kulubu-nun-resmi-gida-takviyesi-partneri-oldu-2569367",
-      "kaynak": "Cumhuriyet",
-      "konu": "Gündem",
-      "tarih": "2026-12-30T16:15:00.000Z",
-      "resim": "https://media.cumhuriyet.com.tr/Archive/51d44673-0bc1-4597-a55d-9fea6ccd1a67.jpg",
-      "ozet": "Karşıyaka Basketbol Takımı’na ürün desteği sağlayacak iş birliği kapsamında Vitafenix, kulüple birlikte sporcuların hazırlık süreçlerini konu alan dijital içerikler, YouTube videoları ve maç günü taraftar etkinlikleri ge",
+      "baslik": "Android Kullanıcıları Dikkat: YouTube Shorts’ta Can Sıkan Hata",
+      "link": "https://www.webtekno.com/youtube-shorts-video-atlama-hatasi-h231505.html",
+      "kaynak": "Webtekno",
+      "konu": "Teknoloji",
+      "tarih": "2026-12-31T08:44:02.000Z",
+      "resim": "https://imgrosetta.webtekno.com/file/705320/705320-640xauto.jpg",
+      "ozet": "YouTube Shorts akışında videoları bitmeden kesip bir sonrakine atlayan bir oynatma hatası, özellikle Android kullanıcılarını bezdiriyor.",
       "eslesen": "youtube"
     }
   ],
@@ -39,7 +19,7 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
       "okunan": 30,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "TRT Haber",
@@ -47,7 +27,7 @@
       "url": "https://www.trthaber.com/sondakika_articles.rss",
       "durum": "OK",
       "okunan": 60,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "Sabah",
@@ -70,7 +50,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 77,
+      "okunan": 70,
       "adet": 0
     },
     {
@@ -95,7 +75,7 @@
       "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
       "durum": "OK",
       "okunan": 100,
-      "adet": 1
+      "adet": 0
     },
     {
       "kaynak": "BBC Türkçe",
@@ -135,7 +115,7 @@
       "url": "https://www.webtekno.com/rss.xml",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "ShiftDelete.Net",
