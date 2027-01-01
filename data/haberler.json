@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2027-01-01T12:37:23.046Z",
+  "guncelleme": "2027-01-01T20:26:39.533Z",
   "haberler": [
+    {
+      "baslik": "Poco X3 Pro'ya Nvidia GeForce GTX 1650 bağlandı",
+      "link": "https://shiftdelete.net/poco-x3-pro-nvidia-geforce-gtx-1650-baglandi",
+      "kaynak": "ShiftDelete.Net",
+      "konu": "Teknoloji",
+      "tarih": "2027-01-01T19:56:10.000Z",
+      "resim": "https://ares.shiftdelete.net/static/img/content/27-01/01/poco-x3-pro-harici-ekran-karti-kapak-0101.jpg",
+      "ozet": "Brezilyalı bir YouTube kanalı, OCuLink ile bağladığı masaüstü ekran kartıyla telefonda yedi bilgisayar oyunu çalıştırdı. Testler sırasında telefonun bataryası şişti.",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Android Kullanıcıları Dikkat: YouTube Shorts’ta Can Sıkan Hata",
       "link": "https://www.webtekno.com/youtube-shorts-video-atlama-hatasi-h231505.html",
@@ -18,7 +28,7 @@
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
-      "okunan": 29,
+      "okunan": 30,
       "adet": 0
     },
     {
@@ -50,7 +60,7 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 66,
+      "okunan": 67,
       "adet": 0
     },
     {
@@ -123,7 +133,7 @@
       "url": "https://shiftdelete.net/feed",
       "durum": "OK",
       "okunan": 50,
-      "adet": 0
+      "adet": 1
     },
     {
       "kaynak": "Webrazzi",
