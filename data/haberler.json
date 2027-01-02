@@ -1,6 +1,16 @@
 {
-  "guncelleme": "2027-01-02T01:34:13.094Z",
+  "guncelleme": "2027-01-02T08:24:20.862Z",
   "haberler": [
+    {
+      "baslik": "Avrupa'da artık Türk antrenör rüzgarı esmeli!",
+      "link": "https://www.hurriyet.com.tr/sporarena/avrupada-artik-turk-antrenor-ruzgari-esmeli-43434870",
+      "kaynak": "Hürriyet",
+      "konu": "Gündem",
+      "tarih": "2027-01-02T04:00:00.000Z",
+      "resim": "https://image.hurimg.com/i/hurriyet/90/620x350/6b382d0c1b607ce7384f0d51.jpg",
+      "ozet": "Teknik direktör Fatih Terim'in YouTube kanalındaki yeni söyleşisinde konuğu Arda Turan oldu. Shakhtar Donetsk’i çalıştıran Turan, “Ben istiyorum ki Şampiyonlar Ligi’ni kazanayım. Hocamın aldığını bir ileriye götüreyim” d",
+      "eslesen": "youtube"
+    },
     {
       "baslik": "Poco X3 Pro'ya Nvidia GeForce GTX 1650 bağlandı",
       "link": "https://shiftdelete.net/poco-x3-pro-nvidia-geforce-gtx-1650-baglandi",
@@ -28,7 +38,7 @@
       "konu": "Gündem",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "durum": "OK",
-      "okunan": 3,
+      "okunan": 15,
       "adet": 0
     },
     {
@@ -60,8 +70,8 @@
       "konu": "Gündem",
       "url": "https://www.hurriyet.com.tr/rss/anasayfa",
       "durum": "OK",
-      "okunan": 69,
-      "adet": 0
+      "okunan": 63,
+      "adet": 1
     },
     {
       "kaynak": "Habertürk",
@@ -92,7 +102,7 @@
       "konu": "Dünya",
       "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "durum": "OK",
-      "okunan": 16,
+      "okunan": 15,
       "adet": 0
     },
     {
